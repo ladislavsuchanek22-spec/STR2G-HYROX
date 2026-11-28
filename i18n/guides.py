@@ -522,7 +522,7 @@ GUIDES.update(NEW)
 # Pořadí stanic jako v závodě (pro odkazy „další stanice“ a landing page průvodce)
 STATION_ORDER = ["skierg", "sled-push", "sled-pull", "burpee-broad-jumps", "rowing", "farmers-carry", "sandbag-lunges", "wall-balls"]
 
-SG_LANDING = {"en": "/station-guide/", "cs": "/cs/pruvodce-stanicemi/"}
+SG_LANDING = {"en": "/station-guide/", "cs": "/cs/pruvodce-stanicemi/", "pl": "/pl/przewodnik-po-stacjach/"}
 
 
 def sg_cta():

@@ -675,11 +675,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 (function () {
   var MAILERLITE_URL = 'https://assets.mailerlite.com/jsonp/2721571/forms/201638923122771811/subscribe';
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
-  var PDF = (lang === 'cs' || lang === 'sk') ? '/station-guide/STR2G_HYROX_Station_Guide_CZ.pdf' : '/station-guide/STR2G_HYROX_Station_Guide_EN.pdf';
+  var PDF = (lang === 'cs' || lang === 'sk') ? '/station-guide/STR2G_HYROX_Station_Guide_CZ.pdf' : (lang === 'pl' ? '/station-guide/STR2G_HYROX_Station_Guide_PL.pdf' : '/station-guide/STR2G_HYROX_Station_Guide_EN.pdf');
   var PRIV = (lang === 'cs' || lang === 'sk') ? '/cs/ochrana-osobnich-udaju/' : '/privacy/';
   var EN_NOTE = {
     sk: 'Sprievodca je v češtine.',
-    de: 'Der Guide ist auf Englisch.', pl: 'Przewodnik jest po angielsku.', fr: 'Le guide est en anglais.',
+    de: 'Der Guide ist auf Englisch.', fr: 'Le guide est en anglais.',
     es: 'La guía está en inglés.', it: 'La guida è in inglese.', nl: 'De gids is in het Engels.'
   };
   var TXT = {

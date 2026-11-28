@@ -214,7 +214,7 @@
 <meta name="google-site-verification" content="SrmBIZppwrQAD9y8VO0Kd-viE5CwP-86--lh2cew3o4">
 <meta name="google-site-verification" content="Jh70QkTyD7Dq2cxr-DIrMJOG0HXUw_6pjIctD3XOH5E">
 <link rel="canonical" href="https://str2g.com/station-guide/">
-<link rel="alternate" hreflang="en" href="https://str2g.com/station-guide/"><link rel="alternate" hreflang="cs" href="https://str2g.com/cs/pruvodce-stanicemi/"><link rel="alternate" hreflang="x-default" href="https://str2g.com/station-guide/">
+<link rel="alternate" hreflang="en" href="https://str2g.com/station-guide/"><link rel="alternate" hreflang="cs" href="https://str2g.com/cs/pruvodce-stanicemi/"><link rel="alternate" hreflang="pl" href="https://str2g.com/pl/przewodnik-po-stacjach/"><link rel="alternate" hreflang="x-default" href="https://str2g.com/station-guide/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="STR2G HYROX">
@@ -641,11 +641,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 (function () {
   var MAILERLITE_URL = 'https://assets.mailerlite.com/jsonp/2721571/forms/201638923122771811/subscribe';
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
-  var PDF = (lang === 'cs' || lang === 'sk') ? '/station-guide/STR2G_HYROX_Station_Guide_CZ.pdf' : '/station-guide/STR2G_HYROX_Station_Guide_EN.pdf';
+  var PDF = (lang === 'cs' || lang === 'sk') ? '/station-guide/STR2G_HYROX_Station_Guide_CZ.pdf' : (lang === 'pl' ? '/station-guide/STR2G_HYROX_Station_Guide_PL.pdf' : '/station-guide/STR2G_HYROX_Station_Guide_EN.pdf');
   var PRIV = (lang === 'cs' || lang === 'sk') ? '/cs/ochrana-osobnich-udaju/' : '/privacy/';
   var EN_NOTE = {
     sk: 'Sprievodca je v češtine.',
-    de: 'Der Guide ist auf Englisch.', pl: 'Przewodnik jest po angielsku.', fr: 'Le guide est en anglais.',
+    de: 'Der Guide ist auf Englisch.', fr: 'Le guide est en anglais.',
     es: 'La guía está en inglés.', it: 'La guida è in inglese.', nl: 'De gids is in het Engels.'
   };
   var TXT = {

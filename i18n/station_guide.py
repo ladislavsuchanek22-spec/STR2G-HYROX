@@ -12,7 +12,7 @@ from pages import BASE, T, card, faq_html, shead, NET
 import programs
 import guides
 
-URLS = {"en": "/station-guide/", "cs": "/cs/pruvodce-stanicemi/"}
+URLS = {"en": "/station-guide/", "cs": "/cs/pruvodce-stanicemi/", "pl": "/pl/przewodnik-po-stacjach/"}
 
 STATIONS = [
     # klíč průvodce, EN název, CZ název, vzdálenost, EN popis, CZ popis
@@ -69,6 +69,38 @@ C = {
         ],
         locale="cs_CZ",
     ),
+    "pl": dict(
+        title="Darmowy HYROX Station Guide (PDF): wszystkie 8 stacji | STR2G",
+        desc="Darmowy przewodnik po wszystkich 8 stacjach HYROX, 64 strony od trenerów STR2G: technika, najczęstsze błędy, tempo na zawodach i 12 treningów do każdej stacji.",
+        eyebrow="Darmowy PDF · 64 strony",
+        h1=("HYROX Station Guide", "8 stacji. Jeden przewodnik."),
+        lead="Technika, najczęstsze błędy, tempo na zawodach i 12 treningów do każdej stacji HYROX. Z naszej praktyki trenerskiej i własnych startów, w jednym darmowym PDF.",
+        btn="Odbieram przewodnik",
+        inside_h="Co jest w środku",
+        inside_eb="8 rozdziałów",
+        per="Każdy rozdział: dlaczego stacja ma znaczenie, zasady zawodów, technika krok po kroku, sześć najczęstszych błędów i jak je poprawić, jak rozłożyć siły i 12 treningów, w tym sześć z biegiem.",
+        read="Krótka wersja (EN)",
+        who_h="Kto go napisał",
+        who="Ladislav Suchánek i Ria Suchánek Hrušovská, trenerzy HYROX i aktywni zawodnicy stojący za marką STR2G. Trenujemy zawodników online na całym świecie i osobiście w Pradze.",
+        picks_h="Chcesz cały plan?",
+        faq=[
+            ("Czy przewodnik jest naprawdę darmowy?", "Tak. PDF dostajesz w zamian za zapis do newslettera STR2G z poradami HYROX i ofertami. Możesz zrezygnować w każdej chwili jednym kliknięciem."),
+            ("W jakim języku jest przewodnik?", "Po polsku. Wersja angielska jest na stronie angielskiej, czeska na czeskiej."),
+            ("Czy nadaje się dla początkujących?", "Tak. Każdy rozdział zaczyna się od zasad i podstawowej techniki, a potem przechodzi do tempa i treningów. Przyda się na pierwsze zawody i doświadczonym zawodnikom."),
+        ],
+        locale="pl_PL",
+    ),
+}
+
+PL_DESC = {
+    "skierg": "Praca z bioder, damper i jak nie spalić rąk już na pierwszej stacji.",
+    "sled-push": "Pozycja ciała, krótkie kroki i gdzie odpocząć.",
+    "sled-pull": "Ciągnij nogami, pilnuj liny, oszczędzaj chwyt.",
+    "burpee-broad-jumps": "Jeden rytm, liczba skoków, zero nieuznanych powtórzeń.",
+    "rowing": "Nogi, tułów, ramiona i jak wyrównać się w połowie zawodów.",
+    "farmers-carry": "Chwyt, postawa i plan przerw.",
+    "sandbag-lunges": "Długość kroku, zasady i rytm, który utrzymasz.",
+    "wall-balls": "Zasady, technika i jak rozłożyć 100 powtórzeń.",
 }
 
 
@@ -77,7 +109,7 @@ def page(lang, parts):
     c = C[lang]
     u = T[lang]["ui"]
     url = BASE + URLS[lang]
-    home = "/" if lang == "en" else "/cs/"
+    home = {"en": "/", "cs": "/cs/", "pl": "/pl/"}[lang]
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">' for l, p in URLS.items()) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{URLS["en"]}">'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -95,8 +127,8 @@ def page(lang, parts):
     for i, (key, en, cz, dist, den, dcz) in enumerate(STATIONS, 1):
         g = guides.GUIDES.get(key)
         link = f' <a href="{g["slug"]}">{escape(c["read"])} →</a>' if g and not g.get("draft") else ""
-        name = en if lang == "en" else cz
-        desc = den if lang == "en" else dcz
+        name = cz if lang == "cs" else en
+        desc = {"en": den, "cs": dcz}.get(lang) or PL_DESC[key]
         items.append(f'<li><span class="st-no">{i:02d}</span><div><b>{escape(name)}</b> <span class="st-d">{escape(dist)}</span><br>{escape(desc)}{link}</div></li>')
     cards = "".join(card(lang, p, T[lang]["picks"].get(p, "Program")) for p in ["basic", "advanced", "competitor"])
     net = "".join(f'<li><a href="{h}" target="_blank" rel="noopener"><b>{escape(t)}</b></a></li>' for h, t in NET[lang])
@@ -188,7 +220,7 @@ def page(lang, parts):
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
-      <a href="{priv}">{"Ochrana osobních údajů" if lang == "cs" else "Privacy policy"}</a>
+      <a href="{priv}">{ {"cs": "Ochrana osobních údajů", "pl": "Polityka prywatności"}.get(lang, "Privacy policy") }</a>
       <a href="#" onclick="str2gConsentReset();return false;">Cookies</a>
     </div>
   </div>

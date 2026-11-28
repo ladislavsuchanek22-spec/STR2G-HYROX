@@ -1597,6 +1597,7 @@
     <lastmod>2026-10-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/station-guide/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/pruvodce-stanicemi/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/przewodnik-po-stacjach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/station-guide/"/>
   </url>
   <url>
@@ -1604,6 +1605,15 @@
     <lastmod>2026-10-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/station-guide/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/pruvodce-stanicemi/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/przewodnik-po-stacjach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/station-guide/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/przewodnik-po-stacjach/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/station-guide/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/pruvodce-stanicemi/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/przewodnik-po-stacjach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/station-guide/"/>
   </url>
   <url>
