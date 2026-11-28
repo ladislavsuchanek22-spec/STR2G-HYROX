@@ -12,7 +12,7 @@ from pages import BASE, T, card, faq_html, shead, NET
 import programs
 import guides
 
-URLS = {"en": "/station-guide/", "cs": "/cs/pruvodce-stanicemi/", "pl": "/pl/przewodnik-po-stacjach/"}
+URLS = {"en": "/station-guide/", "cs": "/cs/pruvodce-stanicemi/", "pl": "/pl/przewodnik-po-stacjach/", "de": "/de/stationen-guide/"}
 
 STATIONS = [
     # klíč průvodce, EN název, CZ název, vzdálenost, EN popis, CZ popis
@@ -90,6 +90,27 @@ C = {
         ],
         locale="pl_PL",
     ),
+    "de": dict(
+        title="Gratis HYROX Station Guide (PDF): alle 8 Stationen erklärt | STR2G",
+        desc="Gratis Guide zu allen 8 HYROX-Stationen, 64 Seiten von den STR2G-Coaches: Technik, häufigste Fehler, Renntempo und 12 Workouts für jede Station.",
+        eyebrow="Gratis PDF · 64 Seiten",
+        h1=("HYROX Station Guide", "8 Stationen. Ein Guide."),
+        lead="Technik, die häufigsten Fehler, Renntempo und 12 Workouts für jede HYROX-Station. Aus unserer Coaching-Praxis und eigenen Rennen, in einem kostenlosen PDF.",
+        btn="Guide gratis holen",
+        inside_h="Was drin ist",
+        inside_eb="8 Kapitel",
+        per="Jedes Kapitel: warum die Station zählt, die Rennregeln, Technik Schritt für Schritt, sechs häufige Fehler und wie du sie behebst, wie du die Station einteilst und 12 Workouts, sechs davon mit Laufen.",
+        read="Kurzversion (EN)",
+        who_h="Wer ihn geschrieben hat",
+        who="Ladislav Suchánek und Ria Suchánek Hrušovská, HYROX-Coaches und aktive Athleten hinter STR2G. Wir coachen Athleten online weltweit und persönlich in Prag.",
+        picks_h="Willst du den ganzen Plan?",
+        faq=[
+            ("Ist der Guide wirklich gratis?", "Ja. Das PDF bekommst du im Austausch für das Abo des STR2G-Newsletters mit HYROX-Tipps und Angeboten. Abmelden kannst du dich jederzeit mit einem Klick."),
+            ("In welcher Sprache ist der Guide?", "Auf Deutsch. Die englische Version findest du auf der englischen Seite, die tschechische auf der tschechischen."),
+            ("Ist er auch für Einsteiger?", "Ja. Jedes Kapitel beginnt mit den Regeln und der Grundtechnik und geht dann zu Tempo und Workouts. Er hilft beim ersten Rennen genauso wie erfahrenen Athleten."),
+        ],
+        locale="de_DE",
+    ),
 }
 
 PL_DESC = {
@@ -103,13 +124,24 @@ PL_DESC = {
     "wall-balls": "Zasady, technika i jak rozłożyć 100 powtórzeń.",
 }
 
+DE_DESC = {
+    "skierg": "Arbeit aus der Hüfte, Damper und wie du dir an Station eins nicht die Arme zerstörst.",
+    "sled-push": "Körperposition, kurze Schritte und wo du Pause machst.",
+    "sled-pull": "Zieh mit den Beinen, achte aufs Seil, spar den Griff.",
+    "burpee-broad-jumps": "Ein Rhythmus, Anzahl Sprünge, keine No-Reps.",
+    "rowing": "Beine, Rumpf, Arme und wie du dich zur Halbzeit sortierst.",
+    "farmers-carry": "Griff, Haltung und ein Pausenplan.",
+    "sandbag-lunges": "Schrittlänge, Regeln und ein Rhythmus, den du hältst.",
+    "wall-balls": "Regeln, Technik und wie du 100 Wiederholungen aufteilst.",
+}
+
 
 def page(lang, parts):
     tracking, style, fonts, verify, icons = parts
     c = C[lang]
     u = T[lang]["ui"]
     url = BASE + URLS[lang]
-    home = {"en": "/", "cs": "/cs/", "pl": "/pl/"}[lang]
+    home = {"en": "/", "cs": "/cs/", "pl": "/pl/", "de": "/de/"}[lang]
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">' for l, p in URLS.items()) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{URLS["en"]}">'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -128,7 +160,7 @@ def page(lang, parts):
         g = guides.GUIDES.get(key)
         link = f' <a href="{g["slug"]}">{escape(c["read"])} →</a>' if g and not g.get("draft") else ""
         name = cz if lang == "cs" else en
-        desc = {"en": den, "cs": dcz}.get(lang) or PL_DESC[key]
+        desc = {"en": den, "cs": dcz}.get(lang) or {"pl": PL_DESC, "de": DE_DESC}[lang][key]
         items.append(f'<li><span class="st-no">{i:02d}</span><div><b>{escape(name)}</b> <span class="st-d">{escape(dist)}</span><br>{escape(desc)}{link}</div></li>')
     cards = "".join(card(lang, p, T[lang]["picks"].get(p, "Program")) for p in ["basic", "advanced", "competitor"])
     net = "".join(f'<li><a href="{h}" target="_blank" rel="noopener"><b>{escape(t)}</b></a></li>' for h, t in NET[lang])
@@ -220,7 +252,7 @@ def page(lang, parts):
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
-      <a href="{priv}">{ {"cs": "Ochrana osobních údajů", "pl": "Polityka prywatności"}.get(lang, "Privacy policy") }</a>
+      <a href="{priv}">{ {"cs": "Ochrana osobních údajů", "pl": "Polityka prywatności", "de": "Datenschutz"}.get(lang, "Privacy policy") }</a>
       <a href="#" onclick="str2gConsentReset();return false;">Cookies</a>
     </div>
   </div>
