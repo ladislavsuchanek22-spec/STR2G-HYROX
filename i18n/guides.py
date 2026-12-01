@@ -473,7 +473,7 @@ GUIDES = {
         ],
     ),
     "wall-balls": dict(
-        draft=True, station=True,
+        draft=False, station=True,
         slug="/guides/hyrox-wall-balls/",
         title="HYROX Wall Balls: Standards, Technique & How to Pace 100 Reps | STR2G",
         desc="HYROX wall balls: ball weights and target heights for every division, the movement standard, technique that saves your legs and how to split 100 reps.",
