@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Emma · London Youngstars · závodní stopky</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Barlow+Condensed:ital,wght@1,900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--s1:#161613;--s2:#1E1D19;--line:#2C2B26;--fg:#F2F0E8;--mut:#9A978F;--gold:#C9A950;--sig:#E5484D}
+*{box-sizing:border-box;margin:0;padding:0;border-radius:0}
+html,body{background:var(--bg);color:var(--fg);font-family:Archivo,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{max-width:560px;margin:0 auto;padding:16px 16px 40px;min-height:100vh}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;text-transform:uppercase;letter-spacing:.12em}
+.disp{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;line-height:.88}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:10px}
+.wm{font-size:28px}.wm b{color:var(--gold)}
+.top .mono{font-size:9px;color:var(--mut);text-align:right}
+.eyebrow{font-size:10px;color:var(--gold);margin-top:18px}
+.clock{font-size:104px;margin-top:6px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.clock small{font-size:44px;color:var(--mut)}
+.state{font-size:10px;color:var(--mut);margin-top:6px;min-height:14px}
+.now{border:1px solid var(--line);background:var(--s1);margin-top:16px;padding:14px}
+.now .lbl{font-size:9px;color:var(--mut)}
+.now .name{font-size:34px;margin-top:6px}
+.now .row{display:flex;gap:18px;margin-top:12px}
+.now .row div{flex:1}
+.now .v{font-size:30px;display:block;margin-top:4px;font-variant-numeric:tabular-nums}
+.late{color:var(--sig)}.ok{color:var(--gold)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.big{display:block;width:100%;background:var(--gold);color:#050505;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:34px;line-height:1;padding:26px 12px;margin-top:14px;touch-action:manipulation}
+.big:active{background:#b39540}
+.big[disabled]{background:var(--s2);color:var(--mut)}
+.sub{display:flex;gap:10px;margin-top:10px}
+.ghost{flex:1;border:1px solid var(--line);padding:13px 8px;font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:10px;color:var(--fg);touch-action:manipulation}
+.ghost:active{background:var(--s2)}
+.stats{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin-top:16px}
+.stats div{padding:12px 14px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats .l{font-size:9px;color:var(--mut);display:block}
+.stats .n{font-size:40px;display:block;margin-top:6px;font-variant-numeric:tabular-nums}
+.stats .x{font-size:9px;color:var(--mut);display:block;margin-top:6px}
+.sec{margin-top:26px}.sec .num{font-size:10px;color:var(--gold)}
+h2{font-size:26px;margin-top:4px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:8.5px;color:var(--mut);text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th.r,td.r{text-align:right}
+td{padding:9px 6px;border-bottom:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+td.t{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;color:var(--mut)}
+td.a{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:900;font-style:italic;font-size:21px;line-height:1}
+td.d{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px}
+tr.cur td{background:var(--s1)}
+tr.cur td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+tr.done td.nm{color:var(--mut)}
+.set{border:1px solid var(--line);margin-top:12px;padding:14px}
+.set label{display:block;font-size:9px;color:var(--mut);margin-bottom:6px}
+.set .f{margin-bottom:14px}
+input{font:inherit;font-size:16px;color:var(--fg);background:var(--s2);border:1px solid var(--line);padding:11px 10px;width:100%;color-scheme:dark}
+.hint{font-size:12.5px;color:var(--mut);line-height:1.45;margin-top:8px}
+.confirm{display:none;border:1px solid var(--sig);padding:12px;margin-top:10px;font-size:13px}
+.confirm.on{display:block}
+.foot{margin-top:28px;border-top:1px solid var(--line);padding-top:10px;font-size:9px;color:var(--mut);display:flex;justify-content:space-between}
+@media (max-width:380px){.clock{font-size:86px}.big{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="disp wm">STR<b>2</b>G</div><div class="mono">HYROX Youngstars · London Excel<br>Emma Hrušovská · 112508</div></div>
+
+<div class="mono eyebrow" id="eyebrow">Čas závodu</div>
+<div class="disp clock" id="clock">0:00<small>.0</small></div>
+<div class="mono state" id="state"></div>
+
+<div class="now" id="nowBox">
+  <div class="mono lbl" id="nowLbl">Teď</div>
+  <div class="disp name" id="nowName">—</div>
+  <div class="row">
+    <div><span class="mono lbl">Plán checkpointu</span><span class="disp v" id="nowTarget">—</span></div>
+    <div><span class="mono lbl">Proti plánu</span><span class="disp v" id="nowDelta">—</span></div>
+  </div>
+</div>
+
+<button class="big" id="mainBtn">Start teď</button>
+<div class="sub">
+  <button class="ghost" id="undoBtn">Zpět o krok</button>
+  <button class="ghost" id="resetBtn">Reset</button>
+</div>
+<div class="confirm" id="confirm">
+  Smazat měření a začít znovu?
+  <div class="sub"><button class="ghost" id="yesReset">Ano, smazat</button><button class="ghost" id="noReset">Ne</button></div>
+</div>
+
+<div class="stats">
+  <div><span class="mono l">Odhad cíle</span><span class="disp n" id="proj">—</span><span class="mono x" id="projX">zbytek podle plánu</span></div>
+  <div><span class="mono l">Odhad podle tempa</span><span class="disp n" id="proj2">—</span><span class="mono x" id="proj2X">když udrží poměr</span></div>
+</div>
+
+<div class="sec"><div class="mono num">01</div><h2 class="disp">Checkpointy.</h2></div>
+<table>
+  <thead><tr><th>Checkpoint</th><th class="r">Plán</th><th class="r">Čas</th><th class="r">+/−</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table>
+<div class="sub"><button class="ghost" id="copyBtn">Zkopírovat mezičasy</button></div>
+
+<div class="sec"><div class="mono num">02</div><h2 class="disp">Nastavení.</h2></div>
+<div class="set">
+  <div class="f">
+    <label class="mono" for="startAt">Automatický start (datum a čas vlny)</label>
+    <input type="datetime-local" id="startAt" step="1">
+    <p class="hint">Stopky se spustí samy v nastavený čas. Počítá se čas telefonu: v Londýně je vlna v 11:25, na pražském čase to je 12:25. Když vlna vyběhne jindy, zmáčkni Start teď.</p>
+  </div>
+  <div class="f" style="margin-bottom:0">
+    <label class="mono" for="goal">Cílový čas (m:ss)</label>
+    <input type="text" id="goal" inputmode="numeric" value="12:10">
+    <p class="hint">Výchozí je 12:10, nejrychlejší čas startovky. Jiný čas přepočítá všechny checkpointy ve stejném poměru.</p>
+  </div>
+</div>
+
+<div class="foot mono"><span>Stronger together.</span><span>Mezičasy: London Olympia 25/26</span></div>
+
+<script>
+(function(){
+var CP=[
+ ['Doběh na SkiErg','Run 1',75],
+ ['SkiErg hotovo','400 m',219],
+ ['Sled Push hotovo','15 m',250],
+ ['Sled Drag hotovo','15 m',298],
+ ['Burpee Broad Jumps hotovo','20 m',357],
+ ['Doběh na Row','Run 2',416],
+ ['Row hotovo','300 m',544],
+ ['Farmers Carry hotovo','50 m',573],
+ ['Lunges hotovo','20 m',612],
+ ['Doběh na Wall Balls','Run 3',674],
+ ['Cíl','Wall Balls',730]
+];
+var BASE=730, KEY='str2g-emma-london-v1';
+var S={startAt:null,started:false,splits:[],goal:730};
+function load(){try{var j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&typeof j==='object'){S.startAt=j.startAt||null;S.started=!!j.started;S.splits=Array.isArray(j.splits)?j.splits:[];S.goal=j.goal||730;}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function $(id){return document.getElementById(id);}
+function T(i){return CP[i][2]*S.goal/BASE;}
+function fmt(s,dec){if(s==null||isNaN(s))return '—';var neg=s<0;s=Math.abs(s);var m=Math.floor(s/60),r=s-m*60;var w=Math.floor(r+(dec?0:0.5));if(!dec&&w===60){m++;w=0;}var out=m+':'+(w<10?'0':'')+w;return (neg?'−':'')+out;}
+function fmtD(d){var a=Math.round(Math.abs(d));if(a===0)return '±0:00';return (d>0?'+':'−')+fmt(a);}
+function parseGoal(v){var m=String(v).trim().match(/^(\d{1,2})[:.,](\d{2})$/);if(!m)return null;var s=(+m[1])*60+(+m[2]);return s>=300&&s<=3600?s:null;}
+function elapsed(){return S.started&&S.startAt?(Date.now()-S.startAt)/1000:0;}
+function toLocalInput(ms){var d=new Date(ms),p=function(n){return (n<10?'0':'')+n;};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'T'+p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());}
+
+function buildRows(){
+  var h='';
+  for(var i=0;i<CP.length;i++){
+    h+='<tr id="r'+i+'"><td class="nm">'+CP[i][0]+'<br><span class="mono" style="font-size:8.5px;color:var(--mut)">'+CP[i][1]+'</span></td><td class="t r" id="t'+i+'"></td><td class="a r" id="a'+i+'"></td><td class="d r" id="d'+i+'"></td></tr>';
+  }
+  $('rows').innerHTML=h;
+}
+function renderStatic(){
+  var n=S.splits.length;
+  for(var i=0;i<CP.length;i++){
+    $('t'+i).textContent=fmt(T(i));
+    var tr=$('r'+i);tr.className=i<n?'done':(i===n&&S.started?'cur':'');
+    if(i<n){var d=S.splits[i]-T(i);$('a'+i).textContent=fmt(S.splits[i]);$('d'+i).textContent=fmtD(d);$('d'+i).className='d r '+(Math.round(d)>0?'late':'ok');}
+    else{$('a'+i).textContent='';$('d'+i).textContent='';}
+  }
+  var done=n>=CP.length,b=$('mainBtn');
+  if(!S.started){b.textContent='Start teď';b.disabled=false;}
+  else if(done){b.textContent='Hotovo';b.disabled=true;}
+  else{b.textContent=CP[n][0];b.disabled=false;}
+  $('goal').value=fmt(S.goal);
+  $('startAt').value=S.startAt&&!S.started?toLocalInput(S.startAt):(S.startAt?toLocalInput(S.startAt):'');
+}
+function tick(){
+  var now=Date.now(),n=S.splits.length,done=n>=CP.length;
+  if(!S.started&&S.startAt&&now>=S.startAt){S.started=true;save();renderStatic();}
+  var clock=$('clock');
+  if(!S.started){
+    if(S.startAt){var left=(S.startAt-now)/1000;$('eyebrow').textContent='Do startu';
+      var hh=Math.floor(left/3600);clock.innerHTML=(hh>0?hh+':'+('0'+Math.floor(left%3600/60)).slice(-2)+':'+('0'+Math.floor(left%60)).slice(-2):fmt(Math.ceil(left)));
+      $('state').textContent='Automatický start '+new Date(S.startAt).toLocaleString('cs-CZ',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+    }else{$('eyebrow').textContent='Čas závodu';clock.innerHTML='0:00<small>.0</small>';$('state').textContent='Nastav čas vlny dole, nebo zmáčkni Start teď';}
+    $('nowLbl').textContent='První úsek';$('nowName').textContent=CP[0][0];$('nowTarget').textContent=fmt(T(0));$('nowDelta').textContent='—';$('nowDelta').className='disp v';
+    $('proj').textContent=fmt(S.goal);$('proj2').textContent='—';
+    return;
+  }
+  var e=done?S.splits[n-1]:elapsed();
+  $('eyebrow').textContent=done?'Výsledný čas':'Čas závodu';
+  var m=Math.floor(e/60),s=e-m*60,w=Math.floor(s),t=Math.floor((s-w)*10);
+  clock.innerHTML=m+':'+(w<10?'0':'')+w+'<small>.'+t+'</small>';
+  $('state').textContent=done?'Závod dokončen':'Checkpoint '+(n+1)+' z '+CP.length;
+  var last=n?S.splits[n-1]:0,total=T(CP.length-1);
+  if(done){
+    var fd=last-total;
+    $('nowLbl').textContent='Cíl';$('nowName').textContent=fmt(last);$('nowTarget').textContent=fmt(total);
+    $('nowDelta').textContent=fmtD(fd);$('nowDelta').className='disp v '+(Math.round(fd)>0?'late':'ok');
+    $('proj').textContent=fmt(last);$('projX').textContent='výsledek';$('proj2').textContent=fmtD(fd);$('proj2X').textContent='proti cíli '+fmt(total);
+    return;
+  }
+  var tgt=T(n),d=e-tgt;
+  $('nowLbl').textContent='Teď · '+CP[n][1];$('nowName').textContent=CP[n][0];$('nowTarget').textContent=fmt(tgt);
+  // live delta: before the checkpoint target show how the last checkpoint went; after it, show the growing loss
+  var shown=d>0?d:(n?S.splits[n-1]-T(n-1):0);
+  $('nowDelta').textContent=(n||d>0)?fmtD(shown):'—';$('nowDelta').className='disp v '+(Math.round(shown)>0?'late':'ok');
+  var seg=tgt-(n?T(n-1):0);
+  var proj=Math.max(e,last+seg)+(total-tgt);
+  $('proj').textContent=fmt(proj);$('projX').textContent='zbytek podle plánu';
+  if(n){var ratio=last/T(n-1);var p2=Math.max(last+(total-T(n-1))*ratio,proj-(total-tgt)+(total-tgt)*ratio);$('proj2').textContent=fmt(p2);$('proj2X').textContent='když udrží poměr';}
+  else{$('proj2').textContent='—';}
+}
+function press(){
+  if(!S.started){S.startAt=Date.now();S.started=true;S.splits=[];save();renderStatic();tick();return;}
+  if(S.splits.length>=CP.length)return;
+  var e=elapsed(),last=S.splits.length?S.splits[S.splits.length-1]:0;
+  if(e-last<1.5)return; // guard against a double tap
+  S.splits.push(Math.round(e*10)/10);save();renderStatic();tick();
+  try{if(navigator.vibrate)navigator.vibrate(40);}catch(x){}
+}
+function undo(){
+  if(S.splits.length){S.splits.pop();}
+  else if(S.started){S.started=false;S.startAt=null;}
+  save();renderStatic();tick();
+}
+function reset(){S.started=false;S.startAt=null;S.splits=[];save();renderStatic();tick();}
+function copy(){
+  var L=['Emma · London Youngstars · cíl '+fmt(S.goal)];
+  for(var i=0;i<CP.length;i++){var a=S.splits[i];L.push(('0'+(i+1)).slice(-2)+' '+CP[i][0]+' · plán '+fmt(T(i))+(a!=null?' · čas '+fmt(a)+' ('+fmtD(a-T(i))+')':''));}
+  var b=$('copyBtn'),txt=L.join('\n');
+  function ok(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Zkopírovat mezičasy';},1800);}
+  function fail(){b.textContent='Kopírování nejde';setTimeout(function(){b.textContent='Zkopírovat mezičasy';},1800);}
+  try{navigator.clipboard.writeText(txt).then(ok,fail);}catch(x){fail();}
+}
+var wl=null;
+function wake(){try{if(navigator.wakeLock&&!wl){navigator.wakeLock.request('screen').then(function(l){wl=l;l.addEventListener('release',function(){wl=null;});},function(){});}}catch(x){}}
+
+load();buildRows();renderStatic();tick();setInterval(tick,100);
+$('mainBtn').addEventListener('click',function(){wake();press();});
+$('undoBtn').addEventListener('click',undo);
+$('resetBtn').addEventListener('click',function(){$('confirm').classList.add('on');});
+$('noReset').addEventListener('click',function(){$('confirm').classList.remove('on');});
+$('yesReset').addEventListener('click',function(){$('confirm').classList.remove('on');reset();});
+$('copyBtn').addEventListener('click',copy);
+$('startAt').addEventListener('change',function(){
+  wake();
+  if(S.started&&S.splits.length)return renderStatic();
+  var v=this.value;if(!v){S.startAt=null;S.started=false;}else{var ms=new Date(v).getTime();if(!isNaN(ms)){S.startAt=ms;S.started=false;}}
+  save();renderStatic();tick();
+});
+$('goal').addEventListener('change',function(){var g=parseGoal(this.value);if(g){S.goal=g;save();}renderStatic();tick();});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&S.started)wake();});
+})();
+</script>
+</body>
+</html>

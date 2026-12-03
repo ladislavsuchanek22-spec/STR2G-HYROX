@@ -46,3 +46,9 @@
   for = "/free-week/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# Závodní stopky pro Youngstars (interní nástroj coache): nepouštět do vyhledávačů
+[[headers]]
+  for = "/youngstartimer/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
