@@ -35,6 +35,25 @@ NET["de"] = [("https://hyrox-prague.eu/de/", "HYROX Prague"), ("https://hyroxtra
 NET["pl"] = [("https://hyrox-prague.eu/pl/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/pl/", "HYROX Training Club"),
              ("https://formfactorygames.cz/pl/", "Form Factory Games"), ("https://www.ladislavsuchanek.cz/pl/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
 NET["fr"] = NET["es"] = NET["it"] = NET["nl"] = NET["en"]
+
+# IONTMAX: malý partnerský řádek v patičce (kód STRONG10), otevírá se v novém okně
+PARTNER = {
+    "en": ("Hydration partner", "10% off at iontmax.com with code"),
+    "cs": ("Partner pro hydrataci", "−10 % na iontmax.com s kódem"),
+    "sk": ("Partner pre hydratáciu", "−10 % na iontmax.com s kódom"),
+    "de": ("Hydration-Partner", "10 % Rabatt auf iontmax.com mit Code"),
+    "pl": ("Partner nawodnienia", "−10% na iontmax.com z kodem"),
+    "es": ("Partner de hidratación", "10 % de descuento en iontmax.com con el código"),
+    "fr": ("Partenaire hydratation", "−10 % sur iontmax.com avec le code"),
+    "it": ("Partner per l’idratazione", "10% di sconto su iontmax.com con il codice"),
+    "nl": ("Hydratatiepartner", "10% korting op iontmax.com met code"),
+}
+
+
+def partner_html(lang):
+    h, t = PARTNER.get(lang, PARTNER["en"])
+    return (f'<div class="foot-partner"><p class="net-h">{escape(h)}</p><a href="https://www.iontmax.com/" target="_blank" rel="sponsored noopener">'
+            f'<b>IONTMAX</b><span>{escape(t)}</span><code>STRONG10</code><i aria-hidden="true">↗</i></a></div>')
 for _l, _v in NET.items():
     NET[_l] = [(("https://riahrusovska.cz/" if _l in ("cs", "sk") else "https://riahrusovska.cz/en/") if u == "RIA" else u, n) for u, n in _v]
     NET[_l] = [(("https://strongertogether.cz/" if _l in ("cs", "sk") else "https://strongertogether.cz/en/") if u == "ST" else u, n) for u, n in NET[_l]]
@@ -334,6 +353,7 @@ def page(lang, kind, parts):
   <div class="wrap">
     {progs}<nav class="guides" aria-label="Guides"><a href="{SLUGS["plan"][lang]}"{" aria-current=\"page\"" if kind == "plan" else ""}>{escape(u["plan_link"])}</a><a href="{SLUGS["coach"][lang]}"{" aria-current=\"page\"" if kind == "coach" else ""}>{escape(u["coach_link"])}</a><a href="{__import__("hub").HUB.get(lang, home + "#programs")}">{u["programs"]}</a>{__import__("guides").nav(lang)}</nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
+    {partner_html(lang)}
     <div style="display:flex;align-items:center;gap:12px"><img loading="lazy" src="/favicon.svg?v=2" alt="" width="26" height="26" style="border:1px solid var(--line);border-radius:6px"><span>© 2026 STR2G · Stronger Together · Strong Coach</span></div>
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
