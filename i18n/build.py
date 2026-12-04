@@ -163,7 +163,7 @@ HOMES = {l: (f"{BASE}/" if l == "en" else f"{BASE}/{l}/") for l in ALL}
 LASTMOD = "2026-10-23"
 def _entry(loc, alts):
     links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in alts.items())
-    links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{alts["en"]}"/>'
+    links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{alts.get("en", next(iter(alts.values())))}"/>'
     return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{LASTMOD}</lastmod>{links}\n  </url>"
 entries = []
 for group in (HOMES, {l: BASE + SLUGS["plan"][l] for l in ALL}, {l: BASE + SLUGS["coach"][l] for l in ALL}):
@@ -185,8 +185,9 @@ for l in _hub:
     entries.append(_entry(_hub[l], _hub))
 # ---- anglické průvodce (i18n/guides.py), koncepty (draft) se negenerují
 import guides
-for _u in guides.build(ROOT, _tr_parts):
-    entries.append(_entry(_u, {"en": _u}))
+for _u, _gl in guides.build(ROOT, _tr_parts):
+    entries.append(_entry(_u, {_gl: _u}))
+guides.localize_homes(ROOT)
 # ---- landing page lead magnetu HYROX Station Guide (/station-guide/, /cs/pruvodce-stanicemi/)
 import station_guide
 _sg = station_guide.build(ROOT, _tr_parts)
