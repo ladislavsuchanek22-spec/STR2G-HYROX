@@ -5,7 +5,7 @@ Zveřejnění: v GUIDES nastav draft=False a spusť python3 i18n/build.py.
 """
 import json
 from html import escape
-from pages import BASE, T, card, faq_html, shead, ul, NET, extract  # noqa: F401
+from pages import partner_html, BASE, T, card, faq_html, shead, ul, NET, extract  # noqa: F401
 import programs
 
 RULEBOOK = '<a href="https://hyrox.com/rulebook/" target="_blank" rel="noopener">HYROX rulebook</a>'
@@ -647,6 +647,7 @@ def page(g, parts, key=None):
   <div class="wrap">
     {progs}<nav class="guides" aria-label="Guides"><a href="/hyrox-training-plan/">HYROX training plan</a><a href="/online-hyrox-coach/">Online HYROX coach</a><a href="/programs/">HYROX training programs</a>{nav("en")}</nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
+    {partner_html("en")}
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
