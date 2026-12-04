@@ -512,14 +512,21 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 .net span{font-family:var(--body);font-size:14px;line-height:1.35;color:var(--muted)}
 .net i{font-style:normal;color:var(--muted)}
 .net a:hover b{color:var(--accent)}
-.foot-partner{flex-basis:100%;padding-bottom:22px;margin-bottom:6px;border-bottom:1px solid var(--line)}
-.foot-partner .net-h{margin-bottom:8px}
-.foot-partner a{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;color:var(--fg)}
-.foot-partner b{font-family:var(--display);font-style:italic;font-weight:800;font-size:18px;line-height:1;text-transform:uppercase}
-.foot-partner span{font-family:var(--body);font-size:13px;color:var(--muted)}
-.foot-partner code{font-family:var(--mono);font-size:12px;color:var(--fg);border:1px dashed var(--accent);padding:1px 6px}
-.foot-partner i{font-style:normal;color:var(--muted)}
-.foot-partner a:hover b{color:var(--accent)}
+/* IONTMAX partner banner (černý) */
+.ix-ban{flex-basis:100%;position:relative;overflow:hidden;display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin:4px 0 10px;padding:18px 24px 22px;background:#0F0F0E;color:#fff;border:1px solid #2E2D29;border-radius:4px;text-decoration:none;font-family:var(--body)}
+.ix-ban__brand{display:flex;flex-direction:column;gap:6px;flex:0 0 auto}
+.ix-ban__logo{font-family:var(--display);font-style:italic;font-weight:900;font-size:30px;line-height:.9;color:#fff}
+.ix-ban__eye{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#C9A950}
+.ix-ban__t{flex:1 1 260px;font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:26px;line-height:1;color:#fff}
+.ix-ban__offer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.ix-ban__pct{font-family:var(--display);font-style:italic;font-weight:900;font-size:34px;line-height:1;color:#C9A950;white-space:nowrap;text-transform:uppercase}
+.ix-ban__note{font-size:13px;color:#A19E96;max-width:130px;line-height:1.25}
+.ix-ban__code{font:700 14px/1 var(--mono);letter-spacing:.06em;color:#fff;border:2px dashed #C9A950;padding:8px 10px;white-space:nowrap}
+.ix-ban__btn{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:15px;padding:11px 18px;background:#C9A950;color:#050505;white-space:nowrap}
+.ix-ban__btn i{font-style:normal}
+.ix-ban__stripe{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#00C600 0 25%,#F7C600 25% 50%,#F58220 50% 75%,#F71241 75%)}
+.ix-ban:hover .ix-ban__btn{background:#fff}
+@media (max-width:640px){.ix-ban{padding:16px 16px 20px}.ix-ban__t{font-size:22px;flex-basis:100%}.ix-ban__pct{font-size:28px}}
 .coach .coach-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 20px}
 .coach .coach-links .ig{margin-top:0}
 .shead p a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:3px}
@@ -710,7 +717,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     <nav class="prog-nav guides" aria-label="Programmi"><a href="/it/programmi/hyrox-basic/">HYROX Basic</a><a href="/it/programmi/hyrox-competitor/">HYROX Competitor</a><a href="/it/programmi/hyrox-pro-athlete/">HYROX Pro Athlete</a><a href="/it/programmi/12-settimane-hyrox-race-prep/">HYROX Race Prep 12 settimane</a><a href="/it/programmi/12-settimane-hyrox-advanced/">HYROX Advanced 12 settimane</a><a href="/it/programmi/8-settimane-hyrox-singles/">HYROX Singles 8 settimane</a><a href="/it/programmi/8-settimane-hyrox-doubles/">HYROX Doubles 8 settimane</a><a href="/it/programmi/corsa-per-hyrox/" aria-current="page">Running for HYROX 2.0</a><a href="/it/programmi/hyrox-taper/">HYROX Taper 2.0 (2 settimane)</a></nav>
     <nav class="guides" aria-label="Guides"><a href="/it/programma-allenamento-hyrox/">Programma allenamento HYROX</a><a href="/it/coach-hyrox-online/">Coach HYROX online</a><a href="/it/#programs">Programmi</a></nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul><li><a href="https://hyrox-prague.eu/" target="_blank" rel="noopener"><b>HYROX Prague</b></a></li><li><a href="https://hyroxtrainingclub.cz/en/" target="_blank" rel="noopener"><b>HYROX Training Club</b></a></li><li><a href="https://formfactorygames.cz/en/" target="_blank" rel="noopener"><b>Form Factory Games</b></a></li><li><a href="https://www.ladislavsuchanek.cz/en/" target="_blank" rel="noopener"><b>Ladislav Suchánek</b></a></li><li><a href="https://riahrusovska.cz/en/" target="_blank" rel="noopener"><b>Ria Suchánek Hrušovská</b></a></li><li><a href="https://strongertogether.cz/en/" target="_blank" rel="noopener"><b>Stronger Together</b></a></li><li><a href="https://xenomczech.cz/en/" target="_blank" rel="noopener"><b>STR2G TEN</b></a></li></ul></nav>
-    <div class="foot-partner"><p class="net-h">Partner per l’idratazione</p><a href="https://www.iontmax.com/" target="_blank" rel="sponsored noopener"><b>IONTMAX</b><span>10% di sconto su iontmax.com con il codice</span><code>STRONG10</code><i aria-hidden="true">↗</i></a></div>
+    <a class="ix-ban" href="https://www.iontmax.com/" target="_blank" rel="sponsored noopener"><span class="ix-ban__brand"><b class="ix-ban__logo">IONTMAX</b><span class="ix-ban__eye">Partner per l’idratazione</span></span><span class="ix-ban__t">Non si corre un HYROX a serbatoio vuoto.</span><span class="ix-ban__offer"><span class="ix-ban__pct">−10%</span><span class="ix-ban__note">su iontmax.com con il mio codice</span><span class="ix-ban__code">STRONG10</span><span class="ix-ban__btn">Acquista<i aria-hidden="true"> ↗</i></span></span><span class="ix-ban__stripe" aria-hidden="true"></span></a>
     <div style="display:flex;align-items:center;gap:12px"><img loading="lazy" src="/favicon.svg?v=2" alt="" width="26" height="26" style="border:1px solid var(--line);border-radius:6px"><span>© 2026 STR2G · Stronger Together · Strong Coach</span></div>
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
