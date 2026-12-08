@@ -1595,30 +1595,884 @@
   <url>
     <loc>https://str2g.com/cs/clanky/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/athx-zavod-co-to-je/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/athx-vs-hyrox/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/xenom-desetiboj-fitness/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/z-hyroxu-na-xenom/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/crossfit-treninkovy-plan/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/athx-explained/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/xenom-explained/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/hyrox-to-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/articles/crossfit-training-plan/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/athx-co-to-je/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/xenom-desatboj-fitness/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/z-hyroxu-na-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/clanky/crossfit-treningovy-plan/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/athx-erklaert/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/xenom-erklaert/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/von-hyrox-zu-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/artikel/crossfit-trainingsplan/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/athx-co-to-jest/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/z-hyrox-na-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/artykuly/plan-treningowy-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/athx-explique/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/xenom-explique/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/du-hyrox-au-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/fr/articles/programme-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/athx-que-es/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/xenom-que-es/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/de-hyrox-a-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/es/articulos/plan-entrenamiento-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/athx-cos-e/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/xenom-cos-e/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/da-hyrox-a-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/it/articoli/programma-allenamento-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/hyrox-athx-xenom-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-vs-athx-vs-xenom-vs-crossfit/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/wat-is-athx/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-zavod-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-co-to-je/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-co-to-jest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-athx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/athx-vs-hyrox/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/athx-vs-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/athx-vs-hyrox/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/wat-is-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/xenom-desetiboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/xenom-explained/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/xenom-desatboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/xenom-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/xenom-dziesiecioboj-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/xenom-explique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/xenom-que-es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/xenom-cos-e/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/wat-is-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/xenom-explained/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/z-hyroxu-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/von-hyrox-zu-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/z-hyrox-na-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/du-hyrox-au-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/de-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/da-hyrox-a-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/van-hyrox-naar-xenom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/hyrox-to-xenom/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/nl/artikelen/crossfit-trainingsschema/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/clanky/crossfit-treninkovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/articles/crossfit-training-plan/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/clanky/crossfit-treningovy-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/artikel/crossfit-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/artykuly/plan-treningowy-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://str2g.com/fr/articles/programme-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://str2g.com/es/articulos/plan-entrenamiento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://str2g.com/it/articoli/programma-allenamento-crossfit/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://str2g.com/nl/artikelen/crossfit-trainingsschema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/articles/crossfit-training-plan/"/>
   </url>
   <url>
     <loc>https://str2g.com/station-guide/</loc>
