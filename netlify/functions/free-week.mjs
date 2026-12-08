@@ -1,6 +1,7 @@
 // /api/free-week – ukázkový týden zdarma: nejvýš 2 různé programy na jeden e-mail.
 //   POST { email, program }  -> { ok: true, url, isNew }  nebo  { ok: false, limit: true, have: [id, …] }
 //   GET  ?t=<token>          -> PDF (odkaz platí 24 hodin)
+//   GET  ?ad=raceprep        -> PDF rovnou, pro děkovací obrazovku formuláře v Meta reklamě
 // PDF nejsou veřejné soubory: leží v netlify/free-week/ (web je vrací jako 404) a vydává je jen tahle funkce.
 // E-mail se neukládá čitelně, jen jeho otisk (SHA-256) a seznam programů, které si k němu člověk vzal.
 import { getStore } from "@netlify/blobs";
@@ -24,6 +25,9 @@ const PROGRAMS = {
   running: "running-for-hyrox.pdf",
   taper: "hyrox-taper.pdf",
 };
+
+// Programy, které jdou stáhnout přímo odkazem z formuláře v Meta reklamě (?ad=<id>)
+const AD_PROGRAMS = ["raceprep"];
 
 // Náhledy a větve mají vlastní úložiště, testování nesahá na ostrá data.
 function fwStore(context) {
@@ -64,24 +68,34 @@ async function readPdf(file) {
   throw new Error("PDF not bundled: " + file);
 }
 
+const pdfResponse = (pdf, file) =>
+  new Response(pdf, {
+    headers: {
+      "content-type": "application/pdf",
+      "content-disposition": `attachment; filename="STR2G-${file}"`,
+      "cache-control": "private, no-store",
+      "x-robots-tag": "noindex, nofollow",
+    },
+  });
+
 export default async (req, context) => {
   const store = fwStore(context);
 
   if (req.method === "GET") {
+    // Odkaz z děkovací obrazovky formuláře v Meta reklamě: kontakt už člověk nechal ve formuláři,
+    // PDF dostane hned. Jen pro programy z AD_PROGRAMS.
+    const ad = new URL(req.url).searchParams.get("ad") || "";
+    if (ad) {
+      if (!AD_PROGRAMS.includes(ad)) return json({ error: "bad link" }, 400);
+      try { return pdfResponse(await readPdf(PROGRAMS[ad]), PROGRAMS[ad]); }
+      catch (err) { console.error(err); return json({ error: "unavailable" }, 503); }
+    }
     const token = new URL(req.url).searchParams.get("t") || "";
     if (!/^[0-9a-f-]{36}$/.test(token)) return json({ error: "bad link" }, 400);
     const rec = await store.get(`t/${token}`, { type: "json" });
     if (!rec || !PROGRAMS[rec.p] || rec.exp < Date.now()) return json({ error: "link expired" }, 410);
     try {
-      const pdf = await readPdf(PROGRAMS[rec.p]);
-      return new Response(pdf, {
-        headers: {
-          "content-type": "application/pdf",
-          "content-disposition": `attachment; filename="STR2G-${PROGRAMS[rec.p]}"`,
-          "cache-control": "private, no-store",
-          "x-robots-tag": "noindex, nofollow",
-        },
-      });
+      return pdfResponse(await readPdf(PROGRAMS[rec.p]), PROGRAMS[rec.p]);
     } catch (err) {
       console.error(err);
       return json({ error: "unavailable" }, 503);
