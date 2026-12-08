@@ -54,6 +54,15 @@ def _plain(text, n=300):
     return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
+def _articles():
+    try:
+        import clanky
+        return clanky.links_html()
+    except Exception as e:  # články nesmí shodit storefront
+        print(f"storefront_static: články nevloženy ({e})")
+        return ""
+
+
 def build(root):
     progs = app_store.load()
     space = app_store.load_space()
@@ -99,6 +108,7 @@ def build(root):
 <h1>Programy STR2G HYROX</h1>
 {about_html}
 {chr(10).join(cards)}
+{_articles()}
 </div>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <!--/SF_STATIC-->"""
