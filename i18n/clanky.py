@@ -71,7 +71,7 @@ def store(uid):
 def card(pid):
     uid, name, days, mins, _czk, short = P[pid]
     czk = _price(pid)
-    return (f'<article class="card"><div class="kind">12 týdnů · {days} dny v týdnu · cca {mins} min</div>'
+    return (f'<article class="card"><div class="kind">12 týdnů · {days} {'dny' if days < 5 else 'dní'} v týdnu · cca {mins} min</div>'
             f'<h4>{escape(name)}</h4><p class="price"><b>{_kc(czk)}</b> <span>jednorázově</span></p>'
             f'<p class="card-sub">{escape(short)}</p>'
             f'<div class="actions"><a class="btn btn-gold" href="{store(uid)}" data-program="{escape(name)}" data-value="{czk}">Koupit</a>'
