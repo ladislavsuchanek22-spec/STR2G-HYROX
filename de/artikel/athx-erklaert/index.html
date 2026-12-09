@@ -10,8 +10,6 @@
   3) Každý klik na platební odkaz do Strivee (u odkazů na vlastní /storefront/ jen select_item, checkout hlásí storefront) = InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
   4) Funkce window.str2gLead('kviz') pro budoucí kvíz / formulář = Lead (Meta) + generate_lead (GA4) + konverze (Ads).
   5) window.str2gConsentReset() znovu otevře cookie lištu.
-  6) Tanganica pixel (Google Tag Manager GTM-TRS5RSN) je na konci tohoto souboru doslova podle Tanganica, aby ho
-     jejich kontrola našla. Načítá se až po nastavení Consent Mode (vše denied), takže do souhlasu neukládá cookies.
 -->
 <script>
 (function () {
@@ -109,7 +107,7 @@
       return;
     }
 
-    // Pro Tag Manager (Tanganica): standardní e-commerce událost v dataLayer
+    // Standardní e-commerce událost v dataLayer (GA4)
     window.dataLayer.push({ ecommerce: null });
     window.dataLayer.push({ event: 'begin_checkout', ecommerce: { currency: 'CZK', value: p.value, items: [{ item_name: p.name, price: p.value, quantity: 1 }] } });
 
@@ -205,7 +203,6 @@
   }
 })();
 </script>
-<!-- Tanganica pixel --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TRS5RSN');</script><!-- End Tanganica pixel -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ATHX erklärt: Ablauf, Kategorien und wie du dafür trainierst | STR2G</title>
 <meta name="description" content="ATHX einfach erklärt: drei Tests (Kraft, Ausdauer, MetCon X), Kategorien, Wertung und wie du in 12 Wochen auf ATHX trainierst. Von Coaches, die selbst starten.">
@@ -515,6 +512,21 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 .net span{font-family:var(--body);font-size:14px;line-height:1.35;color:var(--muted)}
 .net i{font-style:normal;color:var(--muted)}
 .net a:hover b{color:var(--accent)}
+/* IONTMAX partner banner (černý) */
+.ix-ban{flex-basis:100%;position:relative;overflow:hidden;display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin:4px 0 10px;padding:18px 24px 22px;background:#0F0F0E;color:#fff;border:1px solid #2E2D29;border-radius:4px;text-decoration:none;font-family:var(--body)}
+.ix-ban__brand{display:flex;flex-direction:column;gap:6px;flex:0 0 auto}
+.ix-ban__logo{font-family:var(--display);font-style:italic;font-weight:900;font-size:30px;line-height:.9;color:#fff}
+.ix-ban__eye{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#C9A950}
+.ix-ban__t{flex:1 1 260px;font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:26px;line-height:1;color:#fff}
+.ix-ban__offer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.ix-ban__pct{font-family:var(--display);font-style:italic;font-weight:900;font-size:34px;line-height:1;color:#C9A950;white-space:nowrap;text-transform:uppercase}
+.ix-ban__note{font-size:13px;color:#A19E96;max-width:130px;line-height:1.25}
+.ix-ban__code{font:700 14px/1 var(--mono);letter-spacing:.06em;color:#fff;border:2px dashed #C9A950;padding:8px 10px;white-space:nowrap}
+.ix-ban__btn{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:15px;padding:11px 18px;background:#C9A950;color:#050505;white-space:nowrap}
+.ix-ban__btn i{font-style:normal}
+.ix-ban__stripe{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#00C600 0 25%,#F7C600 25% 50%,#F58220 50% 75%,#F71241 75%)}
+.ix-ban:hover .ix-ban__btn{background:#fff}
+@media (max-width:640px){.ix-ban{padding:16px 16px 20px}.ix-ban__t{font-size:22px;flex-basis:100%}.ix-ban__pct{font-size:28px}}
 .coach .coach-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 20px}
 .coach .coach-links .ig{margin-top:0}
 .shead p a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:3px}

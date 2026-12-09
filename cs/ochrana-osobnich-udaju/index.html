@@ -10,8 +10,6 @@
   3) Každý klik na platební odkaz do Strivee (u odkazů na vlastní /storefront/ jen select_item, checkout hlásí storefront) = InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
   4) Funkce window.str2gLead('kviz') pro budoucí kvíz / formulář = Lead (Meta) + generate_lead (GA4) + konverze (Ads).
   5) window.str2gConsentReset() znovu otevře cookie lištu.
-  6) Tanganica pixel (Google Tag Manager GTM-TRS5RSN) je na konci tohoto souboru doslova podle Tanganica, aby ho
-     jejich kontrola našla. Načítá se až po nastavení Consent Mode (vše denied), takže do souhlasu neukládá cookies.
 -->
 <script>
 (function () {
@@ -109,7 +107,7 @@
       return;
     }
 
-    // Pro Tag Manager (Tanganica): standardní e-commerce událost v dataLayer
+    // Standardní e-commerce událost v dataLayer (GA4)
     window.dataLayer.push({ ecommerce: null });
     window.dataLayer.push({ event: 'begin_checkout', ecommerce: { currency: 'CZK', value: p.value, items: [{ item_name: p.name, price: p.value, quantity: 1 }] } });
 
@@ -205,7 +203,6 @@
   }
 })();
 </script>
-<!-- Tanganica pixel --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TRS5RSN');</script><!-- End Tanganica pixel -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zásady ochrany osobních údajů | STR2G</title>
 <meta name="robots" content="noindex, follow">
@@ -275,7 +272,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-family:var(--mo
 </ul>
 
 <h2>Cookies, měření a reklama</h2>
-<p>Analytické a reklamní nástroje (Google Analytics 4, Google Ads, Meta Pixel a měřicí kód Tanganica) spouštíme jen s tvým souhlasem přes cookie lištu. Pomáhají nám zjistit, odkud lidé na web chodí, co je zajímá a které reklamy fungují. Bez souhlasu se Meta Pixel vůbec nenačte. Google tag a kód Tanganica (Google Tag Manager) se načtou, ale do souhlasu běží v režimu Consent Mode, který reklamní ani analytické cookies neukládá.</p>
+<p>Analytické a reklamní nástroje (Google Analytics 4, Google Ads, Meta Pixel) spouštíme jen s tvým souhlasem přes cookie lištu. Pomáhají nám zjistit, odkud lidé na web chodí, co je zajímá a které reklamy fungují. Bez souhlasu se Meta Pixel vůbec nenačte. Google tag se načte, ale do souhlasu běží v režimu Consent Mode, který reklamní ani analytické cookies neukládá.</p>
 <p>Souhlas můžeš kdykoliv změnit přes <a href="#" onclick="str2gConsentReset();return false;">Nastavení cookies</a>.</p>
 <p>Web si navíc ve tvém prohlížeči pamatuje pár technických věcí, třeba zvolený jazyk nebo to, že jsi zavřel(a) okno newsletteru. Tyhle informace zůstávají jen u tebe.</p>
 
@@ -292,7 +289,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-family:var(--mo
 <li><b>Netlify</b> (USA): hosting webu a záloha přihlášek z formuláře</li>
 <li><b>Google</b> (Irsko / USA): měření návštěvnosti a reklama, jen s tvým souhlasem</li>
 <li><b>Meta Platforms</b> (Irsko / USA): měření reklamy, jen s tvým souhlasem</li>
-<li><b>Tanganica</b> (tanganica.com, přes Google Tag Manager): správa a měření reklamních kampaní, jen s tvým souhlasem</li>
 </ul>
 <p>U služeb se sídlem v USA probíhá předání na základě rámce EU–USA pro ochranu osobních údajů (Data Privacy Framework) nebo standardních smluvních doložek Evropské komise.</p>
 

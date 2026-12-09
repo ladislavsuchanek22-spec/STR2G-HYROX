@@ -4,9 +4,25 @@ Volá se z i18n/build.py. Stránka s draft=True se negeneruje ani nepřidá do s
 Zveřejnění: v GUIDES nastav draft=False a spusť python3 i18n/build.py.
 """
 import json
+from datetime import date
 from html import escape
-from pages import BASE, T, card, faq_html, shead, ul, NET, extract  # noqa: F401
+from pages import partner_html, BASE, T, card, faq_html, shead, ul, NET, extract  # noqa: F401
+from pages import HOME
+from pages_content import SLUGS
 import programs
+
+
+def is_live(g):
+    """Zveřejněno: draft=False, nebo naplánované datum publish už nastalo."""
+    if not g.get("draft"):
+        return True
+    pub = g.get("publish")
+    return bool(pub) and pub <= date.today().isoformat()
+
+
+LOCALE = {"en": "en_GB", "sk": "sk_SK", "fr": "fr_FR", "es": "es_ES", "cs": "cs_CZ", "de": "de_DE", "pl": "pl_PL"}
+PICKS_H = {"en": "Programs that train this", "sk": "Programy, ktoré to natrénujú", "fr": "Les programmes pour s'y préparer", "es": "Programas para prepararlo"}
+PRIVACY = {"en": "Privacy policy", "sk": "Ochrana osobných údajov", "fr": "Politique de confidentialité", "es": "Política de privacidad"}
 
 RULEBOOK = '<a href="https://hyrox.com/rulebook/" target="_blank" rel="noopener">HYROX rulebook</a>'
 
@@ -473,7 +489,7 @@ GUIDES = {
         ],
     ),
     "wall-balls": dict(
-        draft=True, station=True,
+        draft=False, station=True,
         slug="/guides/hyrox-wall-balls/",
         title="HYROX Wall Balls: Standards, Technique & How to Pace 100 Reps | STR2G",
         desc="HYROX wall balls: ball weights and target heights for every division, the movement standard, technique that saves your legs and how to split 100 reps.",
@@ -518,6 +534,8 @@ GUIDES = {
 
 
 GUIDES.update(NEW)
+from guides_batch2 import NEW2, NAV2  # noqa: E402
+GUIDES.update(NEW2)
 
 # Pořadí stanic jako v závodě (pro odkazy „další stanice“ a landing page průvodce)
 STATION_ORDER = ["skierg", "sled-push", "sled-pull", "burpee-broad-jumps", "rowing", "farmers-carry", "sandbag-lunges", "wall-balls"]
@@ -545,7 +563,7 @@ def station_nav(key):
     links = []
     for k in STATION_ORDER:
         g = GUIDES.get(k)
-        if not g or g.get("draft"):
+        if not g or not is_live(g):
             continue
         label = NAV_LABELS.get(k, k)
         links.append(f'<span aria-current="page">{escape(label)}</span>' if k == key else f'<a href="{g["slug"]}">{escape(label)}</a>')
@@ -554,13 +572,17 @@ def station_nav(key):
 
 def page(g, parts, key=None):
     tracking, style, fonts, verify, icons = parts
-    u = T["en"]["ui"]
+    lang = g.get("lang", "en")
+    u = T[lang]["ui"]
+    home = HOME.get(lang, "/")
+    plan_url = SLUGS["plan"].get(lang, "/hyrox-training-plan/")
+    coach_url = SLUGS.get("coach", {}).get(lang, "/online-hyrox-coach/")
     url = BASE + g["slug"]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "STR2G HYROX", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 1, "name": "STR2G HYROX", "item": BASE + home},
             {"@type": "ListItem", "position": 2, "name": g["h1"][0], "item": url}]},
-        {"@type": "Article", "headline": g["title"].split(" | ")[0], "description": g["desc"], "inLanguage": "en",
+        {"@type": "Article", "headline": g["title"].split(" | ")[0], "description": g["desc"], "inLanguage": lang,
          "mainEntityOfPage": url, "image": BASE + "/img/lada-ria-finish-line.jpg",
          **({"datePublished": g["date"], "dateModified": g.get("updated", g["date"])} if g.get("date") else {}),
          "author": [{"@type": "Person", "@id": "https://www.ladislavsuchanek.cz/#person", "name": "Ladislav Suchánek", "url": "https://www.ladislavsuchanek.cz/"},
@@ -575,11 +597,15 @@ def page(g, parts, key=None):
     {html}
   </div>
 </section>''' for h, html in g["sections"])
-    cards = "".join(card("en", p, T["en"]["picks"].get(p, "Program")) for p in g["picks"])
-    net = "".join(f'<li><a href="{h}" target="_blank" rel="noopener"><b>{escape(t)}</b></a></li>' for h, t in NET["en"])
-    progs = programs.footer_programs("en") + "\n    "
+    cards = "".join(card(lang, p, T[lang]["picks"].get(p, T["en"]["picks"].get(p, "Program"))) for p in g["picks"])
+    net = "".join(f'<li><a href="{h}" target="_blank" rel="noopener"><b>{escape(t)}</b></a></li>' for h, t in NET.get(lang, NET["en"]))
+    progs = programs.footer_programs(lang) + "\n    "
+    if lang == "en":
+        gnav = f'<a href="/hyrox-training-plan/">HYROX training plan</a><a href="/online-hyrox-coach/">Online HYROX coach</a><a href="/programs/">HYROX training programs</a>{nav("en")}'
+    else:
+        gnav = f'<a href="{plan_url}">{escape(u["plan_link"])}</a><a href="{coach_url}">{escape(u["coach_link"])}</a>{nav(lang)}'
     html = f'''<!doctype html>
-<html lang="en">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 {tracking}
@@ -591,7 +617,7 @@ def page(g, parts, key=None):
 {verify}
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
-<meta property="og:locale" content="en_GB">
+<meta property="og:locale" content="{LOCALE.get(lang, "en_GB")}">
 <meta property="og:site_name" content="STR2G HYROX">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{escape(g["title"])}">
@@ -611,10 +637,10 @@ def page(g, parts, key=None):
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
+    <a class="logo" href="{home}" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
     <div class="navlinks">
-      <a class="txt" href="/#programs">{u["programs"]}</a>
-      <a class="txt" href="/hyrox-training-plan/">{escape(u["plan_link"])}</a>
+      <a class="txt" href="{home}#programs">{u["programs"]}</a>
+      <a class="txt" href="{plan_url}">{escape(u["plan_link"])}</a>
       <a class="btn btn-gold" href="#pick">{u["start"]}</a>
     </div>
   </div>
@@ -623,7 +649,7 @@ def page(g, parts, key=None):
 <header class="hero lp-hero" id="top">
   <img class="hero-img" src="/img/lada-ria-finish-line.webp" alt="" fetchpriority="high">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">STR2G HYROX</a><span aria-hidden="true">/</span><span>{escape(g["h1"][0])}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">STR2G HYROX</a><span aria-hidden="true">/</span><span>{escape(g["h1"][0])}</span></nav>
     <p class="eyebrow">{escape(g["eyebrow"])}</p>
     <h1 class="display">{escape(g["h1"][0])}<br><span class="gold">{escape(g["h1"][1])}</span></h1>
     <p class="lead">{escape(g["lead"])}</p>
@@ -635,22 +661,23 @@ def page(g, parts, key=None):
 
 <section id="pick">
   <div class="wrap">
-    {shead(u["programs"], "Programs that train this")}
+    {shead(u["programs"], PICKS_H.get(lang, PICKS_H["en"]))}
     <div class="grid">{cards}</div>
-    <p class="lp-note">{escape(u["pay_note"])} <a href="/#programs">{escape(u["all_programs"])} →</a></p>
+    <p class="lp-note">{escape(u["pay_note"])} <a href="{home}#programs">{escape(u["all_programs"])} →</a></p>
   </div>
 </section>
 
-{faq_html("en", g["faq"])}
+{faq_html(lang, g["faq"])}
 
 <footer>
   <div class="wrap">
-    {progs}<nav class="guides" aria-label="Guides"><a href="/hyrox-training-plan/">HYROX training plan</a><a href="/online-hyrox-coach/">Online HYROX coach</a><a href="/programs/">HYROX training programs</a>{nav("en")}</nav>
+    {progs}<nav class="guides" aria-label="Guides">{gnav}</nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
+    {partner_html(lang)}
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
-      <a href="/privacy/">Privacy policy</a>
+      <a href="/privacy/">{PRIVACY.get(lang, PRIVACY["en"])}</a>
       <a href="#" onclick="str2gConsentReset();return false;">Cookies</a>
     </div>
   </div>
@@ -658,6 +685,11 @@ def page(g, parts, key=None):
 </body>
 </html>
 '''
+    # odkazy na ještě nezveřejněné průvodce nahradit prostým textem (zveřejní se později)
+    import re as _re
+    for _k, _g in GUIDES.items():
+        if not is_live(_g):
+            html = _re.sub(r'<a href="' + _re.escape(_g["slug"]) + r'">(.*?)</a>', r"\1", html)
     if g.get("station"):
         from pathlib import Path as _P
         sg = (_P(__file__).resolve().parent / "stationguide.html").read_text(encoding="utf-8").rstrip(chr(10))
@@ -666,24 +698,41 @@ def page(g, parts, key=None):
 
 
 NAV_LABELS = {"hyrox-taper": "HYROX taper", "compromised-running": "Compromised running", "sled-pull": "Sled pull technique", "doubles": "HYROX Doubles", "running": "Run faster in HYROX", "wall-balls": "Wall balls", "skierg": "SkiErg", "sled-push": "Sled push", "burpee-broad-jumps": "Burpee broad jumps", "rowing": "Rowing", "farmers-carry": "Farmers carry", "sandbag-lunges": "Sandbag lunges"}
+NAV_LABELS.update(NAV2)
 
 
 def nav(lang="en"):
-    """Odkazy na zveřejněné průvodce (jen EN) do patičky."""
-    if lang != "en":
-        return ""
-    links = "".join(f'<a href="{g["slug"]}">{escape(NAV_LABELS.get(k, g["slug"]))}</a>' for k, g in GUIDES.items() if not g.get("draft") and not g.get("station"))
-    return links + '<a href="/station-guide/">HYROX station guides</a>'
+    """Odkazy na zveřejněné průvodce daného jazyka do patičky."""
+    links = "".join(f'<a href="{g["slug"]}">{escape(NAV_LABELS.get(k, g.get("nav", g["slug"])))}</a>' for k, g in GUIDES.items()
+                    if is_live(g) and not g.get("station") and g.get("lang", "en") == lang)
+    if lang == "en":
+        return links + '<a href="/station-guide/">HYROX station guides</a>'
+    return links
+
+
+def localize_homes(root):
+    """Do patičky jazykových homepage přidá průvodce v daném jazyce (před anglické)."""
+    import re
+    for lang, home in HOME.items():
+        if lang == "en":
+            continue
+        f = root / home.strip("/") / "index.html"
+        if not f.exists():
+            continue
+        h = f.read_text(encoding="utf-8")
+        h2 = re.sub(r"<!--STR2G_GUIDES-->.*?<!--/STR2G_GUIDES-->", lambda m: "<!--STR2G_GUIDES-->" + nav(lang) + nav("en") + "<!--/STR2G_GUIDES-->", h, count=1, flags=re.S)
+        if h2 != h:
+            f.write_text(h2, encoding="utf-8")
 
 
 def build(root, parts):
     urls = []
     for key, g in GUIDES.items():
-        if g.get("draft"):
+        if not is_live(g):
             continue
         out = root / g["slug"].strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(g, parts, key), encoding="utf-8")
-        urls.append(BASE + g["slug"])
+        urls.append((BASE + g["slug"], g.get("lang", "en")))
     print(f"guides: {len(urls)} written")
     return urls

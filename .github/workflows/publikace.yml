@@ -1,0 +1,27 @@
+# Každé ráno přegeneruje web. Průvodce s draft=True a datem publish <= dnes se tím zveřejní.
+name: Plánované zveřejnění průvodců
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: python3 i18n/build.py
+      - name: Commit a push
+        run: |
+          if [ -n "$(git status --porcelain -- guides sk fr es index.html sitemap.xml)" ]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@users.noreply.github.com"
+            git add -A
+            git commit -m "Plánované zveřejnění průvodců $(date +%F)"
+            git push
+          fi

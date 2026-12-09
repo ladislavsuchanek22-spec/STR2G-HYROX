@@ -35,6 +35,30 @@ NET["de"] = [("https://hyrox-prague.eu/de/", "HYROX Prague"), ("https://hyroxtra
 NET["pl"] = [("https://hyrox-prague.eu/pl/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/pl/", "HYROX Training Club"),
              ("https://formfactorygames.cz/pl/", "Form Factory Games"), ("https://www.ladislavsuchanek.cz/pl/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
 NET["fr"] = NET["es"] = NET["it"] = NET["nl"] = NET["en"]
+
+# IONTMAX: malý partnerský řádek v patičce (kód STRONG10), otevírá se v novém okně
+PARTNER = {
+    "en": ('Hydration partner', 'You can’t race HYROX on an empty tank.', '10% off', 'at iontmax.com with my code', 'Shop now'),
+    "cs": ('Partner pro hydrataci', 'HYROX neuběhneš na prázdnou nádrž.', '−10 %', 'na iontmax.com s mým kódem', 'Nakoupit'),
+    "sk": ('Partner pre hydratáciu', 'HYROX neodbehneš na prázdnu nádrž.', '−10 %', 'na iontmax.com s mojím kódom', 'Nakúpiť'),
+    "de": ('Hydration-Partner', 'HYROX läuft man nicht mit leerem Tank.', '−10 %', 'auf iontmax.com mit meinem Code', 'Zum Shop'),
+    "pl": ('Partner nawodnienia', 'HYROX-a nie przebiegniesz na pustym baku.', '−10%', 'na iontmax.com z moim kodem', 'Kup teraz'),
+    "es": ('Partner de hidratación', 'El HYROX no se corre con el depósito vacío.', '−10 %', 'en iontmax.com con mi código', 'Comprar'),
+    "fr": ('Partenaire hydratation', 'On ne court pas un HYROX à vide.', '−10 %', 'sur iontmax.com avec mon code', 'Acheter'),
+    "it": ('Partner per l’idratazione', 'Non si corre un HYROX a serbatoio vuoto.', '−10%', 'su iontmax.com con il mio codice', 'Acquista'),
+    "nl": ('Hydratatiepartner', 'HYROX ren je niet op een lege tank.', '−10%', 'op iontmax.com met mijn code', 'Shop nu'),
+}
+
+
+def partner_html(lang):
+    h, t, pct, note, btn = PARTNER.get(lang, PARTNER["en"])
+    return ('<a class="ix-ban" href="https://www.iontmax.com/" target="_blank" rel="sponsored noopener">'
+            f'<span class="ix-ban__brand"><b class="ix-ban__logo">IONTMAX</b><span class="ix-ban__eye">{escape(h)}</span></span>'
+            f'<span class="ix-ban__t">{escape(t)}</span>'
+            f'<span class="ix-ban__offer"><span class="ix-ban__pct">{escape(pct)}</span><span class="ix-ban__note">{escape(note)}</span><span class="ix-ban__code">STRONG10</span><span class="ix-ban__btn">{escape(btn)}<i aria-hidden="true"> ↗</i></span></span>'
+            '<span class="ix-ban__stripe" aria-hidden="true"></span></a>')
+
+
 for _l, _v in NET.items():
     NET[_l] = [(("https://riahrusovska.cz/" if _l in ("cs", "sk") else "https://riahrusovska.cz/en/") if u == "RIA" else u, n) for u, n in _v]
     NET[_l] = [(("https://strongertogether.cz/" if _l in ("cs", "sk") else "https://strongertogether.cz/en/") if u == "ST" else u, n) for u, n in NET[_l]]
@@ -334,6 +358,7 @@ def page(lang, kind, parts):
   <div class="wrap">
     {progs}<nav class="guides" aria-label="Guides"><a href="{SLUGS["plan"][lang]}"{" aria-current=\"page\"" if kind == "plan" else ""}>{escape(u["plan_link"])}</a><a href="{SLUGS["coach"][lang]}"{" aria-current=\"page\"" if kind == "coach" else ""}>{escape(u["coach_link"])}</a><a href="{__import__("hub").HUB.get(lang, home + "#programs")}">{u["programs"]}</a>{__import__("guides").nav(lang)}</nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
+    {partner_html(lang)}
     <div style="display:flex;align-items:center;gap:12px"><img loading="lazy" src="/favicon.svg?v=2" alt="" width="26" height="26" style="border:1px solid var(--line);border-radius:6px"><span>© 2026 STR2G · Stronger Together · Strong Coach</span></div>
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>

@@ -10,8 +10,6 @@
   3) Každý klik na platební odkaz do Strivee (u odkazů na vlastní /storefront/ jen select_item, checkout hlásí storefront) = InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
   4) Funkce window.str2gLead('kviz') pro budoucí kvíz / formulář = Lead (Meta) + generate_lead (GA4) + konverze (Ads).
   5) window.str2gConsentReset() znovu otevře cookie lištu.
-  6) Tanganica pixel (Google Tag Manager GTM-TRS5RSN) je na konci tohoto souboru doslova podle Tanganica, aby ho
-     jejich kontrola našla. Načítá se až po nastavení Consent Mode (vše denied), takže do souhlasu neukládá cookies.
 -->
 <script>
 (function () {
@@ -109,7 +107,7 @@
       return;
     }
 
-    // Pro Tag Manager (Tanganica): standardní e-commerce událost v dataLayer
+    // Standardní e-commerce událost v dataLayer (GA4)
     window.dataLayer.push({ ecommerce: null });
     window.dataLayer.push({ event: 'begin_checkout', ecommerce: { currency: 'CZK', value: p.value, items: [{ item_name: p.name, price: p.value, quantity: 1 }] } });
 
@@ -205,7 +203,6 @@
   }
 })();
 </script>
-<!-- Tanganica pixel --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TRS5RSN');</script><!-- End Tanganica pixel -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Programma HYROX di 12 settimane: Race Prep | STR2G</title>
 <meta name="description" content="Preparazione HYROX completa in 12 settimane. Base, intensità, lavoro specifico e rifinitura. 6 giorni a settimana, circa 90 min. Pagamento unico 2.100 CZK.">
@@ -515,6 +512,21 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 .net span{font-family:var(--body);font-size:14px;line-height:1.35;color:var(--muted)}
 .net i{font-style:normal;color:var(--muted)}
 .net a:hover b{color:var(--accent)}
+/* IONTMAX partner banner (černý) */
+.ix-ban{flex-basis:100%;position:relative;overflow:hidden;display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin:4px 0 10px;padding:18px 24px 22px;background:#0F0F0E;color:#fff;border:1px solid #2E2D29;border-radius:4px;text-decoration:none;font-family:var(--body)}
+.ix-ban__brand{display:flex;flex-direction:column;gap:6px;flex:0 0 auto}
+.ix-ban__logo{font-family:var(--display);font-style:italic;font-weight:900;font-size:30px;line-height:.9;color:#fff}
+.ix-ban__eye{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#C9A950}
+.ix-ban__t{flex:1 1 260px;font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:26px;line-height:1;color:#fff}
+.ix-ban__offer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.ix-ban__pct{font-family:var(--display);font-style:italic;font-weight:900;font-size:34px;line-height:1;color:#C9A950;white-space:nowrap;text-transform:uppercase}
+.ix-ban__note{font-size:13px;color:#A19E96;max-width:130px;line-height:1.25}
+.ix-ban__code{font:700 14px/1 var(--mono);letter-spacing:.06em;color:#fff;border:2px dashed #C9A950;padding:8px 10px;white-space:nowrap}
+.ix-ban__btn{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:15px;padding:11px 18px;background:#C9A950;color:#050505;white-space:nowrap}
+.ix-ban__btn i{font-style:normal}
+.ix-ban__stripe{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#00C600 0 25%,#F7C600 25% 50%,#F58220 50% 75%,#F71241 75%)}
+.ix-ban:hover .ix-ban__btn{background:#fff}
+@media (max-width:640px){.ix-ban{padding:16px 16px 20px}.ix-ban__t{font-size:22px;flex-basis:100%}.ix-ban__pct{font-size:28px}}
 .coach .coach-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 20px}
 .coach .coach-links .ig{margin-top:0}
 .shead p a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:3px}
@@ -698,6 +710,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     <nav class="prog-nav guides" aria-label="Programmi"><a href="/it/programmi/hyrox-basic/">HYROX Basic</a><a href="/it/programmi/hyrox-competitor/">HYROX Competitor</a><a href="/it/programmi/hyrox-pro-athlete/">HYROX Pro Athlete</a><a href="/it/programmi/12-settimane-hyrox-race-prep/" aria-current="page">HYROX Race Prep 12 settimane</a><a href="/it/programmi/12-settimane-hyrox-advanced/">HYROX Advanced 12 settimane</a><a href="/it/programmi/8-settimane-hyrox-singles/">HYROX Singles 8 settimane</a><a href="/it/programmi/8-settimane-hyrox-doubles/">HYROX Doubles 8 settimane</a><a href="/it/programmi/corsa-per-hyrox/">Running for HYROX 2.0</a><a href="/it/programmi/hyrox-taper/">HYROX Taper 2.0 (2 settimane)</a></nav>
     <nav class="guides" aria-label="Guides"><a href="/it/programma-allenamento-hyrox/">Programma allenamento HYROX</a><a href="/it/coach-hyrox-online/">Coach HYROX online</a><a href="/it/#programs">Programmi</a></nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul><li><a href="https://hyrox-prague.eu/" target="_blank" rel="noopener"><b>HYROX Prague</b></a></li><li><a href="https://hyroxtrainingclub.cz/en/" target="_blank" rel="noopener"><b>HYROX Training Club</b></a></li><li><a href="https://formfactorygames.cz/en/" target="_blank" rel="noopener"><b>Form Factory Games</b></a></li><li><a href="https://www.ladislavsuchanek.cz/en/" target="_blank" rel="noopener"><b>Ladislav Suchánek</b></a></li><li><a href="https://riahrusovska.cz/en/" target="_blank" rel="noopener"><b>Ria Suchánek Hrušovská</b></a></li><li><a href="https://strongertogether.cz/en/" target="_blank" rel="noopener"><b>Stronger Together</b></a></li><li><a href="https://xenomczech.cz/en/" target="_blank" rel="noopener"><b>STR2G TEN</b></a></li></ul></nav>
+    <a class="ix-ban" href="https://www.iontmax.com/" target="_blank" rel="sponsored noopener"><span class="ix-ban__brand"><b class="ix-ban__logo">IONTMAX</b><span class="ix-ban__eye">Partner per l’idratazione</span></span><span class="ix-ban__t">Non si corre un HYROX a serbatoio vuoto.</span><span class="ix-ban__offer"><span class="ix-ban__pct">−10%</span><span class="ix-ban__note">su iontmax.com con il mio codice</span><span class="ix-ban__code">STRONG10</span><span class="ix-ban__btn">Acquista<i aria-hidden="true"> ↗</i></span></span><span class="ix-ban__stripe" aria-hidden="true"></span></a>
     <div style="display:flex;align-items:center;gap:12px"><img loading="lazy" src="/favicon.svg?v=2" alt="" width="26" height="26" style="border:1px solid var(--line);border-radius:6px"><span>© 2026 STR2G · Stronger Together · Strong Coach</span></div>
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
@@ -942,7 +955,8 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
   - Kontakty se ukládají do Netlify Forms (formulář "free-week": jméno, e-mail, program, jazyk, souhlasy, čas).
   - Do MailerLite jde každý, kdo formulář odešle.
   - PDF jsou jen v angličtině, jedno na program, pro všechny jazyky (v ne-EN verzích to okno říká).
-  - Po odeslání se ukáže tlačítko ke stažení PDF. Soubory jsou v /free-week/<program>.pdf – stačí je přepsat skutečnými.
+  - Limit: nejvýš 2 různé programy na jeden e-mail. Hlídá to funkce /api/free-week (netlify/functions/free-week.mjs), která PDF i vydává.
+  - Po odeslání se ukáže tlačítko ke stažení PDF. Soubory jsou v netlify/free-week/<program>.pdf (zvenku nedostupné) – stačí je přepsat skutečnými.
   - Texty pro všechny jazyky jsou v TXT níže. Kopíruje se do všech jazykových verzí přes i18n/build.py.
 -->
 <form name="free-week" data-netlify="true" netlify-honeypot="bot-field" hidden>
@@ -989,7 +1003,8 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
   var CFG = {
     // Odběr newsletteru je podmínkou stažení (varianta „PDF za odběr“), každý kontakt jde sem
     MAILERLITE_URL: 'https://assets.mailerlite.com/jsonp/2721571/forms/201638923122771811/subscribe',
-    PDF_DIR: '/free-week/'
+    API: '/api/free-week',
+    LIMIT: 2 // stejné číslo jako ve funkci
   };
   // id karty na webu -> název programu a soubor PDF
   var PROGRAMS = {
@@ -1004,15 +1019,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     taper: ['2-Week HYROX Taper 2.0', 'hyrox-taper.pdf']
   };
   var TXT = {
-    en: { btn: 'Free sample week', eb: 'Free sample week', h: 'See a real week of {p}', t: 'Get one full week of the program as a PDF. Exactly the sessions, paces and notes you get in the app, so you know what you are signing up for.', n: 'First name', e: 'Email', c1: 'I want the sample week and I subscribe to the STR2G newsletter (HYROX tips, new programs, offers). STR2G may process my name and email for this. Unsubscribe anytime with one click.', c2: 'The sample week is free in exchange for subscribing to the STR2G newsletter.', p: 'Privacy policy', b: 'Get the free week', err: 'Something went wrong. Please try again.', errc: 'Please tick the box to get the PDF.', okh: 'Your week is ready', okt: 'Download it below. Train it, then decide if the full program is for you.', dl: 'Download PDF', x: 'Close' },
-    cs: { en: 'PDF je v angličtině, stejně jako programy v aplikaci.', btn: 'Ukázkový týden zdarma', eb: 'Ukázkový týden zdarma', h: 'Podívej se na skutečný týden {p}', t: 'Pošleme ti jeden celý týden programu v PDF. Přesně ty tréninky, tempa a poznámky, které dostaneš v aplikaci. Ať víš, do čeho jdeš.', n: 'Křestní jméno', e: 'E-mail', c1: 'Chci ukázkový týden a přihlašuji se k odběru STR2G newsletteru (tipy na HYROX, nové programy, nabídky). Souhlasím, že STR2G k tomu zpracuje moje jméno a e-mail. Odhlásit se můžu kdykoli jedním klikem.', c2: 'Ukázkový týden je zdarma výměnou za odběr STR2G newsletteru.', p: 'Ochrana osobních údajů', b: 'Chci týden zdarma', err: 'Něco se pokazilo. Zkus to prosím znovu.', errc: 'Pro stažení PDF zaškrtni políčko.', okh: 'Tvůj týden je připravený', okt: 'Stáhni si ho níže. Odtrénuj ho a pak se rozhodni, jestli je celý program pro tebe.', dl: 'Stáhnout PDF', x: 'Zavřít' },
-    sk: { en: 'PDF je v angličtine, rovnako ako programy v aplikácii.', btn: 'Ukážkový týždeň zdarma', eb: 'Ukážkový týždeň zdarma', h: 'Pozri si skutočný týždeň {p}', t: 'Pošleme ti jeden celý týždeň programu v PDF. Presne tie tréningy, tempá a poznámky, ktoré dostaneš v aplikácii. Nech vieš, do čoho ideš.', n: 'Krstné meno', e: 'E-mail', c1: 'Chcem ukážkový týždeň a prihlasujem sa na odber STR2G newslettera (tipy na HYROX, nové programy, ponuky). Súhlasím, že STR2G na to spracuje moje meno a e-mail. Odhlásiť sa môžem kedykoľvek jedným klikom.', c2: 'Ukážkový týždeň je zdarma výmenou za odber STR2G newslettera.', p: 'Ochrana osobných údajov', b: 'Chcem týždeň zdarma', err: 'Niečo sa pokazilo. Skús to prosím znova.', errc: 'Na stiahnutie PDF zaškrtni políčko.', okh: 'Tvoj týždeň je pripravený', okt: 'Stiahni si ho nižšie. Odtrénuj ho a potom sa rozhodni, či je celý program pre teba.', dl: 'Stiahnuť PDF', x: 'Zavrieť' },
-    de: { en: 'Das PDF ist auf Englisch, genau wie die Programme in der App.', btn: 'Gratis-Probewoche', eb: 'Gratis-Probewoche', h: 'Eine echte Woche {p}', t: 'Du bekommst eine komplette Programmwoche als PDF. Genau die Einheiten, Paces und Hinweise aus der App, damit du weißt, worauf du dich einlässt.', n: 'Vorname', e: 'E-Mail', c1: 'Ich möchte die Probewoche und abonniere den STR2G-Newsletter (HYROX-Tipps, neue Programme, Angebote). STR2G darf dafür meinen Namen und meine E-Mail verarbeiten. Abmeldung jederzeit mit einem Klick.', c2: 'Die Probewoche ist gratis im Austausch für das Abo des STR2G-Newsletters.', p: 'Datenschutz', b: 'Probewoche holen', err: 'Etwas ist schiefgelaufen. Bitte versuch es noch einmal.', errc: 'Bitte setze das Häkchen, um das PDF zu erhalten.', okh: 'Deine Woche ist bereit', okt: 'Lade sie unten herunter. Trainier sie und entscheide dann, ob das ganze Programm zu dir passt.', dl: 'PDF herunterladen', x: 'Schließen' },
-    pl: { en: 'PDF jest po angielsku, tak jak programy w aplikacji.', btn: 'Darmowy tydzień próbny', eb: 'Darmowy tydzień próbny', h: 'Zobacz prawdziwy tydzień {p}', t: 'Wyślemy Ci jeden pełny tydzień programu w PDF. Dokładnie te treningi, tempa i uwagi, które dostajesz w aplikacji. Żebyś wiedział, w co wchodzisz.', n: 'Imię', e: 'E-mail', c1: 'Chcę tydzień próbny i zapisuję się do newslettera STR2G (porady HYROX, nowe programy, oferty). STR2G może w tym celu przetwarzać moje imię i e-mail. Mogę zrezygnować w każdej chwili jednym kliknięciem.', c2: 'Tydzień próbny jest darmowy w zamian za zapis do newslettera STR2G.', p: 'Polityka prywatności', b: 'Odbieram tydzień', err: 'Coś poszło nie tak. Spróbuj ponownie.', errc: 'Zaznacz pole, aby pobrać PDF.', okh: 'Twój tydzień jest gotowy', okt: 'Pobierz go poniżej. Przetrenuj go i zdecyduj, czy cały program jest dla Ciebie.', dl: 'Pobierz PDF', x: 'Zamknij' },
-    fr: { en: 'Le PDF est en anglais, comme les programmes dans l’appli.', btn: 'Semaine d’essai gratuite', eb: 'Semaine d’essai gratuite', h: 'Découvre une vraie semaine de {p}', t: 'Reçois une semaine complète du programme en PDF. Les mêmes séances, allures et consignes que dans l’appli, pour savoir exactement à quoi t’attendre.', n: 'Prénom', e: 'E-mail', c1: 'Je veux la semaine d’essai et je m’abonne à la newsletter STR2G (conseils HYROX, nouveaux programmes, offres). STR2G peut traiter mon prénom et mon e-mail pour cela. Désinscription à tout moment en un clic.', c2: 'La semaine d’essai est gratuite en échange de l’abonnement à la newsletter STR2G.', p: 'Politique de confidentialité', b: 'Recevoir la semaine', err: 'Une erreur s’est produite. Réessaie, s’il te plaît.', errc: 'Coche la case pour obtenir le PDF.', okh: 'Ta semaine est prête', okt: 'Télécharge-la ci-dessous. Entraîne-toi avec, puis décide si le programme complet est fait pour toi.', dl: 'Télécharger le PDF', x: 'Fermer' },
-    es: { en: 'El PDF está en inglés, igual que los programas en la app.', btn: 'Semana de prueba gratis', eb: 'Semana de prueba gratis', h: 'Mira una semana real de {p}', t: 'Te enviamos una semana completa del programa en PDF. Las mismas sesiones, ritmos y notas que tienes en la app, para que sepas exactamente lo que te espera.', n: 'Nombre', e: 'Email', c1: 'Quiero la semana de prueba y me suscribo a la newsletter de STR2G (consejos de HYROX, nuevos programas, ofertas). STR2G puede tratar mi nombre y email para ello. Puedo darme de baja cuando quiera con un clic.', c2: 'La semana de prueba es gratis a cambio de suscribirte a la newsletter de STR2G.', p: 'Política de privacidad', b: 'Quiero la semana gratis', err: 'Algo ha fallado. Inténtalo de nuevo.', errc: 'Marca la casilla para obtener el PDF.', okh: 'Tu semana está lista', okt: 'Descárgala abajo. Entrénala y luego decide si el programa completo es para ti.', dl: 'Descargar PDF', x: 'Cerrar' },
-    it: { en: 'Il PDF è in inglese, come i programmi nell’app.', btn: 'Settimana di prova gratis', eb: 'Settimana di prova gratis', h: 'Guarda una vera settimana di {p}', t: 'Ricevi una settimana completa del programma in PDF. Le stesse sessioni, ritmi e note che trovi nell’app, così sai esattamente cosa ti aspetta.', n: 'Nome', e: 'Email', c1: 'Voglio la settimana di prova e mi iscrivo alla newsletter STR2G (consigli HYROX, nuovi programmi, offerte). STR2G può trattare il mio nome e la mia email a questo scopo. Posso disiscrivermi quando voglio con un clic.', c2: 'La settimana di prova è gratis in cambio dell’iscrizione alla newsletter STR2G.', p: 'Privacy policy', b: 'Voglio la settimana gratis', err: 'Qualcosa è andato storto. Riprova.', errc: 'Spunta la casella per ricevere il PDF.', okh: 'La tua settimana è pronta', okt: 'Scaricala qui sotto. Allenati con quella, poi decidi se il programma completo fa per te.', dl: 'Scarica il PDF', x: 'Chiudi' },
-    nl: { en: 'De PDF is in het Engels, net als de programma’s in de app.', btn: 'Gratis proefweek', eb: 'Gratis proefweek', h: 'Bekijk een echte week {p}', t: 'Je krijgt één volledige week van het programma als PDF. Precies de trainingen, tempo’s en notities uit de app, zodat je weet waar je aan begint.', n: 'Voornaam', e: 'E-mail', c1: 'Ik wil de proefweek en schrijf me in voor de STR2G-nieuwsbrief (HYROX-tips, nieuwe programma’s, aanbiedingen). STR2G mag daarvoor mijn naam en e-mail verwerken. Altijd af te melden met één klik.', c2: 'De proefweek is gratis in ruil voor een inschrijving op de STR2G-nieuwsbrief.', p: 'Privacybeleid', b: 'Stuur mijn gratis week', err: 'Er ging iets mis. Probeer het opnieuw.', errc: 'Vink het vakje aan om de PDF te krijgen.', okh: 'Je week staat klaar', okt: 'Download hem hieronder. Train ermee en beslis daarna of het volledige programma bij je past.', dl: 'PDF downloaden', x: 'Sluiten' }
+    en: { btn: 'Free sample week', eb: 'Free sample week', h: 'See a real week of {p}', t: 'Get one full week of the program as a PDF. Exactly the sessions, paces and notes you get in the app, so you know what you are signing up for.', n: 'First name', e: 'Email', c1: 'I want the sample week and I subscribe to the STR2G newsletter (HYROX tips, new programs, offers). STR2G may process my name and email for this. Unsubscribe anytime with one click.', c2: 'The sample week is free in exchange for subscribing to the STR2G newsletter.', p: 'Privacy policy', b: 'Get the free week', err: 'Something went wrong. Please try again.', errc: 'Please tick the box to get the PDF.', okh: 'Your week is ready', okt: 'Download it below. Train it, then decide if the full program is for you.', dl: 'Download PDF', x: 'Close', lh: 'You have used both free weeks', lt: 'Each person gets two free sample weeks and you already have yours. Train them, and when you want the whole plan, pick your program.', ly: 'Your sample weeks: {l}', lb: 'Choose a program' },
+    cs: { en: 'PDF je v angličtině, stejně jako programy v aplikaci.', btn: 'Ukázkový týden zdarma', eb: 'Ukázkový týden zdarma', h: 'Podívej se na skutečný týden {p}', t: 'Pošleme ti jeden celý týden programu v PDF. Přesně ty tréninky, tempa a poznámky, které dostaneš v aplikaci. Ať víš, do čeho jdeš.', n: 'Křestní jméno', e: 'E-mail', c1: 'Chci ukázkový týden a přihlašuji se k odběru STR2G newsletteru (tipy na HYROX, nové programy, nabídky). Souhlasím, že STR2G k tomu zpracuje moje jméno a e-mail. Odhlásit se můžu kdykoli jedním klikem.', c2: 'Ukázkový týden je zdarma výměnou za odběr STR2G newsletteru.', p: 'Ochrana osobních údajů', b: 'Chci týden zdarma', err: 'Něco se pokazilo. Zkus to prosím znovu.', errc: 'Pro stažení PDF zaškrtni políčko.', okh: 'Tvůj týden je připravený', okt: 'Stáhni si ho níže. Odtrénuj ho a pak se rozhodni, jestli je celý program pro tebe.', dl: 'Stáhnout PDF', x: 'Zavřít', lh: 'Oba týdny zdarma už máš', lt: 'Každý má dva ukázkové týdny zdarma a ty už je máš. Odtrénuj je, a až budeš chtít celý plán, vyber si program.', ly: 'Tvoje ukázkové týdny: {l}', lb: 'Vybrat program' },
+    sk: { en: 'PDF je v angličtine, rovnako ako programy v aplikácii.', btn: 'Ukážkový týždeň zdarma', eb: 'Ukážkový týždeň zdarma', h: 'Pozri si skutočný týždeň {p}', t: 'Pošleme ti jeden celý týždeň programu v PDF. Presne tie tréningy, tempá a poznámky, ktoré dostaneš v aplikácii. Nech vieš, do čoho ideš.', n: 'Krstné meno', e: 'E-mail', c1: 'Chcem ukážkový týždeň a prihlasujem sa na odber STR2G newslettera (tipy na HYROX, nové programy, ponuky). Súhlasím, že STR2G na to spracuje moje meno a e-mail. Odhlásiť sa môžem kedykoľvek jedným klikom.', c2: 'Ukážkový týždeň je zdarma výmenou za odber STR2G newslettera.', p: 'Ochrana osobných údajov', b: 'Chcem týždeň zdarma', err: 'Niečo sa pokazilo. Skús to prosím znova.', errc: 'Na stiahnutie PDF zaškrtni políčko.', okh: 'Tvoj týždeň je pripravený', okt: 'Stiahni si ho nižšie. Odtrénuj ho a potom sa rozhodni, či je celý program pre teba.', dl: 'Stiahnuť PDF', x: 'Zavrieť', lh: 'Oba týždne zdarma už máš', lt: 'Každý má dva ukážkové týždne zdarma a ty ich už máš. Odtrénuj ich, a keď budeš chcieť celý plán, vyber si program.', ly: 'Tvoje ukážkové týždne: {l}', lb: 'Vybrať program' },
+    de: { en: 'Das PDF ist auf Englisch, genau wie die Programme in der App.', btn: 'Gratis-Probewoche', eb: 'Gratis-Probewoche', h: 'Eine echte Woche {p}', t: 'Du bekommst eine komplette Programmwoche als PDF. Genau die Einheiten, Paces und Hinweise aus der App, damit du weißt, worauf du dich einlässt.', n: 'Vorname', e: 'E-Mail', c1: 'Ich möchte die Probewoche und abonniere den STR2G-Newsletter (HYROX-Tipps, neue Programme, Angebote). STR2G darf dafür meinen Namen und meine E-Mail verarbeiten. Abmeldung jederzeit mit einem Klick.', c2: 'Die Probewoche ist gratis im Austausch für das Abo des STR2G-Newsletters.', p: 'Datenschutz', b: 'Probewoche holen', err: 'Etwas ist schiefgelaufen. Bitte versuch es noch einmal.', errc: 'Bitte setze das Häkchen, um das PDF zu erhalten.', okh: 'Deine Woche ist bereit', okt: 'Lade sie unten herunter. Trainier sie und entscheide dann, ob das ganze Programm zu dir passt.', dl: 'PDF herunterladen', x: 'Schließen', lh: 'Beide Gratis-Wochen hast du schon', lt: 'Jeder bekommt zwei Gratis-Probewochen und deine hast du bereits. Trainier sie, und wenn du den ganzen Plan willst, such dir dein Programm aus.', ly: 'Deine Probewochen: {l}', lb: 'Programm wählen' },
+    pl: { en: 'PDF jest po angielsku, tak jak programy w aplikacji.', btn: 'Darmowy tydzień próbny', eb: 'Darmowy tydzień próbny', h: 'Zobacz prawdziwy tydzień {p}', t: 'Wyślemy Ci jeden pełny tydzień programu w PDF. Dokładnie te treningi, tempa i uwagi, które dostajesz w aplikacji. Żebyś wiedział, w co wchodzisz.', n: 'Imię', e: 'E-mail', c1: 'Chcę tydzień próbny i zapisuję się do newslettera STR2G (porady HYROX, nowe programy, oferty). STR2G może w tym celu przetwarzać moje imię i e-mail. Mogę zrezygnować w każdej chwili jednym kliknięciem.', c2: 'Tydzień próbny jest darmowy w zamian za zapis do newslettera STR2G.', p: 'Polityka prywatności', b: 'Odbieram tydzień', err: 'Coś poszło nie tak. Spróbuj ponownie.', errc: 'Zaznacz pole, aby pobrać PDF.', okh: 'Twój tydzień jest gotowy', okt: 'Pobierz go poniżej. Przetrenuj go i zdecyduj, czy cały program jest dla Ciebie.', dl: 'Pobierz PDF', x: 'Zamknij', lh: 'Masz już oba darmowe tygodnie', lt: 'Każdy dostaje dwa darmowe tygodnie próbne, a Ty już je masz. Przetrenuj je, a kiedy zechcesz cały plan, wybierz swój program.', ly: 'Twoje tygodnie próbne: {l}', lb: 'Wybierz program' },
+    fr: { en: 'Le PDF est en anglais, comme les programmes dans l’appli.', btn: 'Semaine d’essai gratuite', eb: 'Semaine d’essai gratuite', h: 'Découvre une vraie semaine de {p}', t: 'Reçois une semaine complète du programme en PDF. Les mêmes séances, allures et consignes que dans l’appli, pour savoir exactement à quoi t’attendre.', n: 'Prénom', e: 'E-mail', c1: 'Je veux la semaine d’essai et je m’abonne à la newsletter STR2G (conseils HYROX, nouveaux programmes, offres). STR2G peut traiter mon prénom et mon e-mail pour cela. Désinscription à tout moment en un clic.', c2: 'La semaine d’essai est gratuite en échange de l’abonnement à la newsletter STR2G.', p: 'Politique de confidentialité', b: 'Recevoir la semaine', err: 'Une erreur s’est produite. Réessaie, s’il te plaît.', errc: 'Coche la case pour obtenir le PDF.', okh: 'Ta semaine est prête', okt: 'Télécharge-la ci-dessous. Entraîne-toi avec, puis décide si le programme complet est fait pour toi.', dl: 'Télécharger le PDF', x: 'Fermer', lh: 'Tu as déjà tes deux semaines gratuites', lt: 'Chacun a droit à deux semaines d’essai gratuites et tu as déjà les tiennes. Entraîne-toi avec, et quand tu voudras le plan complet, choisis ton programme.', ly: 'Tes semaines d’essai : {l}', lb: 'Choisir un programme' },
+    es: { en: 'El PDF está en inglés, igual que los programas en la app.', btn: 'Semana de prueba gratis', eb: 'Semana de prueba gratis', h: 'Mira una semana real de {p}', t: 'Te enviamos una semana completa del programa en PDF. Las mismas sesiones, ritmos y notas que tienes en la app, para que sepas exactamente lo que te espera.', n: 'Nombre', e: 'Email', c1: 'Quiero la semana de prueba y me suscribo a la newsletter de STR2G (consejos de HYROX, nuevos programas, ofertas). STR2G puede tratar mi nombre y email para ello. Puedo darme de baja cuando quiera con un clic.', c2: 'La semana de prueba es gratis a cambio de suscribirte a la newsletter de STR2G.', p: 'Política de privacidad', b: 'Quiero la semana gratis', err: 'Algo ha fallado. Inténtalo de nuevo.', errc: 'Marca la casilla para obtener el PDF.', okh: 'Tu semana está lista', okt: 'Descárgala abajo. Entrénala y luego decide si el programa completo es para ti.', dl: 'Descargar PDF', x: 'Cerrar', lh: 'Ya tienes tus dos semanas gratis', lt: 'Cada persona tiene dos semanas de prueba gratis y tú ya tienes las tuyas. Entrénalas y, cuando quieras el plan completo, elige tu programa.', ly: 'Tus semanas de prueba: {l}', lb: 'Elegir programa' },
+    it: { en: 'Il PDF è in inglese, come i programmi nell’app.', btn: 'Settimana di prova gratis', eb: 'Settimana di prova gratis', h: 'Guarda una vera settimana di {p}', t: 'Ricevi una settimana completa del programma in PDF. Le stesse sessioni, ritmi e note che trovi nell’app, così sai esattamente cosa ti aspetta.', n: 'Nome', e: 'Email', c1: 'Voglio la settimana di prova e mi iscrivo alla newsletter STR2G (consigli HYROX, nuovi programmi, offerte). STR2G può trattare il mio nome e la mia email a questo scopo. Posso disiscrivermi quando voglio con un clic.', c2: 'La settimana di prova è gratis in cambio dell’iscrizione alla newsletter STR2G.', p: 'Privacy policy', b: 'Voglio la settimana gratis', err: 'Qualcosa è andato storto. Riprova.', errc: 'Spunta la casella per ricevere il PDF.', okh: 'La tua settimana è pronta', okt: 'Scaricala qui sotto. Allenati con quella, poi decidi se il programma completo fa per te.', dl: 'Scarica il PDF', x: 'Chiudi', lh: 'Hai già le tue due settimane gratis', lt: 'Ognuno ha due settimane di prova gratis e tu hai già le tue. Allenati con quelle e, quando vuoi il piano completo, scegli il tuo programma.', ly: 'Le tue settimane di prova: {l}', lb: 'Scegli un programma' },
+    nl: { en: 'De PDF is in het Engels, net als de programma’s in de app.', btn: 'Gratis proefweek', eb: 'Gratis proefweek', h: 'Bekijk een echte week {p}', t: 'Je krijgt één volledige week van het programma als PDF. Precies de trainingen, tempo’s en notities uit de app, zodat je weet waar je aan begint.', n: 'Voornaam', e: 'E-mail', c1: 'Ik wil de proefweek en schrijf me in voor de STR2G-nieuwsbrief (HYROX-tips, nieuwe programma’s, aanbiedingen). STR2G mag daarvoor mijn naam en e-mail verwerken. Altijd af te melden met één klik.', c2: 'De proefweek is gratis in ruil voor een inschrijving op de STR2G-nieuwsbrief.', p: 'Privacybeleid', b: 'Stuur mijn gratis week', err: 'Er ging iets mis. Probeer het opnieuw.', errc: 'Vink het vakje aan om de PDF te krijgen.', okh: 'Je week staat klaar', okt: 'Download hem hieronder. Train ermee en beslis daarna of het volledige programma bij je past.', dl: 'PDF downloaden', x: 'Sluiten', lh: 'Je hebt je twee gratis weken al', lt: 'Iedereen krijgt twee gratis proefweken en die van jou heb je al. Train ermee, en als je het hele schema wilt, kies dan je programma.', ly: 'Jouw proefweken: {l}', lb: 'Kies een programma' }
   };
 
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
@@ -1110,29 +1125,71 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { f.email.focus(); return; }
     if (!f.consent.checked) { err.textContent = t.errc; f.consent.focus(); return; }
     if (f['bot-field'].value) return;
-    btn.disabled = true;
     var prog = PROGRAMS[current];
-    var data = { 'form-name': 'free-week', name: name, email: email, program: prog[0], lang: lang,
-      consent: 'yes', newsletter: nl ? 'yes' : 'no', consent_text: t.c2 + ' | ' + t.c1, time: new Date().toISOString() };
-    var jobs = [fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: enc(data) })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); })];
-    if (nl && CFG.MAILERLITE_URL) {
-      jobs.push(fetch(CFG.MAILERLITE_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: enc({ 'fields[email]': email, 'fields[name]': name, 'ml-submit': '1', 'anticsrf': 'true' }) }).catch(function () {}));
-    }
-    Promise.all(jobs).then(function () {
-      if (nl) { try { localStorage.setItem('str2g_nl_done', '1'); } catch (x) {} }
-      if (window.str2gLead) window.str2gLead('free-week-' + current);
-      var box = root.querySelector('.fw-box');
-      box.innerHTML = '<button type="button" class="fw-x" aria-label="' + esc(t.x) + '">&times;</button>' +
-        '<p class="fw-eb">' + esc(prog[0]) + '</p><h2 id="fw-h">' + esc(t.okh) + '</h2><p class="fw-t">' + esc(t.okt) + '</p>' +
-        '<a class="fw-dl" href="' + CFG.PDF_DIR + prog[1] + '" download target="_blank" rel="noopener">' + ICON + '<span>' + esc(t.dl) + '</span></a>';
-      box.querySelector('.fw-x').onclick = close;
-      box.querySelector('.fw-dl').focus();
-    }).catch(function () {
-      btn.disabled = false;
-      err.textContent = t.err;
-    });
+    // Pojistka v prohlížeči: kdo už má 2 různé týdny, další nedostane ani na jiný e-mail
+    var mine = got();
+    if (mine.indexOf(current) < 0 && mine.length >= CFG.LIMIT) { showLimit(mine); return; }
+    btn.disabled = true;
+    fetch(CFG.API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, program: current, lang: lang }) })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res && res.limit) { remember(res.have || []); showLimit(res.have || []); return; }
+        if (!res || !res.ok || !res.url) throw new Error('free-week');
+        remember((res.have || []).concat(current));
+        // Kontakt se zapisuje jen u nového týdne, opakované stažení téhož nedělá další řádek
+        var jobs = [];
+        if (res.isNew) {
+          var data = { 'form-name': 'free-week', name: name, email: email, program: prog[0], lang: lang,
+            consent: 'yes', newsletter: nl ? 'yes' : 'no', consent_text: t.c2 + ' | ' + t.c1, time: new Date().toISOString() };
+          jobs.push(fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: enc(data) }).catch(function () {}));
+          if (nl && CFG.MAILERLITE_URL) {
+            jobs.push(fetch(CFG.MAILERLITE_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: enc({ 'fields[email]': email, 'fields[name]': name, 'ml-submit': '1', 'anticsrf': 'true' }) }).catch(function () {}));
+          }
+        }
+        return Promise.all(jobs).then(function () {
+          if (nl) { try { localStorage.setItem('str2g_nl_done', '1'); } catch (x) {} }
+          if (res.isNew && window.str2gLead) window.str2gLead('free-week-' + current);
+          if (!root) return;
+          var box = root.querySelector('.fw-box');
+          box.innerHTML = '<button type="button" class="fw-x" aria-label="' + esc(t.x) + '">&times;</button>' +
+            '<p class="fw-eb">' + esc(prog[0]) + '</p><h2 id="fw-h">' + esc(t.okh) + '</h2><p class="fw-t">' + esc(t.okt) + '</p>' +
+            '<a class="fw-dl" href="' + esc(res.url) + '" download target="_blank" rel="noopener">' + ICON + '<span>' + esc(t.dl) + '</span></a>';
+          box.querySelector('.fw-x').onclick = close;
+          box.querySelector('.fw-dl').focus();
+        });
+      })
+      .catch(function () {
+        btn.disabled = false;
+        err.textContent = t.err;
+      });
+  }
+
+  // Které ukázkové týdny si tenhle prohlížeč už vzal
+  function got() {
+    try {
+      var a = JSON.parse(localStorage.getItem('str2g_fw') || '[]');
+      return Array.isArray(a) ? a.filter(function (id) { return PROGRAMS[id]; }) : [];
+    } catch (x) { return []; }
+  }
+  function remember(ids) {
+    var a = got();
+    ids.forEach(function (id) { if (PROGRAMS[id] && a.indexOf(id) < 0) a.push(id); });
+    try { localStorage.setItem('str2g_fw', JSON.stringify(a)); } catch (x) {}
+  }
+
+  // Oba týdny zdarma vyčerpané: místo PDF nabídka celého programu
+  function showLimit(have) {
+    if (!root) return;
+    var names = (have || []).filter(function (id) { return PROGRAMS[id]; }).map(function (id) { return PROGRAMS[id][0]; });
+    var box = root.querySelector('.fw-box');
+    box.innerHTML = '<button type="button" class="fw-x" aria-label="' + esc(t.x) + '">&times;</button>' +
+      '<p class="fw-eb">' + esc(t.eb) + '</p><h2 id="fw-h">' + esc(t.lh) + '</h2><p class="fw-t">' + esc(t.lt) + '</p>' +
+      (names.length ? '<p class="fw-deal">' + esc(t.ly.replace('{l}', names.join(', '))) + '</p>' : '') +
+      '<button type="button" class="fw-go fw-back">' + esc(t.lb) + '</button>';
+    box.querySelector('.fw-x').onclick = close;
+    box.querySelector('.fw-back').onclick = close;
+    box.querySelector('.fw-back').focus();
   }
 
   window.str2gFreeWeek = open;

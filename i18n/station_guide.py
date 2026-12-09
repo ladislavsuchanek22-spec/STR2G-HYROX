@@ -8,7 +8,7 @@ import json
 from html import escape
 from pathlib import Path
 
-from pages import BASE, T, card, faq_html, shead, NET
+from pages import partner_html, BASE, T, card, faq_html, shead, NET
 import programs
 import guides
 
@@ -249,6 +249,7 @@ def page(lang, parts):
   <div class="wrap">
     {progs}
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
+    {partner_html(lang)}
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>

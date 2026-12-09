@@ -7,6 +7,10 @@
 [build.environment]
   PYTHON_VERSION = "3.12"
 
+# Ukázkové týdny (PDF) vydává jen funkce /api/free-week (limit 2 programy na e-mail), proto je má přibalené
+[functions]
+  included_files = ["netlify/free-week/*.pdf"]
+
 # Zdrojáky serverových funkcí (STR2G Athletes) leží v publikované složce: nikdy je neservírovat jako soubory
 [[redirects]]
   from = "/netlify/*"
@@ -41,8 +45,14 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Content-Security-Policy = "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
 
-# Ukázkové týdny (PDF) jsou výměnou za e-mail: nepouštět je do vyhledávačů
+# Ukázkové týdny (PDF) jsou výměnou za e-mail: nepouštět je do vyhledávačů (staré adresy, dnes už 404)
 [[headers]]
   for = "/free-week/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Závodní stopky pro Youngstars (interní nástroj coache): nepouštět do vyhledávačů
+[[headers]]
+  for = "/youngstartimer/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
