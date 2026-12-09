@@ -188,6 +188,10 @@ import guides
 for _u, _gl in guides.build(ROOT, _tr_parts):
     entries.append(_entry(_u, {_gl: _u}))
 guides.localize_homes(ROOT)
+# ---- články k ATHX / XENOM / CrossFit ve všech jazycích (i18n/clanky.py), mimo hlavní navigaci
+import clanky
+for _u, _alts in clanky.build(ROOT, _tr_parts):
+    entries.append(_entry(_u, _alts).replace(f"<lastmod>{LASTMOD}</lastmod>", f"<lastmod>{clanky.LASTMOD}</lastmod>"))
 # ---- landing page lead magnetu HYROX Station Guide (/station-guide/, /cs/pruvodce-stanicemi/)
 import station_guide
 _sg = station_guide.build(ROOT, _tr_parts)
