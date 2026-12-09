@@ -1,7 +1,7 @@
 // /api/free-week – ukázkový týden zdarma: nejvýš 2 různé programy na jeden e-mail.
 //   POST { email, program }  -> { ok: true, url, isNew }  nebo  { ok: false, limit: true, have: [id, …] }
 //   GET  ?t=<token>          -> PDF (odkaz platí 24 hodin)
-//   GET  ?ad=raceprep        -> PDF rovnou, pro děkovací obrazovku formuláře v Meta reklamě
+//   GET  ?ad=raceprep|run2w  -> PDF rovnou, pro děkovací obrazovku formuláře v Meta reklamě
 // PDF nejsou veřejné soubory: leží v netlify/free-week/ (web je vrací jako 404) a vydává je jen tahle funkce.
 // E-mail se neukládá čitelně, jen jeho otisk (SHA-256) a seznam programů, které si k němu člověk vzal.
 import { getStore } from "@netlify/blobs";
@@ -27,7 +27,13 @@ const PROGRAMS = {
 };
 
 // Programy, které jdou stáhnout přímo odkazem z formuláře v Meta reklamě (?ad=<id>)
-const AD_PROGRAMS = ["raceprep"];
+const AD_PROGRAMS = ["raceprep", "run2w"];
+
+// PDF jen pro odkaz z reklamy, na webu mezi ukázkovými týdny nejsou
+const AD_ONLY = {
+  // Dvoutýdenní testovací blok k běhu (MAF test + 5 km, výpočet temp, ukázkový týden) pro lidi z HYROX lekcí
+  run2w: "running-for-hyrox-2-week-test-block.pdf",
+};
 
 // Náhledy a větve mají vlastní úložiště, testování nesahá na ostrá data.
 function fwStore(context) {
@@ -87,7 +93,8 @@ export default async (req, context) => {
     const ad = new URL(req.url).searchParams.get("ad") || "";
     if (ad) {
       if (!AD_PROGRAMS.includes(ad)) return json({ error: "bad link" }, 400);
-      try { return pdfResponse(await readPdf(PROGRAMS[ad]), PROGRAMS[ad]); }
+      const file = AD_ONLY[ad] || PROGRAMS[ad];
+      try { return pdfResponse(await readPdf(file), file); }
       catch (err) { console.error(err); return json({ error: "unavailable" }, 503); }
     }
     const token = new URL(req.url).searchParams.get("t") || "";
