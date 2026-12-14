@@ -204,7 +204,7 @@
 })();
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Merch STR2G Athlete – trička, mikiny, kšiltovky | STR2G Merch</title>
+<title>STR2G Athlete merch – trička, mikiny, kšiltovky | STR2G</title>
 <meta name="description" content="Merch STR2G Athlete: pánská a dámská trička, mikiny s kapucí a kšiltovky v černé a bílé. Pro lidi, co trénujou. Stronger together.">
 <meta property="og:title" content="STR2G Athlete – merch">
 <meta property="og:url" content="https://str2g.com/merch/">
@@ -302,12 +302,48 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 @media (max-width:900px){.logo small{display:none}}
 </style>
 <style>
-.mm{background:var(--bg);padding-block:clamp(32px,5vw,64px)}
-.mm .shop{min-height:320px}
-.mm-note{color:var(--muted);font-size:15px;margin:28px 0 0}
-.mm-fallback{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 [data-l]{display:none}
 html[lang=cs] [data-l=cs],html[lang=en] [data-l=en]{display:revert}
+.mm-sec{padding-block:clamp(48px,7vw,96px);border-bottom:1px solid var(--line)}
+.mm-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+@media(max-width:860px){.mm-hero{grid-template-columns:1fr}.mm-hero .mm-ph{order:-1}}
+.mm-h1{font-size:clamp(52px,6.8vw,108px)}
+.mm-h2{font-family:var(--display);font-weight:900;font-style:italic;text-transform:uppercase;line-height:.9;margin:0;font-size:clamp(44px,6vw,84px)}
+.mm-ph{background:#F1F1F1;aspect-ratio:1/1;overflow:hidden}
+.mm-ph img{width:100%;height:100%;object-fit:contain;display:block}
+.mm-price{font-family:var(--display);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(36px,4vw,52px);line-height:1;color:var(--accent);margin:28px 0 0}
+.mm-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.mm-b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;font-family:var(--display);font-weight:800;font-style:italic;text-transform:uppercase;font-size:22px;letter-spacing:.02em;text-decoration:none;border:1.5px solid var(--accent);background:var(--accent);color:#050505}
+.mm-b:hover{background:#F2F0E8;border-color:#F2F0E8;color:#050505}
+.mm-b.o{background:transparent;color:var(--accent)}
+.mm-b.o:hover{background:var(--accent);color:#050505}
+.mm-meta{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:24px 0 0}
+.mm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+@media(max-width:900px){.mm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mm-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:inherit}
+.mm-card:hover{border-color:var(--accent)}
+.mm-card .in{display:flex;flex-direction:column;gap:6px;padding:18px 18px 20px}
+.mm-card .nm{font-family:var(--display);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);line-height:1}
+.mm-card .sub{font-size:14px;color:var(--muted)}
+.mm-card .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px;margin-top:10px}
+@media(max-width:560px){.mm-card .in{padding:14px 14px 16px}.mm-card .sub{font-size:13px}}
+.mm-card .pr{font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(24px,2.6vw,32px);color:var(--accent);line-height:1}
+.mm-card .go{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg)}
+.mm-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:700px){.mm-two{grid-template-columns:1fr}}
+.mm-why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
+@media(max-width:860px){.mm-why{grid-template-columns:1fr}}
+.mm-why div{padding:28px 28px 28px 0;border-bottom:1px solid var(--line)}
+.mm-why .n{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--accent)}
+.mm-why h3{font-family:var(--display);font-weight:900;font-style:italic;text-transform:uppercase;font-size:30px;line-height:.95;margin:10px 0 8px}
+.mm-why p{margin:0;color:var(--muted);font-size:16px}
+.mm-faq{margin-top:32px;border-top:1px solid var(--line)}
+.mm-faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.mm-faq summary{cursor:pointer;font-family:var(--display);font-weight:800;font-style:italic;text-transform:uppercase;font-size:24px;list-style:none}
+.mm-faq summary::after{content:" +";color:var(--accent)}
+.mm-faq details[open] summary::after{content:" –"}
+.mm-faq p{margin:10px 0 0;color:var(--muted)}
+.mm-shop{min-height:320px;margin-top:32px}
 </style>
 </head>
 <body>
@@ -315,32 +351,100 @@ html[lang=cs] [data-l=cs],html[lang=en] [data-l=en]{display:revert}
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="logo" href="/" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b><small>Merch</small></a>
-    <div class="navlinks">
-      <a class="btn" href="/storefront/" style="font-size:16px;padding:9px 16px 8px"><span data-l="cs">Programy</span><span data-l="en">Programs</span></a>
-    </div>
+    <div class="navlinks"><a class="mm-b" href="#kolekce" style="min-height:44px;font-size:18px;padding:0 18px"><span data-l="cs">Koupit</span><span data-l="en">Shop</span></a></div>
   </div>
 </nav>
 
-<header class="top">
-  <div class="wrap">
-    <p class="eyebrow">STR2G · Stronger Together</p>
-    <h1 class="display">STR2G Athlete <span class="gold">merch.</span></h1>
-    <p class="lead" data-l="cs">Tohle není merch pro fanoušky. Je pro lidi, co trénujou. Vepředu STR2G Athlete, vzadu Stronger Together. Plan. Train. Perform.</p>
-    <p class="lead" data-l="en">Not fan merch. Gear for people who actually train. STR2G Athlete on the front, Stronger Together on the back. Plan. Train. Perform.</p>
+<main>
+<section class="mm-sec"><div class="wrap mm-hero">
+  <div>
+    <p class="eyebrow">STR2G Athlete · Merch</p>
+    <h1 class="display mm-h1"><span data-l="cs">Merch pro lidi, co <span class="gold">trénujou.</span></span><span data-l="en">Merch for people who <span class="gold">train.</span></span></h1>
+    <p class="lead"><span data-l="cs">Ne pro fanoušky. Pro atlety, co chodí na tréninky, makají pod únavou a jezdí na závody. Vepředu STR2G Athlete, vzadu Stronger Together.</span><span data-l="en">Not fan merch. Built for athletes who show up, work under fatigue and race. STR2G Athlete on the front, Stronger Together on the back.</span></p>
+    <p class="mm-price"><span data-l="cs">Od 500 Kč</span><span data-l="en">From 500 CZK</span></p>
+    <div class="mm-ctas"><a class="mm-b" href="https://merchmaster.cz/campaigns/str2g-athlete-black" target="_blank" rel="noopener"><span data-l="cs">Černá kolekce →</span><span data-l="en">Black collection →</span></a><a class="mm-b o" href="https://merchmaster.cz/campaigns/str2g-athlete-white" target="_blank" rel="noopener"><span data-l="cs">Bílá kolekce →</span><span data-l="en">White collection →</span></a></div>
+    <p class="mm-meta"><span data-l="cs">S–4XL · Pánské i dámské · Doprava ČR a SK</span><span data-l="en">S–4XL · Men's and women's · Shipping CZ and SK</span></p>
   </div>
-</header>
+  <div class="mm-ph"><img src="/merch/img/tee-m-black-front.jpg" alt="Černé triko STR2G Athlete" width="900" height="879"></div>
+</div></section>
 
-<main class="mm">
-  <div class="wrap">
-    <div class="shop">
-      <div data-mm-installation="yd0bdr8v7lknmcnv6tk4" data-mm-kind="shop">
-        <a class="mm-fallback" href="https://merchmaster.cz/authors/str2g" target="_blank" rel="noopener">Merch STR2G na merchmaster.cz</a>
-      </div>
-      <script async src="https://merchmaster.cz/embed/v1/loader.js"></script>
-    </div>
-    <p class="mm-note" data-l="cs">Pánská a dámská trička, mikiny s kapucí a kšiltovky v černé a bílé. Tiskne se až na objednávku, výrobu, platbu i doručení po ČR a SK řeší merchmaster.cz.</p>
-    <p class="mm-note" data-l="en">Men's and women's T-shirts, hoodies and caps in black and white. Printed to order. Production, payment and delivery (Czech Republic and Slovakia) are handled by merchmaster.cz.</p>
+<section class="mm-sec" id="kolekce"><div class="wrap">
+  <p class="eyebrow">01 · <span data-l="cs">Kolekce</span><span data-l="en">Collection</span></p>
+  <h2 class="mm-h2"><span data-l="cs">Vyber si. <span class="gold">Černá nebo bílá.</span></span><span data-l="en">Pick yours. <span class="gold">Black or white.</span></span></h2>
+  <div class="mm-grid">
+<a class="mm-card" href="https://merchmaster.cz/campaigns/str2g-athlete-black" target="_blank" rel="noopener">
+<div class="mm-ph"><img src="/merch/img/tee-m-black-front.jpg" alt="Černé triko STR2G Athlete" loading="lazy" width="900" height="879"></div>
+<div class="in"><span class="nm"><span data-l="cs">Triko černé</span><span data-l="en">T-shirt black</span></span><span class="sub"><span data-l="cs">Pánské · S–4XL</span><span data-l="en">Men's · S–4XL</span></span>
+<span class="row"><span class="pr">700 Kč</span><span class="go"><span data-l="cs">Koupit →</span><span data-l="en">Buy →</span></span></span></div></a>
+<a class="mm-card" href="https://merchmaster.cz/campaigns/str2g-athlete-black" target="_blank" rel="noopener">
+<div class="mm-ph"><img src="/merch/img/tee-w-black-front.jpg" alt="Dámské černé triko STR2G Athlete" loading="lazy" width="900" height="879"></div>
+<div class="in"><span class="nm"><span data-l="cs">Dámské triko černé</span><span data-l="en">Women's tee black</span></span><span class="sub"><span data-l="cs">Dámské · S–4XL</span><span data-l="en">Women's · S–4XL</span></span>
+<span class="row"><span class="pr">700 Kč</span><span class="go"><span data-l="cs">Koupit →</span><span data-l="en">Buy →</span></span></span></div></a>
+<a class="mm-card" href="https://merchmaster.cz/campaigns/str2g-athlete-black" target="_blank" rel="noopener">
+<div class="mm-ph"><img src="/merch/img/hoodie-m-black-front.jpg" alt="Černá mikina STR2G Athlete" loading="lazy" width="900" height="879"></div>
+<div class="in"><span class="nm"><span data-l="cs">Mikina černá</span><span data-l="en">Hoodie black</span></span><span class="sub"><span data-l="cs">Pánská i dámská · S–4XL</span><span data-l="en">Men's and women's · S–4XL</span></span>
+<span class="row"><span class="pr">1 200 Kč</span><span class="go"><span data-l="cs">Koupit →</span><span data-l="en">Buy →</span></span></span></div></a>
+<a class="mm-card" href="https://merchmaster.cz/campaigns/str2g-athlete-black" target="_blank" rel="noopener">
+<div class="mm-ph"><img src="/merch/img/cap-black.jpg" alt="Černá kšiltovka STR2G Athlete" loading="lazy" width="900" height="879"></div>
+<div class="in"><span class="nm"><span data-l="cs">Kšiltovka černá</span><span data-l="en">Cap black</span></span><span class="sub"><span data-l="cs">Jedna velikost</span><span data-l="en">One size</span></span>
+<span class="row"><span class="pr">500 Kč</span><span class="go"><span data-l="cs">Koupit →</span><span data-l="en">Buy →</span></span></span></div></a>
+<a class="mm-card" href="https://merchmaster.cz/campaigns/str2g-athlete-white" target="_blank" rel="noopener">
+<div class="mm-ph"><img src="/merch/img/tee-m-white-front.jpg" alt="Bílé triko STR2G Athlete" loading="lazy" width="900" height="879"></div>
+<div class="in"><span class="nm"><span data-l="cs">Triko bílé</span><span data-l="en">T-shirt white</span></span><span class="sub"><span data-l="cs">Pánské i dámské · S–4XL</span><span data-l="en">Men's and women's · S–4XL</span></span>
+<span class="row"><span class="pr">700 Kč</span><span class="go"><span data-l="cs">Koupit →</span><span data-l="en">Buy →</span></span></span></div></a>
+<a class="mm-card" href="https://merchmaster.cz/campaigns/str2g-athlete-white" target="_blank" rel="noopener">
+<div class="mm-ph"><img src="/merch/img/hoodie-m-white-front.jpg" alt="Bílá mikina STR2G Athlete" loading="lazy" width="900" height="879"></div>
+<div class="in"><span class="nm"><span data-l="cs">Mikina bílá</span><span data-l="en">Hoodie white</span></span><span class="sub"><span data-l="cs">Pánská i dámská · S–4XL</span><span data-l="en">Men's and women's · S–4XL</span></span>
+<span class="row"><span class="pr">1 200 Kč</span><span class="go"><span data-l="cs">Koupit →</span><span data-l="en">Buy →</span></span></span></div></a>
   </div>
+</div></section>
+
+<section class="mm-sec"><div class="wrap">
+  <p class="eyebrow">02 · <span data-l="cs">Záda</span><span data-l="en">The back</span></p>
+  <h2 class="mm-h2"><span data-l="cs">Stronger <span class="gold">together.</span></span><span data-l="en">Stronger <span class="gold">together.</span></span></h2>
+  <p class="lead"><span data-l="cs">Vzadu nese každý kus to, na čem STR2G stojí. Plan. Train. Perform.</span><span data-l="en">Every piece carries what STR2G stands for. Plan. Train. Perform.</span></p>
+  <div class="mm-two" style="margin-top:40px">
+    <div class="mm-ph"><img src="/merch/img/tee-m-black-back.jpg" alt="Záda černého trika STR2G" loading="lazy" width="900" height="879"></div>
+    <div class="mm-ph"><img src="/merch/img/hoodie-w-white-back.jpg" alt="Záda bílé mikiny STR2G" loading="lazy" width="900" height="879"></div>
+  </div>
+</div></section>
+
+<section class="mm-sec"><div class="wrap">
+  <p class="eyebrow">03 · <span data-l="cs">Proč tohle</span><span data-l="en">Why this</span></p>
+  <h2 class="mm-h2"><span data-l="cs">Na trénink. <span class="gold">I po něm.</span></span><span data-l="en">For training. <span class="gold">And after.</span></span></h2>
+  <div class="mm-why">
+    <div><span class="n">01</span><h3><span data-l="cs">Pro atlety</span><span data-l="en">For athletes</span></h3><p><span data-l="cs">Nosí to lidi z našich tréninků, klubů a závodů. Ne logo pro parádu.</span><span data-l="en">Worn by people from our sessions, clubs and races.</span></p></div>
+    <div><span class="n">02</span><h3><span data-l="cs">Tisk na objednávku</span><span data-l="en">Printed to order</span></h3><p><span data-l="cs">Nic neleží ve skladu. Tvůj kus se tiskne až pro tebe.</span><span data-l="en">Nothing sits in a warehouse. Your piece is printed for you.</span></p></div>
+    <div><span class="n">03</span><h3><span data-l="cs">Bez rizika</span><span data-l="en">No risk</span></h3><p><span data-l="cs">Doprava po ČR a SK, vrácení do 14 dnů, platba přes zabezpečený obchod.</span><span data-l="en">Shipping CZ and SK, 14-day returns, secure checkout.</span></p></div>
+  </div>
+</div></section>
+
+<section class="mm-sec"><div class="wrap">
+  <p class="eyebrow">04 · <span data-l="cs">Celý obchod</span><span data-l="en">Full shop</span></p>
+  <h2 class="mm-h2"><span data-l="cs">Všechno na jednom místě.</span><span data-l="en">Everything in one place.</span></h2>
+  <div class="mm-shop">
+    <div data-mm-installation="yd0bdr8v7lknmcnv6tk4" data-mm-kind="shop">
+      <a class="mm-b o" href="https://merchmaster.cz/authors/str2g" target="_blank" rel="noopener"><span data-l="cs">Otevřít obchod STR2G →</span><span data-l="en">Open the STR2G shop →</span></a>
+    </div>
+    <script async src="https://merchmaster.cz/embed/v1/loader.js"></script>
+  </div>
+</div></section>
+
+<section class="mm-sec"><div class="wrap">
+  <p class="eyebrow">05 · FAQ</p>
+  <h2 class="mm-h2"><span data-l="cs">Rychle a jasně.</span><span data-l="en">Quick answers.</span></h2>
+  <div class="mm-faq">
+<details><summary><span data-l="cs">Jaké velikosti?</span><span data-l="en">What sizes?</span></summary><p><span data-l="cs">Trika a mikiny S–4XL, pánský i dámský střih. Tabulku velikostí najdeš u každého produktu.</span><span data-l="en">T-shirts and hoodies S–4XL, men's and women's cut. Size chart on every product.</span></p></details>
+<details><summary><span data-l="cs">Kdy to dorazí?</span><span data-l="en">When does it arrive?</span></summary><p><span data-l="cs">Tiskne se až na objednávku. Výroba zhruba 4 pracovní dny od zaplacení, pak obvykle do druhého pracovního dne u tebe.</span><span data-l="en">Printed to order. Production takes about 4 working days after payment, delivery usually within 2 working days after dispatch.</span></p></details>
+<details><summary><span data-l="cs">Kam posíláte?</span><span data-l="en">Where do you ship?</span></summary><p><span data-l="cs">Česko a Slovensko. Cenu dopravy uvidíš v objednávce, víc kusů z jedné kolekce přijde v jednom balíku.</span><span data-l="en">Czech Republic and Slovakia. Shipping cost shows at checkout; items from one collection ship in one parcel.</span></p></details>
+<details><summary><span data-l="cs">Kdo to prodává?</span><span data-l="en">Who sells it?</span></summary><p><span data-l="cs">Výrobu, platbu i doručení zajišťuje Merch Master s.r.o. Z každého kusu jde podíl na STR2G. Vrácení do 14 dnů podle zákona.</span><span data-l="en">Production, payment and delivery by Merch Master s.r.o.; STR2G gets a share of every piece. 14-day returns.</span></p></details>
+  </div>
+</div></section>
+
+<section class="mm-sec" style="border-bottom:0"><div class="wrap">
+  <h2 class="display mm-h1"><span data-l="cs">Trénuješ s námi. <span class="gold">Nos to.</span></span><span data-l="en">You train with us. <span class="gold">Wear it.</span></span></h2>
+  <div class="mm-ctas"><a class="mm-b" href="https://merchmaster.cz/campaigns/str2g-athlete-black" target="_blank" rel="noopener"><span data-l="cs">Černá kolekce →</span><span data-l="en">Black collection →</span></a><a class="mm-b o" href="https://merchmaster.cz/campaigns/str2g-athlete-white" target="_blank" rel="noopener"><span data-l="cs">Bílá kolekce →</span><span data-l="en">White collection →</span></a></div>
+</div></section>
 </main>
 
 <footer>
