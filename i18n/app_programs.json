@@ -112,6 +112,20 @@
    "sf_sessions": 1,
    "sf_sort": 160
   },
+  "868301d7-4650-4977-bed4-a89d31a6aebb": {
+   "billing_period": "month",
+   "currency": "czk",
+   "description": "Všechno z Community a k tomu STR2G Athlete Session (2 tréninky týdně), benchmark měsíce se žebříčkem, knihovna PDF a sleva 10 % na STR2G programy.",
+   "image_url": null,
+   "kind": "group",
+   "name": "STR2G Athlete",
+   "price_cents": 19900,
+   "sf_days": null,
+   "sf_level": null,
+   "sf_minutes": null,
+   "sf_sessions": null,
+   "sf_sort": null
+  },
   "8ce5e2bc-84a9-4a55-9e90-b6941d34f472": {
    "billing_period": null,
    "currency": "czk",
@@ -210,6 +224,20 @@
    "sf_sessions": 1,
    "sf_sort": 40
   },
+  "d0fb276a-ca90-4c7a-b193-8350b66a753b": {
+   "billing_period": "month",
+   "currency": "czk",
+   "description": "Komunita STR2G: WhatsApp skupina STR2G Athletes, téma měsíce, výhody partnerů a sleva 5 % na STR2G programy.\nPrvních 100 členů jsou Founding Athletes s cenou zamčenou napořád.",
+   "image_url": null,
+   "kind": "group",
+   "name": "STR2G Athlete Community",
+   "price_cents": 9900,
+   "sf_days": null,
+   "sf_level": null,
+   "sf_minutes": null,
+   "sf_sessions": null,
+   "sf_sort": null
+  },
   "d9200883-53b9-4d92-bc62-49d9adba4251": {
    "billing_period": null,
    "currency": "czk",
@@ -223,6 +251,20 @@
    "sf_minutes": 75,
    "sf_sessions": 1,
    "sf_sort": 120
+  },
+  "efba86c0-d56d-49dc-a78f-d797d24c74fc": {
+   "billing_period": "month",
+   "currency": "czk",
+   "description": "Všechno z Athlete a k tomu WhatsApp skupina STR2G Athletes Team a sleva 15 % na STR2G programy.",
+   "image_url": null,
+   "kind": "group",
+   "name": "STR2G Athlete Team",
+   "price_cents": 29900,
+   "sf_days": null,
+   "sf_level": null,
+   "sf_minutes": null,
+   "sf_sessions": null,
+   "sf_sort": null
   },
   "f82e4048-8685-4e56-ae09-1ed40367a1b8": {
    "billing_period": null,
