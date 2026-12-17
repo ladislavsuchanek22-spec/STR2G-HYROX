@@ -59,6 +59,20 @@ function sourceUrl(session) {
 }
 
 export default async (req) => {
+  // Check: GET /api/stripe-capi?test=TEST12345 sends one TEST Purchase (shows only in Events Manager → Test events,
+  // never in reports) and says whether both secrets are set. It never returns the secrets themselves.
+  if (req.method === "GET") {
+    const code = new URL(req.url).searchParams.get("test") || "";
+    const status = { webhookSecret: !!process.env.STRIPE_WEBHOOK_SECRET, metaToken: !!process.env.META_CAPI_TOKEN };
+    if (!/^TEST\d{3,10}$/.test(code) || !status.metaToken) return Response.json(status);
+    const r = await fetch(`${GRAPH}/${PIXEL()}/events?access_token=${encodeURIComponent(process.env.META_CAPI_TOKEN)}`, {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ test_event_code: code, data: [{ event_name: "Purchase", event_time: Math.floor(Date.now() / 1000),
+        event_id: `test-${Date.now()}`, action_source: "website", event_source_url: "https://str2g.com/storefront/",
+        user_data: { em: [sha("test@str2g.com")], country: [sha("cz")] }, custom_data: { currency: "CZK", value: 1 } }] }),
+    });
+    return Response.json({ ...status, metaStatus: r.status, meta: (await r.text()).slice(0, 300) });
+  }
   if (req.method !== "POST") return new Response("Method not allowed", { status: 405 });
   const raw = await req.text();
   if (!verify(raw, req.headers.get("stripe-signature"), process.env.STRIPE_WEBHOOK_SECRET)) {
