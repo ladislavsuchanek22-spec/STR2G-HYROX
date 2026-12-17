@@ -737,8 +737,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
       window.dataLayer.push({ ecommerce: null });
       window.dataLayer.push({ event: 'purchase', ecommerce: { transaction_id: tid, currency: 'CZK', value: pend.value, items: [{ item_name: pend.name, price: pend.value, quantity: 1 }] } });
       if (window.gtag) window.gtag('event', 'purchase', { transaction_id: tid, currency: 'CZK', value: pend.value, items: [{ item_name: pend.name, price: pend.value }] });
-      var fire = function () { if (window.fbq) window.fbq('track', 'Purchase', { content_name: pend.name, value: pend.value, currency: 'CZK' }); };
-      if (window.fbq) fire(); else setTimeout(fire, 1500);
+      // Purchase pro Metu posílá server (netlify/functions/stripe-capi.mjs) přímo ze Stripe, tady by se započítal dvakrát.
     }
   } catch (err) {}
 
