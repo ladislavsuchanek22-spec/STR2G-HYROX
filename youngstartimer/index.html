@@ -109,6 +109,13 @@ tr.pulse-ok td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}
 tr.pulse-late td:first-child{box-shadow:inset 5px 0 0 #C8323A}
 tr.dk td{background:#F0FAF2}tr.dl td{background:#FDF0F0}
 tr.dk td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}tr.dl td:first-child{box-shadow:inset 5px 0 0 #C8323A}
+.last{display:none;margin-top:14px;padding:12px 16px;border-radius:16px;border:2px solid var(--line);background:#fff;box-shadow:0 2px 4px rgba(20,16,0,.06),0 10px 24px rgba(20,16,0,.10)}
+.last.on{display:block}
+.last.k{background:#E9F8EC;border-color:#1F8A3B}.last.l{background:#FDECEC;border-color:#C8323A}
+.last .lbl{font-size:9px;color:var(--mut)}
+.last .lrow{display:flex;gap:10px;margin-top:8px}.last .lrow div{flex:1}
+.last .lv{font-size:38px;display:block;margin-top:3px;font-variant-numeric:tabular-nums}
+.last .lseg{font-size:9px;color:var(--mut);margin-top:8px}
 </style>
 </head>
 <body>
@@ -119,12 +126,21 @@ tr.dk td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}tr.dl td:first-child{box-s
 <div class="disp clock" id="clock">0:00<small>.0</small></div>
 <div class="mono state" id="state"></div>
 
+<div class="last" id="lastBox">
+  <div class="mono lbl" id="lastLbl">Poslední mezičas</div>
+  <div class="lrow">
+    <div><span class="mono lbl">Teď</span><span class="disp lv" id="lastNow">—</span></div>
+    <div><span class="mono lbl">Londýn</span><span class="disp lv" id="lastLon">—</span></div>
+    <div><span class="mono lbl">Rozdíl</span><span class="disp lv" id="lastD">—</span></div>
+  </div>
+  <div class="mono lseg" id="lastSeg"></div>
+</div>
 <div class="now" id="nowBox">
   <div class="mono lbl" id="nowLbl">Teď</div>
   <div class="disp name" id="nowName">—</div>
   <div class="row">
-    <div><span class="mono lbl">Plán checkpointu</span><span class="disp v" id="nowTarget">—</span></div>
-    <div><span class="mono lbl">Proti plánu</span><span class="disp v" id="nowDelta">—</span></div>
+    <div><span class="mono lbl">Londýn</span><span class="disp v" id="nowTarget">—</span></div>
+    <div><span class="mono lbl">Proti Londýnu</span><span class="disp v" id="nowDelta">—</span></div>
   </div>
 </div>
 
@@ -139,13 +155,13 @@ tr.dk td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}tr.dl td:first-child{box-s
 </div>
 
 <div class="stats">
-  <div><span class="mono l">Odhad cíle</span><span class="disp n" id="proj">—</span><span class="mono x" id="projX">zbytek podle plánu</span></div>
+  <div><span class="mono l">Odhad cíle</span><span class="disp n" id="proj">—</span><span class="mono x" id="projX">zbytek jako v Londýně</span></div>
   <div><span class="mono l">Odhad podle tempa</span><span class="disp n" id="proj2">—</span><span class="mono x" id="proj2X">když udrží poměr</span></div>
 </div>
 
 <div class="sec"><div class="mono num">01</div><h2 class="disp">Checkpointy.</h2></div>
 <table>
-  <thead><tr><th>Checkpoint</th><th class="r">Plán</th><th class="r">Čas</th><th class="r">+/−</th></tr></thead>
+  <thead><tr><th>Checkpoint</th><th class="r">Londýn</th><th class="r">Čas</th><th class="r">+/−</th></tr></thead>
   <tbody id="rows"></tbody>
 </table>
 <div class="sub"><button class="ghost" id="copyBtn">Zkopírovat mezičasy</button></div>
@@ -159,31 +175,31 @@ tr.dk td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}tr.dl td:first-child{box-s
   </div>
   <div class="f" style="margin-bottom:0">
     <label class="mono" for="goal">Cílový čas (m:ss)</label>
-    <input type="text" id="goal" inputmode="numeric" value="12:31">
-    <p class="hint">Výchozí je 12:31, nejrychlejší čas pařížské startovky. Jiný čas přepočítá všechny checkpointy ve stejném poměru.</p>
+    <input type="text" id="goal" inputmode="numeric" value="14:05">
+    <p class="hint">Výchozí je 14:05, Emmin čas z Londýna. Mezičasy jsou její londýnské. Jiný čas přepočítá všechny checkpointy ve stejném poměru.</p>
   </div>
 </div>
 
-<div class="foot mono"><span>Stronger together.</span><span>Rozložení mezičasů: London Olympia 25/26</span></div>
+<div class="foot mono"><span>Stronger together.</span><span>Mezičasy: Emma, London Excel 6. 12.</span></div>
 
 <script>
 (function(){
 var CP=[
- ['Doběh na SkiErg','Run 1',75],
- ['SkiErg hotovo','400 m',219],
- ['Sled Push hotovo','15 m',250],
- ['Sled Drag hotovo','15 m',298],
- ['Burpee Broad Jumps hotovo','20 m',357],
- ['Doběh na Row','Run 2',416],
- ['Row hotovo','300 m',544],
- ['Farmers Carry hotovo','50 m',573],
- ['Lunges hotovo','20 m',612],
- ['Doběh na Wall Balls','Run 3',674],
- ['Cíl','Wall Balls',730]
+ ['Doběh na SkiErg','Run 1',67],
+ ['SkiErg hotovo','400 m',217],
+ ['Sled Push hotovo','15 m',262],
+ ['Sled Drag hotovo','15 m',306],
+ ['Burpee Broad Jumps hotovo','20 m',368],
+ ['Doběh na Row','Run 2',458],
+ ['Row hotovo','300 m',589],
+ ['Farmers Carry hotovo','50 m',623],
+ ['Lunges hotovo','20 m',667],
+ ['Doběh na Wall Balls','Run 3',764],
+ ['Cíl','Wall Balls',845]
 ];
-var BASE=730, KEY='str2g-emma-paris-v1';
-var S={startAt:null,started:false,splits:[],goal:751};
-function load(){try{var j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&typeof j==='object'){S.startAt=j.startAt||null;S.started=!!j.started;S.splits=Array.isArray(j.splits)?j.splits:[];S.goal=j.goal||751;}}catch(e){}}
+var BASE=845, KEY='str2g-emma-paris-v2';
+var S={startAt:null,started:false,splits:[],goal:845};
+function load(){try{var j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&typeof j==='object'){S.startAt=j.startAt||null;S.started=!!j.started;S.splits=Array.isArray(j.splits)?j.splits:[];S.goal=j.goal||845;}}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 function $(id){return document.getElementById(id);}
 function T(i){return CP[i][2]*S.goal/BASE;}
@@ -208,6 +224,14 @@ function renderStatic(){
     if(i<n){var d=S.splits[i]-T(i);$('a'+i).textContent=fmt(S.splits[i]);$('d'+i).textContent=fmtD(d);$('d'+i).className='d r '+(Math.round(d)>0?'late':'ok');}
     else{$('a'+i).textContent='';$('d'+i).textContent='';}
   }
+  var lb=$('lastBox');
+  if(n>0){var li=n-1,la=S.splits[li],lt=T(li),ld=la-lt,sa=la-(li?S.splits[li-1]:0),sl=lt-(li?T(li-1):0);
+    lb.className='last on '+(Math.round(ld)>0?'l':'k');
+    $('lastLbl').textContent='Poslední mezičas · '+CP[li][0];
+    $('lastNow').textContent=fmt(la);$('lastLon').textContent=fmt(lt);
+    $('lastD').textContent=fmtD(ld);$('lastD').className='disp lv '+(Math.round(ld)>0?'late':'ok');
+    $('lastSeg').textContent='Samotný úsek '+fmt(sa)+' · v Londýně '+fmt(sl)+' · '+fmtD(sa-sl);
+  }else{lb.className='last';}
   var done=n>=CP.length,b=$('mainBtn');
   if(!S.started){b.textContent='Start teď';b.disabled=false;}
   else if(done){b.textContent='Hotovo';b.disabled=true;}
@@ -248,7 +272,7 @@ function tick(){
   $('nowDelta').textContent=(n||d>0)?fmtD(shown):'—';$('nowDelta').className='disp v '+(Math.round(shown)>0?'late':'ok');
   var seg=tgt-(n?T(n-1):0);
   var proj=Math.max(e,last+seg)+(total-tgt);
-  $('proj').textContent=fmt(proj);$('projX').textContent='zbytek podle plánu';
+  $('proj').textContent=fmt(proj);$('projX').textContent='zbytek jako v Londýně';
   if(n){var ratio=last/T(n-1);var p2=Math.max(last+(total-T(n-1))*ratio,proj-(total-tgt)+(total-tgt)*ratio);$('proj2').textContent=fmt(p2);$('proj2X').textContent='když udrží poměr';}
   else{$('proj2').textContent='—';}
 }
@@ -268,7 +292,7 @@ function undo(){
 function reset(){S.started=false;S.startAt=null;S.splits=[];save();renderStatic();tick();}
 function copy(){
   var L=['Emma · Paris Youngstars · cíl '+fmt(S.goal)];
-  for(var i=0;i<CP.length;i++){var a=S.splits[i];L.push(('0'+(i+1)).slice(-2)+' '+CP[i][0]+' · plán '+fmt(T(i))+(a!=null?' · čas '+fmt(a)+' ('+fmtD(a-T(i))+')':''));}
+  for(var i=0;i<CP.length;i++){var a=S.splits[i];L.push(('0'+(i+1)).slice(-2)+' '+CP[i][0]+' · Londýn '+fmt(T(i))+(a!=null?' · čas '+fmt(a)+' ('+fmtD(a-T(i))+')':''));}
   var b=$('copyBtn'),txt=L.join('\n');
   function ok(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Zkopírovat mezičasy';},1800);}
   function fail(){b.textContent='Kopírování nejde';setTimeout(function(){b.textContent='Zkopírovat mezičasy';},1800);}
@@ -280,7 +304,7 @@ function wake(){try{if(navigator.wakeLock&&!wl){navigator.wakeLock.request('scre
 var TN={a:'A · světlá, zlaté tlačítko',b:'B · krémová, zlaté tlačítko',c:'C · světlá, černé tlačítko a lišta',d:'D · písková, černé tlačítko se zlatým textem'};
 function setTheme(t){if(!TN[t])t='a';document.body.setAttribute('data-theme',t);var bs=$('vars').children;for(var i=0;i<bs.length;i++)bs[i].className=bs[i].getAttribute('data-t')===t?'on':'';$('varname').textContent='Varianta '+TN[t];try{localStorage.setItem(KEY+'-theme',t);}catch(e){}}
 $('vars').addEventListener('click',function(ev){var t=ev.target.getAttribute('data-t');if(t)setTheme(t);});
-var T0='a';try{T0=localStorage.getItem(KEY+'-theme')||localStorage.getItem('str2g-emma-london-v1-theme')||'a';}catch(e){}
+var T0='a';try{T0=localStorage.getItem(KEY+'-theme')||localStorage.getItem('str2g-emma-paris-v1-theme')||localStorage.getItem('str2g-emma-london-v1-theme')||'a';}catch(e){}
 if(location.hash&&TN[location.hash.slice(1)])T0=location.hash.slice(1);
 setTheme(T0);
 load();
