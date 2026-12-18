@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#F6F4EE">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>Emma · London Youngstars · závodní stopky</title>
+<title>Emma · Paris Youngstars · závodní stopky</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Barlow+Condensed:ital,wght@1,900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -112,7 +112,7 @@ tr.dk td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}tr.dl td:first-child{box-s
 </style>
 </head>
 <body>
-<div class="top"><div class="disp wm">STR<b>2</b>G</div><div class="mono">HYROX Youngstars · London Excel<br>Emma Hrušovská · 112508</div></div>
+<div class="top"><div class="disp wm">STR<b>2</b>G</div><div class="mono">HYROX Youngstars · Paris<br>Emma Hrušovská · 123507</div></div>
 
 <div class="vars" id="vars"><button data-t="a">A</button><button data-t="b">B</button><button data-t="c">C</button><button data-t="d">D</button></div><div class="mono varname" id="varname"></div>
 <div class="mono eyebrow" id="eyebrow">Čas závodu</div>
@@ -155,16 +155,16 @@ tr.dk td:first-child{box-shadow:inset 5px 0 0 #1F8A3B}tr.dl td:first-child{box-s
   <div class="f">
     <label class="mono" for="startAt">Automatický start (datum a čas vlny)</label>
     <input type="datetime-local" id="startAt" step="1">
-    <p class="hint">Stopky se spustí samy v nastavený čas. Počítá se čas telefonu: v Londýně je vlna v 11:25, na pražském čase to je 12:25. Když vlna vyběhne jindy, zmáčkni Start teď.</p>
+    <p class="hint">Stopky se spustí samy v nastavený čas. Emmina vlna je v sobotu 19. 12. ve 12:35 a je přednastavená. Paříž má stejný čas jako Praha. Když vlna vyběhne jindy, zmáčkni Start teď.</p>
   </div>
   <div class="f" style="margin-bottom:0">
     <label class="mono" for="goal">Cílový čas (m:ss)</label>
-    <input type="text" id="goal" inputmode="numeric" value="12:10">
-    <p class="hint">Výchozí je 12:10, nejrychlejší čas startovky. Jiný čas přepočítá všechny checkpointy ve stejném poměru.</p>
+    <input type="text" id="goal" inputmode="numeric" value="12:31">
+    <p class="hint">Výchozí je 12:31, nejrychlejší čas pařížské startovky. Jiný čas přepočítá všechny checkpointy ve stejném poměru.</p>
   </div>
 </div>
 
-<div class="foot mono"><span>Stronger together.</span><span>Mezičasy: London Olympia 25/26</span></div>
+<div class="foot mono"><span>Stronger together.</span><span>Rozložení mezičasů: London Olympia 25/26</span></div>
 
 <script>
 (function(){
@@ -181,9 +181,9 @@ var CP=[
  ['Doběh na Wall Balls','Run 3',674],
  ['Cíl','Wall Balls',730]
 ];
-var BASE=730, KEY='str2g-emma-london-v1';
-var S={startAt:null,started:false,splits:[],goal:730};
-function load(){try{var j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&typeof j==='object'){S.startAt=j.startAt||null;S.started=!!j.started;S.splits=Array.isArray(j.splits)?j.splits:[];S.goal=j.goal||730;}}catch(e){}}
+var BASE=730, KEY='str2g-emma-paris-v1';
+var S={startAt:null,started:false,splits:[],goal:751};
+function load(){try{var j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&typeof j==='object'){S.startAt=j.startAt||null;S.started=!!j.started;S.splits=Array.isArray(j.splits)?j.splits:[];S.goal=j.goal||751;}}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 function $(id){return document.getElementById(id);}
 function T(i){return CP[i][2]*S.goal/BASE;}
@@ -267,7 +267,7 @@ function undo(){
 }
 function reset(){S.started=false;S.startAt=null;S.splits=[];save();renderStatic();tick();}
 function copy(){
-  var L=['Emma · London Youngstars · cíl '+fmt(S.goal)];
+  var L=['Emma · Paris Youngstars · cíl '+fmt(S.goal)];
   for(var i=0;i<CP.length;i++){var a=S.splits[i];L.push(('0'+(i+1)).slice(-2)+' '+CP[i][0]+' · plán '+fmt(T(i))+(a!=null?' · čas '+fmt(a)+' ('+fmtD(a-T(i))+')':''));}
   var b=$('copyBtn'),txt=L.join('\n');
   function ok(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Zkopírovat mezičasy';},1800);}
@@ -280,10 +280,12 @@ function wake(){try{if(navigator.wakeLock&&!wl){navigator.wakeLock.request('scre
 var TN={a:'A · světlá, zlaté tlačítko',b:'B · krémová, zlaté tlačítko',c:'C · světlá, černé tlačítko a lišta',d:'D · písková, černé tlačítko se zlatým textem'};
 function setTheme(t){if(!TN[t])t='a';document.body.setAttribute('data-theme',t);var bs=$('vars').children;for(var i=0;i<bs.length;i++)bs[i].className=bs[i].getAttribute('data-t')===t?'on':'';$('varname').textContent='Varianta '+TN[t];try{localStorage.setItem(KEY+'-theme',t);}catch(e){}}
 $('vars').addEventListener('click',function(ev){var t=ev.target.getAttribute('data-t');if(t)setTheme(t);});
-var T0='a';try{T0=localStorage.getItem(KEY+'-theme')||'a';}catch(e){}
+var T0='a';try{T0=localStorage.getItem(KEY+'-theme')||localStorage.getItem('str2g-emma-london-v1-theme')||'a';}catch(e){}
 if(location.hash&&TN[location.hash.slice(1)])T0=location.hash.slice(1);
 setTheme(T0);
-load();buildRows();renderStatic();tick();setInterval(tick,100);
+load();
+var WAVE=new Date(2026,11,19,12,35,0).getTime();if(!S.startAt&&!S.started&&Date.now()<WAVE){S.startAt=WAVE;}
+buildRows();renderStatic();tick();setInterval(tick,100);
 $('mainBtn').addEventListener('click',function(){wake();press();});
 $('undoBtn').addEventListener('click',undo);
 $('resetBtn').addEventListener('click',function(){$('confirm').classList.add('on');});
