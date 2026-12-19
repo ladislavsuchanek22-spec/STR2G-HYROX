@@ -25,6 +25,33 @@
   status = 404
   force = true
 
+# Sdílený kalendář Láďa & Ria: běží jako samostatná appka (Netlify str2g-calendar),
+# tady ho jen promítáme na str2g.com/calendar. Proxy (200), adresa v prohlížeči zůstává str2g.com.
+[[redirects]]
+  from = "/calendar"
+  to = "https://str2g-calendar.netlify.app/calendar/"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/calendar/*"
+  to = "https://str2g-calendar.netlify.app/calendar/:splat"
+  status = 200
+  force = true
+
+# Serverové funkce kalendáře (upozornění, synchronizace iCal)
+[[redirects]]
+  from = "/api/notify"
+  to = "https://str2g-calendar.netlify.app/api/notify"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/ical-sync"
+  to = "https://str2g-calendar.netlify.app/api/ical-sync"
+  status = 200
+  force = true
+
 # Old Netlify address -> main domain, so Google indexes only str2g.com
 [[redirects]]
   from = "https://str2g-hyrox.netlify.app/*"
@@ -42,7 +69,8 @@
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    # mikrofon jen pro vlastní stránky (hlasovky v kalendáři), cizí weby ho dál nedostanou
+    Permissions-Policy = "camera=(), microphone=(self), geolocation=()"
     Content-Security-Policy = "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
 
 # Ukázkové týdny (PDF) jsou výměnou za e-mail: nepouštět je do vyhledávačů (staré adresy, dnes už 404)
