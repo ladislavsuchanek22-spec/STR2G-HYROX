@@ -253,7 +253,7 @@ PT_LANG = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Bloc spécifique · 12 semaines", level="Intermédiaire",
       title="Course à pied pour l'HYROX : plan de 12 semaines | STR2G",
-      desc="Plan de course à pied de 12 semaines pour l'HYROX. Économie, allure, capacité aérobie et une course qui tient après les sleds. 6 jours, ~75 min. 1 000 CZK.",
+      desc="Plan de course à pied de 12 semaines pour l'HYROX. Économie, allure, capacité aérobie et une course qui tient après les sleds. 6 jours, ~75 min. 1 350 CZK.",
       h1=("Running for HYROX.", "Arrête de perdre du temps en course."),
       lead="La course, c'est la moitié de l'épreuve. Ce bloc de 12 semaines travaille l'économie de course, l'allure, la capacité aérobie et surtout une course qui tient après les sleds.",
       fit=["Tu perds des places en course, pas sur les stations.",

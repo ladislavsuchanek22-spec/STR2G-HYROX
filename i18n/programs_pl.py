@@ -255,7 +255,7 @@ PT_LANG = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Blok specjalistyczny · 12 tygodni", level="Średniozaawansowani",
       title="Bieganie do HYROX: 12-tygodniowy plan biegowy | STR2G",
-      desc="12-tygodniowy plan biegowy do HYROX. Ekonomia biegu, tempo, wydolność i bieganie, które nie rozpada się po sankach. 6 dni, ok. 75 minut. 1 000 CZK.",
+      desc="12-tygodniowy plan biegowy do HYROX. Ekonomia biegu, tempo, wydolność i bieganie, które nie rozpada się po sankach. 6 dni, ok. 75 minut. 1 350 CZK.",
       h1=("Bieganie do HYROX.", "Przestań tracić czas na biegu."),
       lead="Bieg to połowa zawodów. Ten 12-tygodniowy blok pracuje nad ekonomią biegu, tempem, wydolnością tlenową i przede wszystkim bieganiem, które nie rozpada się po sankach.",
       fit=["Tracisz miejsca na biegu, nie na stacjach.",

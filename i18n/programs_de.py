@@ -255,7 +255,7 @@ PT_LANG = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Spezialblock · 12 Wochen", level="Fortgeschrittene",
       title="Laufen für HYROX: 12-Wochen Laufplan | STR2G",
-      desc="12-Wochen-Laufplan für HYROX. Laufökonomie, Pacing, aerobe Kapazität und Laufen, das nach den Schlitten hält. 6 Tage pro Woche, ca. 75 Minuten. 1.000 CZK.",
+      desc="12-Wochen-Laufplan für HYROX. Laufökonomie, Pacing, aerobe Kapazität und Laufen, das nach den Schlitten hält. 6 Tage pro Woche, ca. 75 Minuten. 1.350 CZK.",
       h1=("Laufen für HYROX.", "Schluss mit Zeitverlust beim Laufen."),
       lead="Laufen ist das halbe Rennen. Dieser 12-Wochen-Block arbeitet an Laufökonomie, Pacing, aerober Kapazität und vor allem an einem Laufen, das nach den Schlitten nicht einbricht.",
       fit=["Du verlierst Plätze beim Laufen, nicht an den Stationen.",

@@ -262,7 +262,7 @@ PT["en"] = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Specialist block · 12 weeks", level="Intermediate",
       title="Running for HYROX: 12-Week Running Plan | STR2G",
-      desc="A 12-week running plan for HYROX. Running economy, pacing, aerobic capacity and running that holds up after the sleds. 6 days a week, about 75 minutes. CZK 1,000.",
+      desc="A 12-week running plan for HYROX. Running economy, pacing, aerobic capacity and running that holds up after the sleds. 6 days a week, about 75 minutes. CZK 1,350.",
       h1=("Running for HYROX.", "Stop losing time on the runs."),
       lead="Running is half the race. This 12-week block works on running economy, pacing, aerobic capacity and, above all, running that holds up after the sleds.",
       fit=["You lose places on the runs, not on the stations.",
@@ -553,7 +553,7 @@ PT["cs"] = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Specializovaný blok · 12 týdnů", level="Mírně pokročilí",
       title="Běh pro HYROX: 12týdenní běžecký plán | STR2G",
-      desc="12týdenní běžecký plán pro HYROX. Běžecká ekonomika, tempo, aerobní kapacita a běh, který se nerozpadne po saních. 6 dní v týdnu, cca 75 minut. 1 000 Kč.",
+      desc="12týdenní běžecký plán pro HYROX. Běžecká ekonomika, tempo, aerobní kapacita a běh, který se nerozpadne po saních. 6 dní v týdnu, cca 75 minut. 1 350 Kč.",
       h1=("Běh pro HYROX.", "Přestaň ztrácet čas na běhu."),
       lead="Běh je polovina závodu. Tenhle 12týdenní blok řeší běžeckou ekonomiku, tempo, aerobní kapacitu a hlavně běh, který se nerozpadne po saních.",
       fit=["Místa ztrácíš na běhu, ne na stanicích.",

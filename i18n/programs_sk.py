@@ -255,7 +255,7 @@ PT_LANG = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Špecializovaný blok · 12 týždňov", level="Mierne pokročilí",
       title="Beh pre HYROX: 12-týždňový bežecký plán | STR2G",
-      desc="12-týždňový bežecký plán pre HYROX. Bežecká ekonomika, tempo, aeróbna kapacita a beh, ktorý sa nerozpadne po saniach. 6 dní v týždni, cca 75 minút. 1 000 Kč.",
+      desc="12-týždňový bežecký plán pre HYROX. Bežecká ekonomika, tempo, aeróbna kapacita a beh, ktorý sa nerozpadne po saniach. 6 dní v týždni, cca 75 minút. 1 350 Kč.",
       h1=("Beh pre HYROX.", "Prestaň strácať čas na behu."),
       lead="Beh je polovica pretekov. Tento 12-týždňový blok rieši bežeckú ekonomiku, tempo, aeróbnu kapacitu a hlavne beh, ktorý sa nerozpadne po saniach.",
       fit=["Miesta strácaš na behu, nie na staniciach.",

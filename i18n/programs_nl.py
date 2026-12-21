@@ -255,7 +255,7 @@ PT_LANG = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Specialistisch blok · 12 weken", level="Gevorderd",
       title="Hardlopen voor HYROX: loopschema van 12 weken | STR2G",
-      desc="Loopschema van 12 weken voor HYROX. Loopeconomie, pacing, aerobe capaciteit en lopen dat standhoudt na de sleds. 6 dagen per week, ca. 75 minuten. 1.000 CZK.",
+      desc="Loopschema van 12 weken voor HYROX. Loopeconomie, pacing, aerobe capaciteit en lopen dat standhoudt na de sleds. 6 dagen per week, ca. 75 minuten. 1.350 CZK.",
       h1=("Hardlopen voor HYROX.", "Stop met tijd verliezen op de loop."),
       lead="Hardlopen is de helft van de race. Dit blok van 12 weken werkt aan loopeconomie, pacing, aerobe capaciteit en vooral aan lopen dat niet instort na de sleds.",
       fit=["Je verliest plaatsen tijdens het lopen, niet op de stations.",

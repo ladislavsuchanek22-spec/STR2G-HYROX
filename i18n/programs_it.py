@@ -253,7 +253,7 @@ PT_LANG = dict(
     running=dict(
       name="Running for HYROX 2.0", kind="Blocco specifico · 12 settimane", level="Livello intermedio",
       title="Corsa per HYROX: programma di 12 settimane | STR2G",
-      desc="Programma di corsa di 12 settimane per HYROX. Economia, ritmo, capacità aerobica e una corsa che regge dopo le slitte. 6 giorni, ~75 min. 1.000 CZK.",
+      desc="Programma di corsa di 12 settimane per HYROX. Economia, ritmo, capacità aerobica e una corsa che regge dopo le slitte. 6 giorni, ~75 min. 1.350 CZK.",
       h1=("Running for HYROX.", "Smetti di perdere tempo nella corsa."),
       lead="La corsa è metà della gara. Questo blocco di 12 settimane lavora su economia di corsa, ritmo, capacità aerobica e soprattutto su una corsa che regge dopo le slitte.",
       fit=["Perdi posizioni nella corsa, non sulle stazioni.",
