@@ -279,7 +279,7 @@ PT_LANG = dict(
       faq=[("Môžem ho spojiť so silovým tréningom?", "Áno. Funguje samostatne aj popri silovom a HYROX tréningu."),
            ("Nie som veľmi bežec. Je to pre mňa?", "Áno. Práve tí, čo nie sú bežci, strácajú v HYROXe najviac času. Objem a tempo si prispôsobíš svojej úrovni."),
            ("Potrebujem bežecký pás?", "Nie. Behať môžeš vonku aj na páse, podľa toho, čo máš."),
-           ("Je to predplatné?", "Nie. Jedna platba 1 000 Kč za celých 12 týždňov.")],
+           ("Je to predplatné?", "Nie. Jedna platba 1 350 Kč za celých 12 týždňov.")],
     ),
     taper=dict(
       name="2-týždňový HYROX Taper 2.0", kind="Špecializovaný blok · posledné 2 týždne", level="Na akékoľvek preteky",

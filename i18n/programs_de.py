@@ -279,7 +279,7 @@ PT_LANG = dict(
       faq=[("Kann ich es mit meinem Krafttraining kombinieren?", "Ja. Es funktioniert allein oder neben deinem Kraft- und HYROX-Training."),
            ("Ich bin eigentlich kein Läufer. Ist das trotzdem etwas für mich?", "Ja. Genau Nicht-Läufer verlieren bei HYROX die meiste Zeit. Umfang und Tempo passt du an dein Level an."),
            ("Brauche ich ein Laufband?", "Nein. Lauf draußen oder auf dem Laufband, was du eben hast."),
-           ("Ist das ein Abo?", "Nein. Eine Zahlung von 1.000 CZK für alle 12 Wochen.")],
+           ("Ist das ein Abo?", "Nein. Eine Zahlung von 1.350 CZK für alle 12 Wochen.")],
     ),
     taper=dict(
       name="2-Wochen HYROX Taper 2.0", kind="Spezialblock · letzte 2 Wochen", level="Für jedes Rennen",

@@ -286,7 +286,7 @@ PT["en"] = dict(
       faq=[("Can I combine it with my strength training?", "Yes. It works on its own or next to your strength and HYROX training."),
            ("I'm not really a runner. Is it for me?", "Yes. That's exactly who loses the most time on the runs. Scale the volume and pace to your level."),
            ("Do I need a treadmill?", "No. Run outside or on a treadmill, whichever you have."),
-           ("Is it a subscription?", "No. One payment of CZK 1,000 for all 12 weeks.")],
+           ("Is it a subscription?", "No. One payment of CZK 1,350 for all 12 weeks.")],
     ),
     taper=dict(
       name="2-Week HYROX Taper 2.0", kind="Specialist block · final 2 weeks", level="Any race",
@@ -577,7 +577,7 @@ PT["cs"] = dict(
       faq=[("Můžu ho spojit se silovým tréninkem?", "Ano. Funguje samostatně i vedle silového a HYROX tréninku."),
            ("Nejsem moc běžec. Je to pro mě?", "Ano. Právě běžci, co nejsou běžci, ztrácejí v HYROXu nejvíc času. Objem a tempo si přizpůsobíš své úrovni."),
            ("Potřebuju běžecký pás?", "Ne. Běhat můžeš venku i na pásu, podle toho, co máš."),
-           ("Je to předplatné?", "Ne. Jedna platba 1 000 Kč za celých 12 týdnů.")],
+           ("Je to předplatné?", "Ne. Jedna platba 1 350 Kč za celých 12 týdnů.")],
     ),
     taper=dict(
       name="2týdenní HYROX Taper 2.0", kind="Specializovaný blok · poslední 2 týdny", level="Na jakýkoli závod",

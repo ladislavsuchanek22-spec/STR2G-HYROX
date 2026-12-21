@@ -277,7 +277,7 @@ PT_LANG = dict(
       faq=[("Je peux le combiner avec mon entraînement de force ?", "Oui. Il fonctionne seul ou à côté de ton entraînement de force et HYROX."),
            ("Je ne suis pas vraiment coureur. C'est pour moi ?", "Oui. Ce sont justement eux qui perdent le plus de temps en course. Adapte le volume et l'allure à ton niveau."),
            ("J'ai besoin d'un tapis de course ?", "Non. Cours dehors ou sur tapis, selon ce que tu as."),
-           ("C'est un abonnement ?", "Non. Un seul paiement de 1 000 CZK pour les 12 semaines.")],
+           ("C'est un abonnement ?", "Non. Un seul paiement de 1 350 CZK pour les 12 semaines.")],
     ),
     taper=dict(
       name="HYROX Taper 2.0 (2 semaines)", kind="Bloc spécifique · 2 dernières semaines", level="Toute course",
