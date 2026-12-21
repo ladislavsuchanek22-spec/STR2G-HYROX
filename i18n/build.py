@@ -161,14 +161,15 @@ storefront_static.build(ROOT)
 ALL = ["en", "cs", "sk", "de", "pl", "fr", "es", "it", "nl"]
 HOMES = {l: (f"{BASE}/" if l == "en" else f"{BASE}/{l}/") for l in ALL}
 LASTMOD = "2026-10-23"
-def _entry(loc, alts):
+def _entry(loc, alts, lastmod=None):
     links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in alts.items())
     links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{alts.get("en", next(iter(alts.values())))}"/>'
-    return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{LASTMOD}</lastmod>{links}\n  </url>"
+    return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod or LASTMOD}</lastmod>{links}\n  </url>"
 entries = []
+from plan_extra import X as _PLAN_X, UPDATED as _PLAN_MOD
 for group in (HOMES, {l: BASE + SLUGS["plan"][l] for l in ALL}, {l: BASE + SLUGS["coach"][l] for l in ALL}):
     for l in ALL:
-        entries.append(_entry(group[l], group))
+        entries.append(_entry(group[l], group, _PLAN_MOD if group[l].endswith(SLUGS["plan"][l]) and l in _PLAN_X else None))
 
 # ---- samostatné stránky programů (zatím EN + CS)
 import programs
@@ -185,8 +186,8 @@ for l in _hub:
     entries.append(_entry(_hub[l], _hub))
 # ---- anglické průvodce (i18n/guides.py), koncepty (draft) se negenerují
 import guides
-for _u, _gl in guides.build(ROOT, _tr_parts):
-    entries.append(_entry(_u, {_gl: _u}))
+for _u, _alts, _mod in guides.build(ROOT, _tr_parts):
+    entries.append(_entry(_u, _alts, _mod))
 guides.localize_homes(ROOT)
 # ---- články k ATHX / XENOM / CrossFit ve všech jazycích (i18n/clanky.py), mimo hlavní navigaci
 import clanky

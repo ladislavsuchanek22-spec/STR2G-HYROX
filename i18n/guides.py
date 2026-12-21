@@ -21,8 +21,8 @@ def is_live(g):
 
 
 LOCALE = {"en": "en_GB", "sk": "sk_SK", "fr": "fr_FR", "es": "es_ES", "cs": "cs_CZ", "de": "de_DE", "pl": "pl_PL"}
-PICKS_H = {"en": "Programs that train this", "sk": "Programy, ktoré to natrénujú", "fr": "Les programmes pour s'y préparer", "es": "Programas para prepararlo"}
-PRIVACY = {"en": "Privacy policy", "sk": "Ochrana osobných údajov", "fr": "Politique de confidentialité", "es": "Política de privacidad"}
+PICKS_H = {"en": "Programs that train this", "sk": "Programy, ktoré to natrénujú", "fr": "Les programmes pour s'y préparer", "es": "Programas para prepararlo", "de": "Programme, die das trainieren", "pl": "Programy, które to trenują"}
+PRIVACY = {"en": "Privacy policy", "sk": "Ochrana osobných údajov", "fr": "Politique de confidentialité", "es": "Política de privacidad", "de": "Datenschutz", "pl": "Polityka prywatności"}
 
 RULEBOOK = '<a href="https://hyrox.com/rulebook/" target="_blank" rel="noopener">HYROX rulebook</a>'
 
@@ -536,6 +536,8 @@ GUIDES = {
 GUIDES.update(NEW)
 from guides_batch2 import NEW2, NAV2  # noqa: E402
 GUIDES.update(NEW2)
+from guides_batch3 import NEW3  # noqa: E402
+GUIDES.update(NEW3)
 
 # Pořadí stanic jako v závodě (pro odkazy „další stanice“ a landing page průvodce)
 STATION_ORDER = ["skierg", "sled-push", "sled-pull", "burpee-broad-jumps", "rowing", "farmers-carry", "sandbag-lunges", "wall-balls"]
@@ -568,6 +570,13 @@ def station_nav(key):
         label = NAV_LABELS.get(k, k)
         links.append(f'<span aria-current="page">{escape(label)}</span>' if k == key else f'<a href="{g["slug"]}">{escape(label)}</a>')
     return '<nav class="st-nav" aria-label="HYROX stations"><p class="eyebrow">All HYROX stations</p><div>' + "".join(links) + "</div></nav>"
+
+
+def hreflang(key):
+    alts = alternates(key) if key else {}
+    if len(alts) < 2:
+        return ""
+    return "".join(f'<link rel="alternate" hreflang="{l}" href="{u}">\n' for l, u in alts.items()) + f'<link rel="alternate" hreflang="x-default" href="{alts.get("en", next(iter(alts.values())))}">\n'
 
 
 def page(g, parts, key=None):
@@ -616,7 +625,7 @@ def page(g, parts, key=None):
 <meta name="theme-color" content="#050505">
 {verify}
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="article">
+{hreflang(key)}<meta property="og:type" content="article">
 <meta property="og:locale" content="{LOCALE.get(lang, "en_GB")}">
 <meta property="og:site_name" content="STR2G HYROX">
 <meta property="og:url" content="{url}">
@@ -707,7 +716,17 @@ def nav(lang="en"):
                     if is_live(g) and not g.get("station") and g.get("lang", "en") == lang)
     if lang == "en":
         return links + '<a href="/station-guide/">HYROX station guides</a>'
+    if lang in SG_LANDING:
+        links += f'<a href="{SG_LANDING[lang]}">HYROX Station Guide (PDF)</a>'
     return links
+
+
+def alternates(key):
+    """{jazyk: URL} stejného tématu (klíč group). Sám sebe jazyk uvádí vždy."""
+    g = GUIDES[key]
+    grp = g.get("group", key)
+    out = {x.get("lang", "en"): BASE + x["slug"] for k, x in GUIDES.items() if x.get("group", k) == grp and is_live(x)}
+    return out or {g.get("lang", "en"): BASE + g["slug"]}
 
 
 def localize_homes(root):
@@ -733,6 +752,6 @@ def build(root, parts):
         out = root / g["slug"].strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(g, parts, key), encoding="utf-8")
-        urls.append((BASE + g["slug"], g.get("lang", "en")))
+        urls.append((BASE + g["slug"], alternates(key), g.get("updated", g.get("date"))))
     print(f"guides: {len(urls)} written")
     return urls

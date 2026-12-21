@@ -11,6 +11,8 @@ from pathlib import Path
 
 import aeo_eu
 from pages_content import T, SLUGS, HOME, LOCALE, COUNTRY, PROGRAMS, PLAN_PICKS, PICK_LANGS_ADVANCED, price
+import plan_extra
+plan_extra.apply(T)
 from app_store import buy_url
 from merchant_ld import add_merchant_fields
 
@@ -186,6 +188,13 @@ def schema(lang, kind, url, d):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
 
 
+def station_links(lang):
+    """Anglické návody na jednotlivé stanice (na ostatní vede odkaz v patičce na průvodce stanicemi)."""
+    if lang != "en":
+        return ""
+    return '<section class="st-links"><style>.st-nav div{display:flex;flex-wrap:wrap;gap:8px 20px}.st-nav a{color:var(--fg);font-weight:500}</style><div class="wrap">' + __import__("guides").station_nav(None) + "</div></section>\n"
+
+
 def page(lang, kind, parts):
     tracking, style, fonts, verify, icons = parts
     d = T[lang][kind]
@@ -283,6 +292,7 @@ def page(lang, kind, parts):
   </div>
 </section>
 
+{plan_extra.html(lang, shead, prog_url)}
 <section id="pick">
   <div class="wrap">
     {shead(u["programs"], escape(d["pick_h"]))}
@@ -297,7 +307,7 @@ def page(lang, kind, parts):
     {ul([escape(m) for m in d["mistakes"]])}
   </div>
 </section>
-'''
+{station_links(lang)}'''
     else:
         how = "".join(f"<li>{escape(x)}</li>" for x in d["how"])
         body = f'''

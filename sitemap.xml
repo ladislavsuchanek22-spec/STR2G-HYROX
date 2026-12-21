@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://str2g.com/hyrox-training-plan/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/hyrox-training-plan/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/hyrox-treninkovy-plan/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/hyrox-treningovy-plan/"/>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://str2g.com/cs/hyrox-treninkovy-plan/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/hyrox-training-plan/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/hyrox-treninkovy-plan/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/hyrox-treningovy-plan/"/>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://str2g.com/sk/hyrox-treningovy-plan/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/hyrox-training-plan/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/hyrox-treninkovy-plan/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/hyrox-treningovy-plan/"/>
@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://str2g.com/de/hyrox-trainingsplan/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/hyrox-training-plan/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/hyrox-treninkovy-plan/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/hyrox-treningovy-plan/"/>
@@ -184,7 +184,7 @@
   </url>
   <url>
     <loc>https://str2g.com/pl/plan-treningowy-hyrox/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/hyrox-training-plan/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/hyrox-treninkovy-plan/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/hyrox-treningovy-plan/"/>
@@ -1528,25 +1528,27 @@
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-taper/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-taper/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-taper/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-compromised-running/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-compromised-running/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/hyrox-compromised-running/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/bieganie-po-stacjach-hyrox/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-compromised-running/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-sled-pull-technique/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-sled-pull-technique/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-sled-pull-technique/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-doubles-training/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-doubles-training/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-doubles-training/"/>
   </url>
@@ -1564,63 +1566,79 @@
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-skierg/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-skierg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-skierg/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-sled-push/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-sled-push/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-sled-push/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-burpee-broad-jumps/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-burpee-broad-jumps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-burpee-broad-jumps/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-rowing/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-rowing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-rowing/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-farmers-carry/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-farmers-carry/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-farmers-carry/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-sandbag-lunges/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-sandbag-lunges/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-sandbag-lunges/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-doubles-rules/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-doubles-rules/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-doubles-rules/"/>
   </url>
   <url>
     <loc>https://str2g.com/sk/ako-sa-pripravit-na-hyrox/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/ako-sa-pripravit-na-hyrox/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/sk/ako-sa-pripravit-na-hyrox/"/>
   </url>
   <url>
     <loc>https://str2g.com/guides/hyrox-stations-and-weights/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-stations-and-weights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-stations-and-weights/"/>
   </url>
   <url>
     <loc>https://str2g.com/sk/hyrox-preteky-slovensko/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/hyrox-preteky-slovensko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/sk/hyrox-preteky-slovensko/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/hyrox-compromised-running/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-compromised-running/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/hyrox-compromised-running/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/bieganie-po-stacjach-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-compromised-running/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/bieganie-po-stacjach-hyrox/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/guides/hyrox-compromised-running/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/hyrox-compromised-running/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/bieganie-po-stacjach-hyrox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/guides/hyrox-compromised-running/"/>
   </url>
   <url>
     <loc>https://str2g.com/cs/clanky/</loc>
