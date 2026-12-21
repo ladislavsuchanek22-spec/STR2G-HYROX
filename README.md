@@ -15,7 +15,7 @@ One static page (`index.html`), no build step. Every Start / Buy button links st
 | 12-Week HYROX Advanced | CZK 1,900 | Race build (first race, all levels) |
 | 8-Week HYROX Singles | CZK 1,500 | Race build |
 | 8-Week HYROX Doubles | CZK 1,700 | Race build |
-| Running for HYROX 2.0 (12 weeks) | CZK 1,000 | Specialist block |
+| Running for HYROX 2.0 (12 weeks) | CZK 1,350 | Specialist block |
 | 2-Week HYROX Taper 2.0 | CZK 550 | Specialist block |
 | HYROX Individual Program 1:1 | CZK 3,500 / month | 1:1 coaching |
 
