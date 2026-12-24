@@ -95,8 +95,8 @@ def build(root):
         add_merchant_fields(offer)
         prod = {"@type": "Product", "name": name, "brand": {"@type": "Brand", "name": "STR2G"},
                 "description": _plain(desc), "offers": offer}
-        if img:
-            prod["image"] = img
+        # Google Merchant (záznamy obchodníka) vyžaduje image u každého produktu
+        prod["image"] = img or BASE + "/img/lada-ria-finish-line.jpg"
         items.append({"@type": "ListItem", "position": i, "item": prod})
 
     about = _lang_part(space.get("about") or "", "CZ")
