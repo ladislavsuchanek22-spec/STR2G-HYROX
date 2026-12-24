@@ -16,6 +16,7 @@ import re
 from html import escape
 from pages import BASE, NET, EXTRA_CSS, SLUGS, faq_html, shead, price
 import app_store
+from merchant_ld import add_merchant_fields
 
 LANGS = ["cs", "en", "sk", "de", "pl", "fr", "es", "it", "nl"]
 LASTMOD = "2026-12-09"  # při úpravě článků posuň
@@ -241,13 +242,27 @@ def _authors():
             {"@type": "Person", "@id": "https://riahrusovska.cz/#ria", "name": "Ria Suchánek Hrušovská", "url": "https://riahrusovska.cz/"}]
 
 
+def sport_img(pid):
+    """Vlastní STR2G obrázek programu podle sportu (ne loga ATHX/XENOM/CrossFit)."""
+    return {"athx": "/img/str2g-athx-program.jpg", "xenom": "/img/str2g-xenom-program.jpg",
+            "cf": "/img/str2g-crossfit-program.jpg"}.get(pid.split("-")[0], IMG_JPG)
+
+
+def _product(pid):
+    """Product pro strukturovaná data; Google Merchant vyžaduje image, doručení a vracení."""
+    uid = P[pid][0]
+    offer = {"@type": "Offer", "price": str(_price(pid)), "priceCurrency": "CZK",
+             "availability": "https://schema.org/InStock", "url": BASE + store(uid)}
+    add_merchant_fields(offer)
+    return {"@type": "Product", "name": P[pid][1], "url": BASE + store(uid), "image": BASE + sport_img(pid),
+            "brand": {"@type": "Brand", "name": "STR2G"}, "description": L["en"].SHORT[pid], "offers": offer}
+
+
 def article(lang, key, parts):
     m, u = L[lang], L[lang].UI
     g = m.A[key]
     url = BASE + g["slug"]
-    offers = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": P[p][1], "url": BASE + store(P[p][0]),
-               "offers": {"@type": "Offer", "price": _price(p), "priceCurrency": "CZK", "availability": "https://schema.org/InStock", "url": BASE + store(P[p][0])}}}
-              for i, p in enumerate(g["picks"])]
+    offers = [{"@type": "ListItem", "position": i + 1, "item": _product(p)} for i, p in enumerate(g["picks"])]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "STR2G HYROX", "item": BASE + home(lang)},

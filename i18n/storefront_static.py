@@ -63,6 +63,14 @@ def _articles():
         return ""
 
 
+def _fallback_img(name):
+    n = name.lower()
+    for key, f in (("athx", "str2g-athx-program"), ("xenom", "str2g-xenom-program"), ("crossfit", "str2g-crossfit-program")):
+        if key in n:
+            return f"/img/{f}.jpg"
+    return "/img/lada-ria-finish-line.jpg"
+
+
 def build(root):
     progs = app_store.load()
     space = app_store.load_space()
@@ -95,8 +103,8 @@ def build(root):
         add_merchant_fields(offer)
         prod = {"@type": "Product", "name": name, "brand": {"@type": "Brand", "name": "STR2G"},
                 "description": _plain(desc), "offers": offer}
-        if img:
-            prod["image"] = img
+        # Google Merchant (záznamy obchodníka) vyžaduje image u každého produktu
+        prod["image"] = img or BASE + _fallback_img(name)
         items.append({"@type": "ListItem", "position": i, "item": prod})
 
     about = _lang_part(space.get("about") or "", "CZ")
