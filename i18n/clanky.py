@@ -242,13 +242,19 @@ def _authors():
             {"@type": "Person", "@id": "https://riahrusovska.cz/#ria", "name": "Ria Suchánek Hrušovská", "url": "https://riahrusovska.cz/"}]
 
 
+def sport_img(pid):
+    """Vlastní STR2G obrázek programu podle sportu (ne loga ATHX/XENOM/CrossFit)."""
+    return {"athx": "/img/str2g-athx-program.jpg", "xenom": "/img/str2g-xenom-program.jpg",
+            "cf": "/img/str2g-crossfit-program.jpg"}.get(pid.split("-")[0], IMG_JPG)
+
+
 def _product(pid):
     """Product pro strukturovaná data; Google Merchant vyžaduje image, doručení a vracení."""
     uid = P[pid][0]
     offer = {"@type": "Offer", "price": str(_price(pid)), "priceCurrency": "CZK",
              "availability": "https://schema.org/InStock", "url": BASE + store(uid)}
     add_merchant_fields(offer)
-    return {"@type": "Product", "name": P[pid][1], "url": BASE + store(uid), "image": BASE + IMG_JPG,
+    return {"@type": "Product", "name": P[pid][1], "url": BASE + store(uid), "image": BASE + sport_img(pid),
             "brand": {"@type": "Brand", "name": "STR2G"}, "description": L["en"].SHORT[pid], "offers": offer}
 
 
