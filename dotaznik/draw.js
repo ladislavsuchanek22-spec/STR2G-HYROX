@@ -12,15 +12,15 @@ export function spot(key, view) {
 }
 
 export const body = (view) => `
-<g fill="none" stroke="#333333" stroke-linecap="round" stroke-linejoin="round">
+<g fill="none" stroke="#D9D5CB" stroke-linecap="round" stroke-linejoin="round">
   ${line('100,48 100,70', 20)}
   ${line('64,88 49,146 38,196 35,212', 17)}${line('136,88 151,146 162,196 165,212', 17)}
   ${line('83,206 80,300 78,388', 30)}${line('117,206 120,300 122,388', 30)}
   ${line(view === 'front' ? '78,392 70,404' : '78,392 75,402', 17)}${line(view === 'front' ? '122,392 130,404' : '122,392 125,402', 17)}
 </g>
-<g fill="#333333"><ellipse cx="100" cy="28" rx="18" ry="22"/>
+<g fill="#D9D5CB"><ellipse cx="100" cy="28" rx="18" ry="22"/>
 <path d="M62 78 Q100 66 138 78 Q142 100 131 130 Q126 160 133 196 Q134 216 118 220 L82 220 Q66 216 67 196 Q74 160 69 130 Q58 100 62 78Z"/></g>
-<g fill="none" stroke="#4A4A4A" stroke-width="1.5" stroke-linecap="round">
+<g fill="none" stroke="#A09B8F" stroke-width="1.5" stroke-linecap="round">
 ${view === 'front' ? '<path d="M76 108 Q88 120 99 109 M101 109 Q112 120 124 108 M100 124 V176 M92 28h.1 M108 28h.1"/>' : '<path d="M100 80 V186 M80 96 Q88 112 82 124 M120 96 Q112 112 118 124 M84 214 Q92 222 99 214 M101 214 Q108 222 116 214"/>'}</g>`
 
 const F = {

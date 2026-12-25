@@ -302,7 +302,7 @@ T.scale = (q, ctx) => {
 }
 T.group = (q, ctx) => {
   const c = objCtx(`${ctx.id}-${q.k}`, () => ctx.get(q.k), (o) => ctx.set(q.k, Object.keys(o).length ? o : undefined))
-  return h('div', { id: `f-${ctx.id}-${q.k}`, tabindex: '-1', class: 'grp' }, h('div', { class: 'subhead' }, h('h2', null, L(q.l), q.req ? h('span', { style: 'color:var(--gold)' }, ' *') : null), q.h ? h('p', null, L(q.h)) : null), q.f.map((x) => question(x, c)))
+  return h('div', { id: `f-${ctx.id}-${q.k}`, tabindex: '-1', class: 'grp' }, h('div', { class: 'subhead' }, h('h2', null, L(q.l), q.req ? h('span', { style: 'color:var(--goldt)' }, ' *') : null), q.h ? h('p', null, L(q.h)) : null), q.f.map((x) => question(x, c)))
 }
 T.repeat = (q, ctx) => {
   const list = h('div'), box = h('div')
@@ -341,7 +341,7 @@ T.consent = () => {
     if (!c.checked && Object.keys(A.health ?? {}).length > 1 && !confirm(t('consentOff'))) { c.checked = true; return }
     if (!c.checked) { for (const k of Object.keys(A.health ?? {})) put('health', k, undefined); for (const u of [...ups.values()]) if (u.list === 'medical_docs') dropUp(u); render(true) } else { put('health', 'consent_health', true); lock.hidden = true }
   })
-  return h('div', { class: 'box', id: 'f-health-consent_health', tabindex: '-1', style: 'margin-bottom:28px' }, h('h2', null, t('consentTitle'), h('span', { style: 'color:var(--gold)' }, ' *')), h('p', null, t('consentText')),
+  return h('div', { class: 'box', id: 'f-health-consent_health', tabindex: '-1', style: 'margin-bottom:28px' }, h('h2', null, t('consentTitle'), h('span', { style: 'color:var(--goldt)' }, ' *')), h('p', null, t('consentText')),
     h('p', null, h('a', { href: lang === 'en' ? '/privacy/#intake' : '/cs/ochrana-osobnich-udaju/#dotaznik', target: '_blank', rel: 'noopener' }, t('consentLink'))),
     h('label', { class: 'check' }, c, h('i'), h('span', null, t('consentOk'))), lock)
 }
