@@ -84,3 +84,16 @@
   for = "/youngstartimer/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# Vstupní dotazník pro 1:1 atlety (CZ /dotaznik, EN /questionnaire): osobní stránka, mimo vyhledávače
+[[headers]]
+  for = "/dotaznik/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+
+[[headers]]
+  for = "/questionnaire/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
