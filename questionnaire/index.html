@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Intake questionnaire | STR2G</title>
+<!-- Osobní dotazník atleta: bez měření, bez cizích skriptů a mimo vyhledávače. Společný kód je v /dotaznik/. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0E0E0E">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/dotaznik/vendor/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/dotaznik/app.css">
+</head>
+<body>
+<a class="sr skip" id="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
+<header class="top"><div class="in"><span class="logo" aria-label="STR2G">STR<b>2</b>G</span><span class="save" id="save" role="status"></span><div class="lang" id="lang" role="group"><button type="button" data-l="cs">CZ</button><button type="button" data-l="en">EN</button></div></div><div class="prog" id="prog" hidden aria-hidden="true"><i></i></div></header>
+<main id="main" tabindex="-1"></main>
+<div class="bar" id="bar" hidden></div>
+<noscript><p style="padding:20px">JavaScript</p></noscript>
+<script type="module" src="/dotaznik/app.js"></script>
+</body>
+</html>

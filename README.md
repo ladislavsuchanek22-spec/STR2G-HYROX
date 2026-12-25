@@ -49,3 +49,10 @@ English is `index.html` (source). Czech, German and Polish live in `/cs/`, `/de/
 - Tlačítko Koupit / Předplatit otevře platbu Stripe přes funkci `payments` v Supabase (akce `store_checkout`). Kupující nemusí mít účet: po zaplacení mu `stripe-webhook` založí účet v appce a pošle e-mail s odkazem na nastavení hesla.
 - Měření: klik na Koupit posílá `begin_checkout` / `InitiateCheckout` stejně jako odkazy do Strivee.
 - Stránka není v `sitemap.xml` (tu generuje `i18n/build.py`).
+
+## Vstupní dotazník (`/dotaznik/`, EN `/questionnaire/`)
+
+- Osobní dotazník pro 1:1 atlety. Odkaz s tokenem (`/dotaznik#…`) vytvoří trenér ve Strong Coach (Atleti → atlet → Dotazník). Bez odkazu se atlet přihlásí účtem ze Strong Coach.
+- Otázky a texty CZ/EN: `dotaznik/texts.js`. Po změně spusť `node dotaznik/export-schema.mjs ../str2g-coach-app/src/lib/intakeSchema.json`, ať sedí popisky v appce.
+- Ukládání, vlajky a notifikace: funkce `intake` v repu `str2g-coach-app`. Stránka není v sitemapě a neběží na ní měření.
+- `dotaznik/vendor/`: tus-js-client (MIT), mediabunny (MPL-2.0, zmenšení videa v telefonu), písmo Inter (OFL).

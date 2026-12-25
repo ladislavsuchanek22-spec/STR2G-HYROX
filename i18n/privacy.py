@@ -3,7 +3,7 @@ Generuje i18n/build.py. Text uprav tady a spusť python3 i18n/build.py.
 """
 from pathlib import Path
 
-UPDATED = {"en": "18 October 2026", "cs": "18. 10. 2026"}
+UPDATED = {"en": "25 December 2026", "cs": "25. 12. 2026"}
 PATHS = {"en": "/privacy/", "cs": "/cs/ochrana-osobnich-udaju/"}
 EMAIL = "info@ladislavsuchanek.cz"
 
@@ -45,6 +45,16 @@ CONTENT = {
 <p>Programy se kupují přímo na str2g.com. Platbu kartou zpracovává Stripe (Stripe Payments Europe, Ltd., Irsko). Údaje o kartě jdou jen do Stripe, my je nevidíme ani neukládáme.</p>
 <p>Po zaplacení ti založíme účet v aplikaci Strong Coach, kterou provozujeme my. Tvůj účet a tréninková data (zapsané výsledky, osobní rekordy, zprávy s trenérem) ukládáme v aplikaci Strong Coach, hostované u Supabase v EU.</p>
 
+<h2 id="dotaznik">Vstupní dotazník pro 1:1 atlety</h2>
+<ul>
+<li><b>Jaké údaje:</b> kontakt, datum narození, míry, cíle, tréninková historie, denní režim, videa pohybu a zdravotní údaje (bolest, zranění, zdravotní screening, léky, zprávy od lékaře nebo fyzia). U atletů pod 18 let i jméno a e-mail rodiče.</li>
+<li><b>Proč:</b> abychom ti bezpečně nastavili testovací týden a trénink na míru.</li>
+<li><b>Na jakém základě:</b> naše spolupráce (čl. 6 odst. 1 písm. b) GDPR). U zdravotních údajů tvůj výslovný souhlas, který dáváš zaškrtnutím v dotazníku (čl. 9 odst. 2 písm. a) GDPR). U atletů pod 18 let i souhlas rodiče.</li>
+<li><b>Kdo je vidí:</b> jen ty a trenéři STR2G, kteří s tebou pracují. Odpovědi může při přípravě plánu zpracovat i AI asistent trenéra. O tréninku vždycky rozhoduje trenér.</li>
+<li><b>Kde jsou:</b> v aplikaci Strong Coach (Supabase, servery v EU), soubory v soukromém úložišti. Na stránce dotazníku neběží žádné měření ani reklama.</li>
+<li><b>Jak dlouho:</b> dokud spolu trénujeme, nebo dokud souhlas neodvoláš či nepožádáš o smazání. Napiš na {EMAIL} a dotazník i soubory smažeme. Ze záloh zmizí do 30 dnů.</li>
+</ul>
+
 <h2>Komu údaje předáváme</h2>
 <p>Údaje neprodáváme. Předáváme je jen službám, bez kterých by web a newsletter nefungovaly:</p>
 <ul>
@@ -52,6 +62,8 @@ CONTENT = {
 <li><b>Stripe</b> (Stripe Payments Europe, Ltd., Irsko): platby kartou za programy</li>
 <li><b>Supabase</b> (servery v EU): provoz aplikace Strong Coach, tvůj účet a tréninková data</li>
 <li><b>Netlify</b> (USA): hosting webu a záloha přihlášek z formuláře</li>
+<li><b>GitHub</b> (USA): noční záloha databáze aplikace Strong Coach, maže se po 30 dnech</li>
+<li><b>Resend</b> (USA): odesílání e-mailů z aplikace Strong Coach</li>
 <li><b>Google</b> (Irsko / USA): měření návštěvnosti a reklama, jen s tvým souhlasem</li>
 <li><b>Meta Platforms</b> (Irsko / USA): měření reklamy, jen s tvým souhlasem</li>
 </ul>
@@ -110,6 +122,16 @@ CONTENT = {
 <p>Programs are bought directly on str2g.com. Card payments are processed by Stripe (Stripe Payments Europe, Ltd., Ireland). Your card details go only to Stripe; we never see or store them.</p>
 <p>After payment we set up your account in the Strong Coach app, which we run ourselves. Your account and training data (logged results, personal records, messages with your coach) are stored in the Strong Coach app, hosted on Supabase in the EU.</p>
 
+<h2 id="intake">Intake questionnaire for 1:1 athletes</h2>
+<ul>
+<li><b>What we collect:</b> contact details, date of birth, body measurements, goals, training history, daily routine, movement videos and health data (pain, injuries, health screening, medication, reports from your doctor or physio). For athletes under 18, also a parent's name and email.</li>
+<li><b>Why:</b> to set up your test week and individual training safely.</li>
+<li><b>Legal basis:</b> our coaching agreement (Art. 6(1)(b) GDPR). For health data, your explicit consent, given by ticking the box in the questionnaire (Art. 9(2)(a) GDPR). For athletes under 18, also a parent's consent.</li>
+<li><b>Who sees it:</b> only you and the STR2G coaches working with you. The coach's AI assistant may also process your answers when preparing your plan. Decisions about your training are always made by the coach.</li>
+<li><b>Where it's stored:</b> in the Strong Coach app (Supabase, EU servers), with files in private storage. There is no analytics or advertising on the questionnaire page.</li>
+<li><b>How long:</b> for as long as we work together, or until you withdraw consent or ask us to delete it. Email {EMAIL} and we'll delete the questionnaire and files. They disappear from backups within 30 days.</li>
+</ul>
+
 <h2>Who we share data with</h2>
 <p>We never sell your data. We only share it with services the site and newsletter can't run without:</p>
 <ul>
@@ -117,6 +139,8 @@ CONTENT = {
 <li><b>Stripe</b> (Stripe Payments Europe, Ltd., Ireland): card payments for programs</li>
 <li><b>Supabase</b> (EU servers): running the Strong Coach app, your account and training data</li>
 <li><b>Netlify</b> (USA): website hosting and a backup of form signups</li>
+<li><b>GitHub</b> (USA): nightly backup of the Strong Coach app database, deleted after 30 days</li>
+<li><b>Resend</b> (USA): sending emails from the Strong Coach app</li>
 <li><b>Google</b> (Ireland / USA): analytics and advertising, only with your consent</li>
 <li><b>Meta Platforms</b> (Ireland / USA): ad measurement, only with your consent</li>
 </ul>
