@@ -205,7 +205,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HYROX 1:1 koučink na 12 týdnů | STR2G</title>
-<meta name="description" content="12 týdnů individuální HYROX přípravy za 10 500 Kč. Dotazník, testovací týden, plán podle metodiky Creating Athletes a úpravy podle tvých výsledků.">
+<meta name="description" content="Individuální HYROX příprava 1:1: 3 500 Kč měsíčně, nebo 9 500 Kč za 3 měsíce. Dotazník, testovací týden, plán podle metodiky Creating Athletes a úpravy podle tvých výsledků.">
 <meta name="theme-color" content="#050505">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://str2g.com/cs/hyrox-1na1-12-tydnu/">
@@ -288,6 +288,15 @@ section+section{border-top:1px solid var(--line)}
 @media (max-width:860px){.price-box{grid-template-columns:1fr}.price-box>div+div{border-left:0;border-top:1px solid var(--line)}}
 .price{font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(64px,8vw,96px);line-height:.9}
 .price small{font-family:var(--mono);font-style:normal;font-weight:500;font-size:13px;letter-spacing:.1em;color:var(--muted);margin-left:8px;text-transform:uppercase}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:28px}
+@media (max-width:760px){.plans{grid-template-columns:1fr}}
+.plan{background:var(--panel);padding:clamp(24px,3.5vw,38px);position:relative}
+.plan.best{background:#15130d;box-shadow:inset 0 0 0 1.5px var(--accent)}
+.plan .tag{position:absolute;top:0;right:0;background:var(--accent);color:var(--on-accent);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px}
+.plan h3{font-family:var(--display);font-weight:800;font-style:italic;text-transform:uppercase;font-size:26px;margin:0 0 10px;line-height:1}
+.plan .sub{font-size:15px;color:var(--muted);margin:10px 0 18px}
+.plan .btn{width:100%}
+.save{color:var(--accent);font-weight:700}
 .cmp{list-style:none;margin:22px 0 0;padding:0}
 .cmp li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
 .cmp li b{font-family:var(--mono);font-weight:500;font-size:14px;white-space:nowrap}
@@ -384,8 +393,8 @@ footer a{color:var(--muted)}
     </div>
     <div class="facts">
       <div class="fact"><b>12</b><span>týdnů přípravy</span></div>
-      <div class="fact"><b>10 500 Kč</b><span>jednorázově</span></div>
-      <div class="fact"><b>875 Kč</b><span>za týden</span></div>
+      <div class="fact"><b>3 500 Kč</b><span>měsíčně</span></div>
+      <div class="fact"><b>9 500 Kč</b><span>3 měsíce naráz</span></div>
       <div class="fact"><b>0</b><span>šablon</span></div>
     </div>
   </div>
@@ -445,12 +454,27 @@ footer a{color:var(--muted)}
       <h2 class="display">Nic extra. <span class="gold">A přesto se to vyplatí.</span></h2>
       <p>Nejsou v tom bonusy, e-booky ani skupinové hovory. Platíš za plán, který sedí na tebe, a za trenéra, který ho hlídá. To je všechno, co potřebuješ.</p>
     </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Měsíčně</h3>
+        <div class="price">3 500<small>Kč / měsíc</small></div>
+        <p class="sub">12 týdnů = 3 × 3 500 = 10 500 Kč. Zrušíš kdykoli v aplikaci.</p>
+        <a class="btn btn-ghost" href="#start" data-plan="month">Vybrat měsíčně</a>
+      </div>
+      <div class="plan best">
+        <span class="tag">Doporučuju</span>
+        <h3>3 měsíce naráz</h3>
+        <div class="price">9 500<small>Kč / 3 měsíce</small></div>
+        <p class="sub"><span class="save">Ušetříš 1 000 Kč.</span> Vychází na 792 Kč týdně. Obnovuje se po 3 měsících, zrušíš kdykoli v aplikaci.</p>
+        <a class="btn btn-gold" href="#start" data-plan="3m">Vybrat 3 měsíce</a>
+      </div>
+    </div>
     <div class="price-box">
       <div>
-        <p class="eyebrow">HYROX 1:1 · 12 týdnů</p>
-        <div class="price">10 500<small>Kč jednorázově</small></div>
+        <p class="eyebrow">Srovnání za týden</p>
         <ul class="cmp">
-          <li class="hl"><span>12 týdnů 1:1 přípravy</span><b>875 Kč / týden</b></li>
+          <li class="hl"><span>1:1 příprava, 3 měsíce naráz</span><b>792 Kč / týden</b></li>
+          <li><span>1:1 příprava, měsíčně</span><b>875 Kč / týden</b></li>
           <li><span>1 osobní trénink týdně</span><b>1 000 Kč / týden</b></li>
           <li><span>Program bez úprav</span><b>stejný plán pro všechny</b></li>
         </ul>
@@ -464,7 +488,7 @@ footer a{color:var(--muted)}
           <li>Průběžné úpravy podle tvých zápisů</li>
           <li>Chat s trenérem v aplikaci Strong Coach</li>
           <li>Závodní plán na konkrétní závod</li>
-          <li>Retest na konci bloku</li>
+          <li>Retest po 12 týdnech</li>
         </ul>
         <p class="note">Míst je omezeně. Každý plán píšu a hlídám sám.</p>
       </div>
@@ -540,12 +564,20 @@ footer a{color:var(--muted)}
         <label for="f-inj">Zranění nebo omezení <span class="opt">(nepovinné)</span></label>
         <textarea id="f-inj" name="injuries" placeholder="Co tě bolí nebo bolelo, operace, omezení od lékaře"></textarea>
       </div>
+      <div class="field">
+        <label id="l-plan">Platba</label>
+        <div class="chips" role="radiogroup" aria-labelledby="l-plan">
+          <label><input type="radio" name="plan" value="3m" checked><span>3 měsíce · 9 500 Kč</span></label>
+          <label><input type="radio" name="plan" value="month"><span>Měsíčně · 3 500 Kč</span></label>
+        </div>
+      </div>
       <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Souhlasím se zpracováním údajů kvůli přípravě plánu. <a href="https://str2g.com/cs/ochrana-osobnich-udaju/">Ochrana osobních údajů</a></span></label>
-      <button class="btn btn-gold" type="submit">Pokračovat k platbě · 10 500 Kč</button>
+      <button class="btn btn-gold" type="submit">Pokračovat k platbě · 9 500 Kč</button>
       <p class="err" id="f-err" role="alert"></p>
       <p class="after">Platíš bezpečně kartou přímo na str2g.com.</p>
       <!-- Odkaz, na který formulář po odeslání přesměruje. Měření ho chytá automaticky (select_item / ViewContent). -->
-      <a id="pay-link" hidden href="https://str2g.com/storefront/?program=PROGRAM_ID_1NA1_12W" data-program="HYROX 1:1 – 12 týdnů" data-value="10500">Zaplatit</a>
+      <a id="pay-month" hidden href="https://str2g.com/storefront/?program=f855a4e1-d333-40e2-b35f-fe3c7387f271" data-program="HYROX 1:1 – měsíčně" data-value="3500">Zaplatit měsíčně</a>
+      <a id="pay-3m" hidden href="https://buy.stripe.com/6oU6oJ6OX7cM0Df6Jy2oE0e?locale=cs" data-program="HYROX 1:1 – 3 měsíce" data-value="9500">Zaplatit 3 měsíce</a>
     </form>
   </div>
 </section>
@@ -556,7 +588,8 @@ footer a{color:var(--muted)}
     <details><summary>Musím s tebou mít hovor?</summary><p>Ne. Všechno potřebné zjistím z dotazníku a z testovacího týdne. Když budeš chtít něco probrat, píšeš mi přes chat v aplikaci Strong Coach.</p></details>
     <details><summary>Je to i pro začátečníky?</summary><p>Ano. Plán stavím podle toho, kde jsi. U prvního závodu je cíl doběhnout bez zranění a s dobrým pocitem, ne co nejtěžší tréninky.</p></details>
     <details><summary>Co když nemám závod?</summary><p>Nevadí. Plán postavím na konkrétní cíl, třeba lepší čas na 5 km, stanice nebo základ na první HYROX. Závod se dá doplnit kdykoli během bloku.</p></details>
-    <details><summary>Jak se liší od měsíčního 1:1?</summary><p>Cena za měsíc vychází stejně. Rozdíl je v tom, že 12 týdnů je ucelený blok: začínáme testy, máš jasný cíl a končíme retestem, takže na konci vidíš, co se změnilo.</p></details>
+    <details><summary>Měsíčně, nebo 3 měsíce naráz?</summary><p>Obsah je stejný. Když zaplatíš 3 měsíce naráz, ušetříš 1 000 Kč. Měsíčně platíš 3 500 Kč a můžeš skončit po kterémkoli měsíci. Na 12týdenní blok s testem a retestem ti 3 měsíce sednou nejlíp.</p></details>
+    <details><summary>Jde to zrušit?</summary><p>Ano, v aplikaci Strong Coach. Předplatné skončí na konci zaplaceného období, měsíčně po měsíci, u 3 měsíců po třech. Nic dalšího se už nestrhne.</p></details>
     <details><summary>Co když vynechám trénink nebo onemocním?</summary><p>Vynechaný trénink se nedohání. Napíšeš mi a plán upravím. Nemoc, náročný týden v práci nebo dovolená jsou součást života, ne selhání.</p></details>
     <details><summary>Jaké vybavení potřebuju?</summary><p>Plán stavím podle toho, co máš. Když nemáš saně nebo SkiErg, dostaneš náhradu, která dává stejný podnět.</p></details>
     <details><summary>Kdy začínám?</summary><p>Po zaplacení ti přijde e-mail s přístupem do aplikace. Doplníš dotazník a testovací týden začíná nejbližší pondělí.</p></details>
@@ -578,13 +611,32 @@ footer a{color:var(--muted)}
   </div>
 </footer>
 
-<div class="sticky-cta"><span>10 500 Kč · 12 týdnů</span><a class="btn btn-gold" href="#start">Chci plán</a></div>
+<div class="sticky-cta"><span>Od 3 500 Kč / měsíc</span><a class="btn btn-gold" href="#start">Chci plán</a></div>
 
 <script>
 (function () {
   var form = document.getElementById('lead-form');
   var err = document.getElementById('f-err');
-  var pay = document.getElementById('pay-link');
+  var payM = document.getElementById('pay-month');
+  var pay3 = document.getElementById('pay-3m');
+  var btn0 = form.querySelector('button[type=submit]');
+  function sync() {
+    var three = (form.querySelector('input[name=plan]:checked') || {}).value !== 'month';
+    btn0.textContent = 'Pokračovat k platbě · ' + (three ? '9 500 Kč' : '3 500 Kč / měsíc');
+  }
+  form.addEventListener('change', sync);
+  // Tlačítka u cen předvyberou variantu
+  document.querySelectorAll('[data-plan]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var r = form.querySelector('input[name=plan][value="' + a.getAttribute('data-plan') + '"]');
+      if (r) { r.checked = true; sync(); }
+    });
+  });
+  // Návrat z platby
+  if (/[?&]platba=ok/.test(location.search)) {
+    form.innerHTML = '<p class="eyebrow">Zaplaceno</p><h3 class="display" style="font-size:44px">Díky, jdeme na to.</h3><p class="note" style="font-size:16px">Na e-mail ti přijde přístup do aplikace Strong Coach. Tam doplníš dotazník a začíná testovací týden.</p>';
+    setTimeout(function () { document.getElementById('start').scrollIntoView(); }, 50);
+  }
   function check() {
     var missing = [];
     if (!form.name.value.trim()) missing.push('jméno');
@@ -599,7 +651,7 @@ footer a{color:var(--muted)}
     var missing = check();
     if (missing.length) { err.textContent = 'Doplň prosím: ' + missing.join(', ') + '.'; return; }
     err.textContent = '';
-    var btn = form.querySelector('button[type=submit]');
+    var btn = btn0;
     btn.disabled = true; btn.textContent = 'Odesílám…';
     // Lead do měření (Meta Lead + Google Ads lead konverze ze snippetu STR2G)
     try { if (window.str2gLead) window.str2gLead('1na1-12w'); } catch (x) {}
@@ -609,12 +661,21 @@ footer a{color:var(--muted)}
       if (done) return; done = true;
       // S měřicím skriptem webu: klik na odkaz pošle select_item / ViewContent a přesměruje sám.
       // Bez něj (náhled): přesměruj napřímo.
-      if (pay.href.indexOf('PROGRAM_ID') !== -1) {
-        // Program ve Strong Coach ještě není: poděkuj, odkaz na platbu pošle Láďa e-mailem
-        form.innerHTML = '<p class="eyebrow">Díky, mám to</p><h3 class="display" style="font-size:44px">Ozvu se ti do 24 hodin.</h3><p class="note" style="font-size:16px">Na e-mail ti pošlu odkaz na platbu a přístup do aplikace Strong Coach.</p>';
+      var three = (form.querySelector('input[name=plan]:checked') || {}).value !== 'month';
+      if (!three) {
+        // storefront: měřicí skript webu pošle select_item / ViewContent a přesměruje sám
+        if (window.str2gLead) payM.click(); else window.location.href = payM.href;
         return;
       }
-      if (window.str2gLead) pay.click(); else window.location.href = pay.href;
+      // Stripe odkaz: begin_checkout / InitiateCheckout pošleme sami
+      try {
+        if (window.gtag) {
+          window.gtag('event', 'begin_checkout', { currency: 'CZK', value: 9500, items: [{ item_name: 'HYROX 1:1 – 3 měsíce', price: 9500 }] });
+          window.gtag('event', 'conversion', { send_to: 'AW-11061084387/lFZiCPf0iZ8dEOOBq5op', value: 9500, currency: 'CZK' });
+        }
+        if (window.fbq) window.fbq('track', 'InitiateCheckout', { content_name: 'HYROX 1:1 – 3 měsíce', value: 9500, currency: 'CZK' });
+      } catch (x) {}
+      setTimeout(function () { window.location.href = pay3.href; }, 250);
     };
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: data })
       .then(go, go);
