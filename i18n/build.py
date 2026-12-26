@@ -212,6 +212,10 @@ faq_ld.apply(ROOT)
 import feed
 feed.build(ROOT)
 
+# ---- SEO dočištění: titulky, popisy, alt u fotek
+import seo_polish
+seo_polish.apply(ROOT)
+
 # ---- vypnuté jazyky FR/ES/IT/NL: noindex + pryč z hreflang, přepínače a sitemap
 import disable_langs
 disable_langs.apply(ROOT)
