@@ -258,6 +258,29 @@ def _product(pid):
             "brand": {"@type": "Brand", "name": "STR2G"}, "description": L["en"].SHORT[pid], "offers": offer}
 
 
+# Odkaz na STR2G TEN (xenomczech.cz) z článků o XENOM.
+TEN_KEYS = ("xenom", "xenom-z-hyroxu", "prehled")
+TEN_TXT = {
+    "cs": ("Chystáš se na XENOM? Všech 10 disciplín, bodování EPI a kalendář závodů najdeš česky na", "xenomczech.cz", ", i s 12týdenní přípravou STR2G TEN."),
+    "sk": ("Chystáš sa na XENOM? Všetkých 10 disciplín, bodovanie EPI a kalendár pretekov nájdeš na", "xenomczech.cz", ", aj s 12-týždňovou prípravou STR2G TEN."),
+    "en": ("Getting ready for XENOM? All 10 events, EPI scoring and the race calendar are on", "STR2G TEN", ", with 12-week prep plans."),
+    "de": ("Du bereitest dich auf XENOM vor? Alle 10 Disziplinen, die EPI-Wertung und den Rennkalender findest du bei", "STR2G TEN", " (Englisch), mit 12-Wochen-Vorbereitung."),
+    "pl": ("Przygotowujesz się do XENOM? Wszystkie 10 konkurencji, punktację EPI i kalendarz zawodów znajdziesz na", "STR2G TEN", " (po angielsku), razem z 12-tygodniowym przygotowaniem."),
+    "fr": ("Tu prépares XENOM ? Les 10 épreuves, le score EPI et le calendrier des compétitions sont sur", "STR2G TEN", " (en anglais), avec une préparation de 12 semaines."),
+    "es": ("¿Te preparas para XENOM? Las 10 pruebas, la puntuación EPI y el calendario de competiciones están en", "STR2G TEN", " (en inglés), con una preparación de 12 semanas."),
+    "it": ("Ti prepari per XENOM? Le 10 prove, il punteggio EPI e il calendario delle gare sono su", "STR2G TEN", " (in inglese), con una preparazione di 12 settimane."),
+    "nl": ("Bereid je je voor op XENOM? Alle 10 onderdelen, de EPI-score en de wedstrijdkalender staan op", "STR2G TEN", " (Engels), met een voorbereiding van 12 weken."),
+}
+
+
+def ten_note(lang, key):
+    if key not in TEN_KEYS or lang not in TEN_TXT:
+        return ""
+    a, link, b = TEN_TXT[lang]
+    href = "https://xenomczech.cz/" if lang in ("cs", "sk") else "https://xenomczech.cz/en/"
+    return f'\n    <p class="lp-note">{escape(a)} <a href="{href}">{escape(link)}</a>{escape(b)}</p>'
+
+
 def article(lang, key, parts):
     m, u = L[lang], L[lang].UI
     g = m.A[key]
@@ -294,7 +317,7 @@ def article(lang, key, parts):
   <div class="wrap">
     {shead(u["programs"], escape(g["picks_h"]))}
     <div class="grid">{cards}</div>
-    <p class="lp-note">{escape(u["note"])} <a href="/storefront/">{escape(u["all_programs"])} →</a></p>
+    <p class="lp-note">{escape(u["note"])} <a href="/storefront/">{escape(u["all_programs"])} →</a></p>{ten_note(lang, key)}
   </div>
 </section>
 
