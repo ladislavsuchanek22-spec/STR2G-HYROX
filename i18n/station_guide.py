@@ -200,7 +200,7 @@ def page(lang, parts):
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="logo" href="{home}" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
+    <a class="logo" href="{home}" aria-label="STR2G HYROX"><img class="mark" src="/mark.svg" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
     <div class="navlinks">
       <a class="txt" href="{home}#programs">{u["programs"]}</a>
       <button type="button" class="btn btn-gold" data-sg-cta>{escape(c["btn"])}</button>

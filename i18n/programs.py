@@ -213,7 +213,7 @@ def page(lang, pid, parts):
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="logo" href="{home}" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b><small>{escape(p["name"])}</small></a>
+    <a class="logo" href="{home}" aria-label="STR2G HYROX"><img class="mark" src="/mark.svg" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b><small>{escape(p["name"])}</small></a>
     <div class="navlinks">
       <a class="txt" href="{home}#programs">{u["programs"]}</a>
       <a class="txt" href="{u["plan_url"]}">{escape(u["plan_link"])}</a>
@@ -329,7 +329,7 @@ def page(lang, pid, parts):
     <nav class="guides" aria-label="Guides"><a href="{u["plan_url"]}">{escape(u["plan_link"])}</a><a href="{u["coaching_url"]}">{escape(u["coach_link"])}</a><a href="{__import__("hub").HUB.get(lang, home + "#programs")}">{u["programs"]}</a>{__import__("guides").nav(lang)}</nav>
     <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
     {pages.partner_html(lang)}
-    <div style="display:flex;align-items:center;gap:12px"><img loading="lazy" src="/favicon.svg?v=2" alt="" width="26" height="26" style="border:1px solid var(--line);border-radius:6px"><span>© 2026 STR2G · Stronger Together · Strong Coach</span></div>
+    <div style="display:flex;align-items:center;gap:12px"><img loading="lazy" src="/mark.svg" alt="" width="26" height="26" style="border:1px solid var(--line);border-radius:6px"><span>© 2026 STR2G · Stronger Together · Strong Coach</span></div>
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
