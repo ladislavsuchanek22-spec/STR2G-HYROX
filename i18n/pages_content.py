@@ -182,7 +182,7 @@ T["cs"] = dict(
     phases_h="Jak se staví 12týdenní plán",
     phases=[("Týden 1–4", "Základ", "3–4 běhy týdně, většina v klidném tempu. Dva silové tréninky: dřep, mrtvý tah, výpady, přítahy. Technika všech 8 stanic bez spěchu. Na konci 4. týdne test: 5 km běh a 1 000 m SkiErg."),
             ("Týden 5–8", "Rozvoj", "Intervaly v závodním tempu (6–8 × 1 km), jednou týdně běh po stanicích. Saně a výpady už v závodní váze. V 8. týdnu poloviční simulace: 4 × 1 km + 4 stanice."),
-            ("Týden 9–10", "Závodní specifika", "Plná nebo skoro plná simulace jednou za 10–14 dní. Trénink přechodů v Roxzone, závodní tempo na běhu i na stanicích a vyzkoušená strava na závodní den."),
+            ("Týden 9–10", "Závodní specifika", "Kolem 10. týdne celá simulace zhruba na 90 %. Trénink přechodů v Roxzone, závodní tempo na běhu i na stanicích a vyzkoušená strava na závodní den."),
             ("Týden 11–12", "Taper", "Objem dolů o 30–50 %, krátká intenzita zůstává. Poslední těžký trénink 7–10 dní před závodem. V týdnu závodu lehký běh, krátké tempo a hodně spánku.")],
     phases_p="Osm týdnů stačí, když už pravidelně trénuješ. Začínáš od nuly? Dej si víc času a nejdřív postav základ.",
     pick_h="Jaký program je pro tebe",
@@ -195,8 +195,7 @@ T["cs"] = dict(
          ("Máte plán na HYROX Doubles?", "Ano, 8týdenní HYROX Doubles. Řeší dělení práce, strategii na stanicích a společné tempo."),
          ("Je plán i pro začátečníky?", "Ano. Pro první závod je ideální HYROX Basic nebo 12týdenní Race Prep. Váhy a objem si upravíš podle sebe."),
          ("Jak poznám svoje závodní tempo?", "Je to tempo, které udržíš na všech osmi kilometrech, i po saních a výpadech. Na začátku přípravy ho odhadneme z testu na 5 km, během přípravy ho zpřesníme v intervalech a simulacích."),
-         ("Kdy udělat HYROX simulaci?", "Poprvé zhruba v polovině přípravy jako poloviční závod, plnou simulaci 3–5 týdnů před závodem. Později už ne, tělo by se nestihlo zotavit."),
-         ("Co když vynechám týden tréninku?", "Nic se neděje. Pokračuj tam, kde jsi skončil, a první týden po pauze uber objem asi o třetinu. Dohánět všechno najednou je nejčastější cesta ke zranění.")],
+                  ("Co když vynechám týden tréninku?", "Nic se neděje. Pokračuj tam, kde jsi skončil, a první týden po pauze uber objem asi o třetinu. Dohánět všechno najednou je nejčastější cesta ke zranění.")],
   ),
   coach=dict(
     title="Online HYROX trenér: 1:1 koučink a individuální plán | STR2G",
