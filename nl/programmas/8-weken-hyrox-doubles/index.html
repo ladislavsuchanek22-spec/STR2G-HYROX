@@ -7,7 +7,7 @@
   Co to dělá:
   1) Cookie lišta (souhlas / odmítnutí) – bez souhlasu se Meta Pixel vůbec nenačte.
   2) Google tag (GA4 + Google Ads) v režimu Consent Mode v2 – před souhlasem nic neukládá.
-  3) Každý klik na platební odkaz do Strivee (u odkazů na vlastní /storefront/ jen select_item, checkout hlásí storefront) = InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
+  3) Klik na program v obchodě /storefront/ = select_item; platbu pak hlásí storefront: InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
   4) Funkce window.str2gLead('kviz') pro budoucí kvíz / formulář = Lead (Meta) + generate_lead (GA4) + konverze (Ads).
   5) window.str2gConsentReset() znovu otevře cookie lištu.
 -->
@@ -90,7 +90,7 @@
   }
 
   document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="train.strivee.app/payment"], a[href*="/storefront/?program="]') : null;
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="/storefront/?program="]') : null;
     if (!a) return;
     var p = programInfo(a);
     // Odkaz na vlastní storefront: výběr programu. Samotný begin_checkout / InitiateCheckout pošle
@@ -132,7 +132,7 @@
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
     // Instagram/Facebook in-app browsers open target=_blank in the SAME window,
     // which kills the Meta/Google requests above before they leave. There (and for
-    // same-tab links) wait a moment so the events get sent, then go to Strivee.
+    // same-tab links) wait a moment so the events get sent, then continue to checkout.
     var inApp = /FBAN|FBAV|FB_IAB|FBIOS|Instagram/i.test(navigator.userAgent || '');
     if (a.target !== '_blank' || inApp) {
       e.preventDefault();
@@ -919,7 +919,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (h > 0 && scrollY / h >= CFG.SCROLL_RATIO) open();
   }
   function buyVisible() {
-    var as = document.querySelectorAll('a[href*="train.strivee.app/payment"], a[href*="/storefront/?program="]');
+    var as = document.querySelectorAll('a[href*="/storefront/?program="]');
     for (var i = 0; i < as.length; i++) {
       var r = as[i].getBoundingClientRect();
       if (r.width && r.bottom > 0 && r.top < innerHeight) return true;

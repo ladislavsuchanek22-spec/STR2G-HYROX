@@ -7,7 +7,7 @@
   Co to dělá:
   1) Cookie lišta (souhlas / odmítnutí) – bez souhlasu se Meta Pixel vůbec nenačte.
   2) Google tag (GA4 + Google Ads) v režimu Consent Mode v2 – před souhlasem nic neukládá.
-  3) Každý klik na platební odkaz do Strivee (u odkazů na vlastní /storefront/ jen select_item, checkout hlásí storefront) = InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
+  3) Klik na program v obchodě /storefront/ = select_item; platbu pak hlásí storefront: InitiateCheckout (Meta) + begin_checkout (GA4) + konverze (Google Ads), včetně názvu programu a ceny.
   4) Funkce window.str2gLead('kviz') pro budoucí kvíz / formulář = Lead (Meta) + generate_lead (GA4) + konverze (Ads).
   5) window.str2gConsentReset() znovu otevře cookie lištu.
 -->
@@ -90,7 +90,7 @@
   }
 
   document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="train.strivee.app/payment"], a[href*="/storefront/?program="]') : null;
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="/storefront/?program="]') : null;
     if (!a) return;
     var p = programInfo(a);
     // Odkaz na vlastní storefront: výběr programu. Samotný begin_checkout / InitiateCheckout pošle
@@ -132,7 +132,7 @@
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
     // Instagram/Facebook in-app browsers open target=_blank in the SAME window,
     // which kills the Meta/Google requests above before they leave. There (and for
-    // same-tab links) wait a moment so the events get sent, then go to Strivee.
+    // same-tab links) wait a moment so the events get sent, then continue to checkout.
     var inApp = /FBAN|FBAV|FB_IAB|FBIOS|Instagram/i.test(navigator.userAgent || '');
     if (a.target !== '_blank' || inApp) {
       e.preventDefault();
@@ -205,7 +205,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HYROX 1:1 koučink na 12 týdnů | STR2G</title>
-<meta name="description" content="Individuální HYROX příprava 1:1: 3 500 Kč měsíčně, nebo 9 500 Kč za 3 měsíce. Dotazník, testovací týden, plán podle metodiky Creating Athletes a úpravy podle tvých výsledků.">
+<meta name="description" content="Individuální HYROX příprava 1:1: 3 500 Kč měsíčně, nebo 9 500 Kč za 3 měsíce. Dotazník, testovací týden, plán podle metodiky Creating Athletes a úpravy podle…">
 <meta name="theme-color" content="#050505">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://str2g.com/cs/hyrox-1na1-12-tydnu/">
@@ -370,7 +370,7 @@ footer a{color:var(--muted)}
   body{padding-bottom:76px}
 }
 </style>
-<!--faq-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "cs", "mainEntity": [{"@type": "Question", "name": "Musím s tebou mít hovor?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Všechno potřebné zjistím z dotazníku a z testovacího týdne. Když budeš chtít něco probrat, píšeš mi přes chat v aplikaci Strong Coach."}}, {"@type": "Question", "name": "Je to i pro začátečníky?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Plán stavím podle toho, kde jsi. U prvního závodu je cíl doběhnout bez zranění a s dobrým pocitem, ne co nejtěžší tréninky."}}, {"@type": "Question", "name": "Co když nemám závod?", "acceptedAnswer": {"@type": "Answer", "text": "Nevadí. Plán postavím na konkrétní cíl, třeba lepší čas na 5 km, stanice nebo základ na první HYROX. Závod se dá doplnit kdykoli během bloku."}}, {"@type": "Question", "name": "Jak se liší od měsíčního 1:1?", "acceptedAnswer": {"@type": "Answer", "text": "Cena za měsíc vychází stejně. Rozdíl je v tom, že 12 týdnů je ucelený blok: začínáme testy, máš jasný cíl a končíme retestem, takže na konci vidíš, co se změnilo."}}, {"@type": "Question", "name": "Co když vynechám trénink nebo onemocním?", "acceptedAnswer": {"@type": "Answer", "text": "Vynechaný trénink se nedohání. Napíšeš mi a plán upravím. Nemoc, náročný týden v práci nebo dovolená jsou součást života, ne selhání."}}, {"@type": "Question", "name": "Jaké vybavení potřebuju?", "acceptedAnswer": {"@type": "Answer", "text": "Plán stavím podle toho, co máš. Když nemáš saně nebo SkiErg, dostaneš náhradu, která dává stejný podnět."}}, {"@type": "Question", "name": "Kdy začínám?", "acceptedAnswer": {"@type": "Answer", "text": "Po zaplacení ti přijde e-mail s přístupem do aplikace. Doplníš dotazník a testovací týden začíná nejbližší pondělí."}}]}</script><!--/faq-ld-->
+<!--faq-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "cs", "mainEntity": [{"@type": "Question", "name": "Musím s tebou mít hovor?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Všechno potřebné zjistím z dotazníku a z testovacího týdne. Když budeš chtít něco probrat, píšeš mi přes chat v aplikaci Strong Coach."}}, {"@type": "Question", "name": "Je to i pro začátečníky?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Plán stavím podle toho, kde jsi. U prvního závodu je cíl doběhnout bez zranění a s dobrým pocitem, ne co nejtěžší tréninky."}}, {"@type": "Question", "name": "Co když nemám závod?", "acceptedAnswer": {"@type": "Answer", "text": "Nevadí. Plán postavím na konkrétní cíl, třeba lepší čas na 5 km, stanice nebo základ na první HYROX. Závod se dá doplnit kdykoli během bloku."}}, {"@type": "Question", "name": "Měsíčně, nebo 3 měsíce naráz?", "acceptedAnswer": {"@type": "Answer", "text": "Obsah je stejný. Když zaplatíš 3 měsíce naráz, ušetříš 1 000 Kč. Měsíčně platíš 3 500 Kč a můžeš skončit po kterémkoli měsíci. Na 12týdenní blok s testem a retestem ti 3 měsíce sednou nejlíp."}}, {"@type": "Question", "name": "Jde to zrušit?", "acceptedAnswer": {"@type": "Answer", "text": "Ano, v aplikaci Strong Coach. Předplatné skončí na konci zaplaceného období, měsíčně po měsíci, u 3 měsíců po třech. Nic dalšího se už nestrhne."}}, {"@type": "Question", "name": "Co když vynechám trénink nebo onemocním?", "acceptedAnswer": {"@type": "Answer", "text": "Vynechaný trénink se nedohání. Napíšeš mi a plán upravím. Nemoc, náročný týden v práci nebo dovolená jsou součást života, ne selhání."}}, {"@type": "Question", "name": "Jaké vybavení potřebuju?", "acceptedAnswer": {"@type": "Answer", "text": "Plán stavím podle toho, co máš. Když nemáš saně nebo SkiErg, dostaneš náhradu, která dává stejný podnět."}}, {"@type": "Question", "name": "Kdy začínám?", "acceptedAnswer": {"@type": "Answer", "text": "Po zaplacení ti přijde e-mail s přístupem do aplikace. Doplníš dotazník a testovací týden začíná nejbližší pondělí."}}]}</script><!--/faq-ld-->
 </head>
 <body>
 
