@@ -200,7 +200,7 @@ def _shell(lang, parts, *, url, title, desc, ld, crumbs, hero, body, alts, og_ty
 
 <nav class="nav" aria-label="{escape(u["nav"])}">
   <div class="wrap">
-    <a class="logo" href="{home(lang)}" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
+    <a class="logo" href="{home(lang)}" aria-label="STR2G HYROX"><img class="mark" src="/mark.svg" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
     <div class="navlinks">
       <a class="txt" href="{hyrox_progs(lang)}">{escape(u["hyrox_programs"])}</a>
       <a class="txt" href="{m.HUB}">{escape(u["articles"])}</a>
