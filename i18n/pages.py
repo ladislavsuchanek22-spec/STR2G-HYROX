@@ -27,15 +27,15 @@ LANG_LABEL = {"en": "EN", "cs": "CZ", "sk": "SK", "de": "DE", "pl": "PL", "fr": 
 ORDER = ["en", "cs", "sk", "de", "pl", "fr", "es", "it", "nl"]
 NET = {  # weby STR2G v patičce podle jazyka
     "en": [("https://hyrox-prague.eu/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/en/", "HYROX Training Club"),
-           ("https://formfactorygames.cz/en/", "Form Factory Games"), ("https://www.ladislavsuchanek.cz/en/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")],
+           ("https://formfactorygames.cz/en/", "Form Factory Hybrid Games"), ("https://www.ladislavsuchanek.cz/en/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")],
 }
-NET["cs"] = [("https://hyrox-prague.eu/cs/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/", "HYROX Training Club"),
-             ("https://formfactorygames.cz/", "Form Factory Games"), ("https://www.ladislavsuchanek.cz/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
+NET["cs"] = [("https://hyrox-prague.eu/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/", "HYROX Training Club"),
+             ("https://formfactorygames.cz/", "Form Factory Hybrid Games"), ("https://www.ladislavsuchanek.cz/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
 NET["sk"] = NET["cs"]
 NET["de"] = [("https://hyrox-prague.eu/de/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/de/", "HYROX Training Club"),
-             ("https://formfactorygames.cz/de/", "Form Factory Games"), ("https://www.ladislavsuchanek.cz/de/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
+             ("https://formfactorygames.cz/en/", "Form Factory Hybrid Games"), ("https://www.ladislavsuchanek.cz/de/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
 NET["pl"] = [("https://hyrox-prague.eu/pl/", "HYROX Prague"), ("https://hyroxtrainingclub.cz/pl/", "HYROX Training Club"),
-             ("https://formfactorygames.cz/pl/", "Form Factory Games"), ("https://www.ladislavsuchanek.cz/pl/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
+             ("https://formfactorygames.cz/en/", "Form Factory Hybrid Games"), ("https://www.ladislavsuchanek.cz/pl/", "Ladislav Suchánek"), ("RIA", "Ria Suchánek Hrušovská"), ("ST", "Stronger Together"), ("X10", "STR2G TEN")]
 NET["fr"] = NET["es"] = NET["it"] = NET["nl"] = NET["en"]
 
 # IONTMAX: malý partnerský řádek v patičce (kód STRONG10), otevírá se v novém okně

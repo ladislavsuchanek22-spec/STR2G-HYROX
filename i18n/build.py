@@ -17,9 +17,11 @@ BASE = "https://str2g.com"
 LANGS = {"cs": "cs_CZ", "sk": "sk_SK", "de": "de_DE", "pl": "pl_PL", "fr": "fr_FR", "es": "es_ES", "it": "it_IT", "nl": "nl_NL"}
 # Other STR2G websites: English URL in the source -> per-language path
 XLINKS = {u: {"cs": "/", "sk": "/", "de": "/de/", "pl": "/pl/", "fr": "/en/", "es": "/en/", "it": "/en/", "nl": "/en/"} for u in (
-    "https://hyroxtrainingclub.cz/en/", "https://formfactorygames.cz/en/")}
+    "https://hyroxtrainingclub.cz/en/",)}
+# formfactorygames.cz má od 26. 12. 2026 jen CZ a EN
+XLINKS["https://formfactorygames.cz/en/"] = {l: ("/" if l in ("cs", "sk") else "/en/") for l in ("cs", "sk", "de", "pl", "fr", "es", "it", "nl")}
 XLINKS["https://www.ladislavsuchanek.cz/en/"] = {"cs": "/", "sk": "/", "de": "/de/", "pl": "/pl/", "fr": "/en/", "es": "/en/", "it": "/en/", "nl": "/en/"}
-XLINKS["https://hyrox-prague.eu/"] = {"cs": "/cs/", "sk": "/cs/", "de": "/de/", "pl": "/pl/", "fr": "/", "es": "/", "it": "/", "nl": "/"}
+XLINKS["https://hyrox-prague.eu/"] = {"cs": "/", "sk": "/", "de": "/de/", "pl": "/pl/", "fr": "/", "es": "/", "it": "/", "nl": "/"}
 XLINKS["https://riahrusovska.cz/en/"] = {l: ("/" if l in ("cs", "sk") else "/en/") for l in ("cs", "sk", "de", "pl", "fr", "es", "it", "nl")}
 XLINKS["https://strongertogether.cz/en/"] = {l: ("/" if l in ("cs", "sk") else "/en/") for l in ("cs", "sk", "de", "pl", "fr", "es", "it", "nl")}
 XLINKS["https://xenomczech.cz/en/"] = {l: ("/" if l in ("cs", "sk") else "/en/") for l in ("cs", "sk", "de", "pl", "fr", "es", "it", "nl")}
@@ -209,3 +211,7 @@ faq_ld.apply(ROOT)
 # ---- Google Merchant produktový feed (/feed.xml CZ, /feed-en.xml EN)
 import feed
 feed.build(ROOT)
+
+# ---- vypnuté jazyky FR/ES/IT/NL: noindex + pryč z hreflang, přepínače a sitemap
+import disable_langs
+disable_langs.apply(ROOT)
