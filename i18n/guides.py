@@ -715,9 +715,11 @@ def nav(lang="en"):
     links = "".join(f'<a href="{g["slug"]}">{escape(NAV_LABELS.get(k, g.get("nav", g["slug"])))}</a>' for k, g in GUIDES.items()
                     if is_live(g) and not g.get("station") and g.get("lang", "en") == lang)
     if lang == "en":
-        return links + '<a href="/station-guide/">HYROX station guides</a>'
+        return links + '<a href="/station-guide/">HYROX station guides</a><a href="/videos/">HYROX videos</a>'
     if lang in SG_LANDING:
         links += f'<a href="{SG_LANDING[lang]}">HYROX Station Guide (PDF)</a>'
+    if lang == "cs":
+        links += '<a href="/cs/videa/">HYROX videa</a>'
     return links
 
 
@@ -739,7 +741,7 @@ def localize_homes(root):
         if not f.exists():
             continue
         h = f.read_text(encoding="utf-8")
-        h2 = re.sub(r"<!--STR2G_GUIDES-->.*?<!--/STR2G_GUIDES-->", lambda m: "<!--STR2G_GUIDES-->" + nav(lang) + nav("en") + "<!--/STR2G_GUIDES-->", h, count=1, flags=re.S)
+        h2 = re.sub(r"<!--STR2G_GUIDES-->.*?<!--/STR2G_GUIDES-->", lambda m: "<!--STR2G_GUIDES-->" + nav(lang) + (nav("en").replace('<a href="/videos/">HYROX videos</a>', '') if lang == "cs" else nav("en")) + "<!--/STR2G_GUIDES-->", h, count=1, flags=re.S)
         if h2 != h:
             f.write_text(h2, encoding="utf-8")
 

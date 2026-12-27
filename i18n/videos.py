@@ -1,0 +1,278 @@
+"""Video sekce: /videos/ (EN) a /cs/videa/ (CZ).
+
+Videa jsou na YouTube (kanál Ladislav Suchánek), sem se vkládají přes youtube-nocookie až po kliknutí.
+Nové video přidáš tak, že u něj doplníš YouTube ID (yt) a spustíš python3 i18n/build.py.
+Video bez ID se na webu ukáže jen jako „připravujeme“.
+Volá se z i18n/build.py.
+"""
+import json
+from html import escape
+
+from pages import partner_html, BASE, T, shead, NET
+import programs
+from programs_content import PSLUGS
+
+URLS = {"en": "/videos/", "cs": "/cs/videa/"}
+UPDATED = "2026-12-27"
+
+# yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
+VIDEOS = [
+    {"key": "programming", "prog": "raceprep", "date": "2026-12-27",
+     "cs": {"yt": "dQUjs5iLPuY", "sec": 136, "title": "Proč tě náhodné workouty na HYROX nezrychlí",
+            "desc": "Podle jakých priorit stavím HYROX programming: aerobní kapacita, běh pod únavou, regenerace a síla jako podpora.",
+            "text": """Náhodně těžký trénink tě unaví. Rychlejším tě ale neudělá. Jsem Láďa ze Stronger Together a ukážu ti, jak stavím HYROX programming.
+
+Nejdřív jedna věc, kterou spousta lidí přehlíží. HYROX je aerobní sport se silovou složkou. Ne naopak. Většinu závodu běžíš, a běžíš unavený. O výsledku nerozhoduje, kolik zvedneš v dřepu. Rozhodují přechody, prvních 200 až 400 metrů po každé stanici a to, jestli udržíš tempo, když už nemůžeš.
+
+Proto mám při plánování jasné pořadí priorit. Na prvním místě je aerobní kapacita. Tedy objem lehkého běhu ve druhé zóně. Na druhém běžecká ekonomika a běh pod únavou. Na třetím regenerace: spánek, jídlo a stres. Až potom síla jako podpora a silová rezerva na stanice. Pak tolerance únavy, stanice v závodní intenzitě a přechody. A nakonec taktika, pacing a hlava.
+
+Výkon je engine krát pacing krát hlava. Když jedna složka chybí, ostatní ji nezachrání. Můžeš mít skvělý motor, a když první kilometr přepálíš, závod je pryč.
+
+Druhá věc. Každý trénink v mém plánu má důvod, který umím říct jednou větou. Když ho říct nedokážu, trénink v plánu není. Žádný náhodný workout jen proto, aby to bolelo.
+
+Třetí věc. Těžké dny jsou opravdu těžké a lehké dny opravdu lehké. Při čtyřech až pěti trénincích týdně je zhruba dvě třetiny až tři čtvrtiny času v lehké intenzitě. Zbytek je kvalita: práh, intervaly, HYROX bloky. Nejčastější chyba, kterou vidím, je šedá zóna. Každý trénink středně těžký. Člověk je pořád unavený, a přitom se nezlepšuje.
+
+A progrese? Nejdřív přidávám frekvenci, pak objem a až nakonec intenzitu. Vždy jen jednu věc. A každý třetí nebo čtvrtý týden je lehčí, aby tělo stíhalo vstřebávat, co natrénuješ."""},
+     "en": {"yt": "6hrIl_DYXLs", "sec": 119, "title": "Why Random Workouts Won't Make You Faster at HYROX",
+            "desc": "The priority order I use to build HYROX programming: aerobic capacity, running under fatigue, recovery and strength as support.",
+            "text": """Random hard workouts make you tired. They don't make you faster. I'm Láďa from Stronger Together, and I'll show you how I build HYROX programming.
+
+First, something most people miss. HYROX is an aerobic sport with a strength component. Not the other way around. Most of the race is running, and you run tired. Your squat doesn't decide your result. The transitions do. The first 200 to 400 meters after every station do. And whether you can hold your pace when you're done.
+
+So when I plan, the priorities are clear. Number one is aerobic capacity: easy running volume in zone two. Number two is running economy and running under fatigue. Number three is recovery: sleep, food and stress. Only then strength, as support and as a reserve for the stations. Then fatigue tolerance, stations at race intensity and transitions. And finally pacing, tactics and mindset.
+
+Performance is engine times pacing times mindset. If one is missing, the others can't save you. You can have a huge engine, and if you blow up the first kilometer, the race is gone.
+
+Second. Every session in my plans has a reason I can say in one sentence. If I can't, it's not in the plan. No random workout just because it hurts.
+
+Third. Hard days are really hard and easy days are really easy. With four or five sessions a week, roughly two thirds to three quarters of the time is easy. The rest is quality: threshold, intervals, HYROX blocks. The most common mistake I see is the grey zone. Every session medium hard. You're always tired, and you're not getting faster.
+
+And progression? First I add frequency, then volume, and only then intensity. One thing at a time. And every third or fourth week is lighter, so your body can absorb the work."""}},
+    {"key": "zones", "prog": "running", "date": "2026-12-28",
+     "cs": {"yt": "", "sec": 132, "title": "220 minus věk? Tvoje zóny jsou nejspíš špatně",
+            "desc": "30minutový test, ze kterého spočítáš práh, prahový tep a všechny zóny, a talk test jako denní kontrola.", "text": ""},
+     "en": {"yt": "", "sec": 115, "title": "Your Heart Rate Zones Are Probably Wrong",
+            "desc": "The 30-minute test we use to find threshold pace, threshold heart rate and all your zones, plus the talk test.", "text": ""}},
+    {"key": "roxzone", "prog": "running", "date": "2026-12-29",
+     "cs": {"yt": "", "sec": 122, "title": "8 minut, které ztrácíš v Roxzone a nevíš o tom",
+            "desc": "Jak trénovat běh pod únavou, prvních 200 metrů po stanici a přechody v Roxzone.", "text": ""},
+     "en": {"yt": "", "sec": 105, "title": "The 8 Minutes You're Losing in the Roxzone",
+            "desc": "How to train compromised running, the first 200 meters after a station and your Roxzone transitions.", "text": ""}},
+    {"key": "simulations", "prog": "raceprep", "date": "2026-12-30",
+     "cs": {"yt": "", "sec": 114, "title": "Přestaň dělat HYROX simulace každý týden",
+            "desc": "Co dělat místo toho: bloky v závodním pořadí, overload a maximálně jedna poloviční simulace před závodem.", "text": ""},
+     "en": {"yt": "", "sec": 97, "title": "Stop Doing Full HYROX Simulations Every Week",
+            "desc": "What to do instead: race-order blocks, overload and at most one half simulation before your race.", "text": ""}},
+    {"key": "taper", "prog": "taper", "date": "2026-12-31",
+     "cs": {"yt": "", "sec": 129, "title": "Poslední 2 týdny před HYROX: nezahoď závod",
+            "desc": "Taper, závodní týden den po dni a tři pravidla pacingu na závod.", "text": ""},
+     "en": {"yt": "", "sec": 121, "title": "Last 2 Weeks Before HYROX: Don't Ruin Your Race",
+            "desc": "The taper, race week day by day and three pacing rules for race day.", "text": ""}},
+]
+
+C = {
+    "cs": dict(
+        title="HYROX videa: programming, tempo a taper | STR2G",
+        desc="Krátká videa o tom, jak stavíme HYROX trénink ve Stronger Together: priority, zóny, běh pod únavou, simulace a taper. Každé do 3 minut.",
+        eyebrow="Stronger Together · videa", h1=("HYROX", "videa"),
+        lead="Krátce a k věci: jak stavím HYROX programming a proč. Každé video do 3 minut. Nový díl každé ráno v 7:00.",
+        play="Přehrát video", transcript="Přepis videa", prog_btn="Program k videu", yt="Na YouTube",
+        soon_h="Připravujeme", soon_eb="Další díly", soon="vyjde", consent="Video se načte z YouTube až po kliknutí.",
+        locale="cs_CZ", home="/cs/", other="Videos in English", other_url="/videos/",
+        months=["", "1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9.", "10.", "11.", "12."]),
+    "en": dict(
+        title="HYROX Videos: Programming, Pacing and Taper | STR2G",
+        desc="Short videos on how we build HYROX training at Stronger Together: priorities, zones, compromised running, simulations and taper. Each under 3 minutes.",
+        eyebrow="Stronger Together · videos", h1=("HYROX", "videos"),
+        lead="Short and to the point: how I build HYROX programming and why. Every video under 3 minutes. A new one every morning at 7:00 CET.",
+        play="Play video", transcript="Transcript", prog_btn="Program for this video", yt="On YouTube",
+        soon_h="Coming up", soon_eb="Next episodes", soon="out", consent="The video loads from YouTube only after you click.",
+        locale="en_US", home="/", other="Videa česky", other_url="/cs/videa/",
+        months=["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]),
+}
+
+
+def _date(lang, iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d}. {m}. {y}" if lang == "cs" else f"{C['en']['months'][m]} {d}, {y}"
+
+
+def _dur(sec):
+    return f"PT{sec // 60}M{sec % 60}S"
+
+
+def _mmss(sec):
+    return f"{sec // 60}:{sec % 60:02d}"
+
+
+def live(lang):
+    return [v for v in VIDEOS if v[lang]["yt"]]
+
+
+def page(lang, parts):
+    tracking, style, fonts, verify, icons = parts
+    c = C[lang]
+    url = BASE + URLS[lang]
+    home = c["home"]
+    alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">' for l, p in URLS.items()) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{URLS["en"]}">'
+    vids = live(lang)
+    ld_items = []
+    cards = []
+    for i, v in enumerate(vids, 1):
+        x = v[lang]
+        yid = x["yt"]
+        purl = PSLUGS[v["prog"]][lang]
+        pname = T[lang]["names"].get(v["prog"]) or programs.__dict__.get("NAMES", {}).get(v["prog"]) or v["prog"]
+        ld_items.append({"@type": "VideoObject", "@id": f"{url}#{v['key']}", "name": x["title"], "description": x["desc"],
+                         "thumbnailUrl": [f"https://i.ytimg.com/vi/{yid}/maxresdefault.jpg", f"https://i.ytimg.com/vi/{yid}/hqdefault.jpg"],
+                         "uploadDate": v["date"] + "T07:00:00+01:00", "duration": _dur(x["sec"]), "inLanguage": lang,
+                         "embedUrl": f"https://www.youtube.com/embed/{yid}", "url": f"https://www.youtube.com/watch?v={yid}",
+                         "author": {"@type": "Person", "@id": "https://www.ladislavsuchanek.cz/#person", "name": "Ladislav Suchánek"},
+                         "publisher": {"@id": BASE + "/#org"}})
+        paras = "".join(f"<p>{escape(p)}</p>" for p in x["text"].split("\n\n") if p.strip())
+        tr = f'<details class="vd-tr"><summary>{escape(c["transcript"])}</summary>{paras}</details>' if paras else ""
+        cards.append(f'''<article class="vd" id="{v['key']}">
+  <button type="button" class="vd-play" data-yt="{yid}" aria-label="{escape(c["play"])}: {escape(x["title"])}">
+    <img src="https://i.ytimg.com/vi/{yid}/hqdefault.jpg" alt="" loading="{'eager' if i == 1 else 'lazy'}" width="480" height="360">
+    <span class="vd-btn" aria-hidden="true"></span><span class="vd-len">{_mmss(x["sec"])}</span>
+  </button>
+  <div class="vd-body">
+    <p class="vd-meta">{i:02d} · {escape(_date(lang, v["date"]))}</p>
+    <h2 class="vd-h">{escape(x["title"])}</h2>
+    <p class="vd-d">{escape(x["desc"])}</p>
+    <div class="cta-row"><a class="btn btn-gold" href="{purl}">{escape(c["prog_btn"])}: {escape(pname)}</a><a class="btn btn-ghost" href="https://www.youtube.com/watch?v={yid}" target="_blank" rel="noopener">{escape(c["yt"])}</a></div>
+    {tr}
+  </div>
+</article>''')
+    soon = [v for v in VIDEOS if not v[lang]["yt"]]
+    soon_html = ""
+    if soon:
+        lis = "".join(f'<li><span class="vd-sd">{escape(_date(lang, v["date"]))}</span> {escape(v[lang]["title"])}</li>' for v in soon)
+        soon_html = f'<section><div class="wrap">{shead(c["soon_eb"], escape(c["soon_h"]))}<ul class="vd-soon">{lis}</ul></div></section>'
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "STR2G HYROX", "item": BASE + home},
+            {"@type": "ListItem", "position": 2, "name": " ".join(c["h1"]), "item": url}]},
+        {"@type": "CollectionPage", "@id": url, "url": url, "name": c["title"].split(" | ")[0], "description": c["desc"], "inLanguage": lang,
+         "isPartOf": {"@id": BASE + "/#web"}, "hasPart": [{"@id": f"{url}#{v['key']}"} for v in vids]},
+    ] + ld_items}
+    net = "".join(f'<li><a href="{h}" target="_blank" rel="noopener"><b>{escape(t)}</b></a></li>' for h, t in NET[lang])
+    progs = programs.footer_programs(lang)
+    priv = "/cs/ochrana-osobnich-udaju/" if lang == "cs" else "/privacy/"
+    u = T[lang]["ui"]
+    return f'''<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+{tracking}
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{escape(c["title"])}</title>
+<meta name="description" content="{escape(c["desc"])}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#050505">
+{verify}
+<link rel="canonical" href="{url}">
+{alt}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="{c["locale"]}">
+<meta property="og:site_name" content="STR2G HYROX">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{escape(c["title"])}">
+<meta property="og:description" content="{escape(c["desc"])}">
+<meta property="og:image" content="{f"https://i.ytimg.com/vi/{vids[0][lang]['yt']}/maxresdefault.jpg" if vids else BASE + "/img/lada-ria-finish-line.jpg"}">
+<meta name="twitter:card" content="summary_large_image">
+{icons}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{fonts}">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>{style}</style>
+<style>
+.vd-list{{display:grid;gap:56px}}
+.vd{{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start}}
+.vd-play,.vd-frame{{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);background:#0F0F0E;padding:0;cursor:pointer;overflow:hidden}}
+.vd-play img{{width:100%;height:100%;object-fit:cover;display:block;opacity:.92;transition:opacity .2s}}
+.vd-play:hover img{{opacity:1}}
+.vd-btn{{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;background:var(--accent)}}
+.vd-btn::after{{content:"";position:absolute;left:30px;top:22px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #050505}}
+.vd-len{{position:absolute;right:10px;bottom:10px;background:#050505;color:#fff;font-family:var(--mono);font-size:12px;padding:3px 7px}}
+.vd-frame iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
+.vd-meta{{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}}
+.vd-h{{font-family:var(--display);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(30px,4vw,42px);line-height:.95;margin:0 0 14px}}
+.vd-d{{color:var(--muted);font-size:17px;line-height:1.55;margin:0 0 20px}}
+.vd .cta-row{{flex-wrap:wrap;gap:12px}}
+.vd-tr{{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}}
+.vd-tr summary{{cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg)}}
+.vd-tr p{{color:var(--muted);font-size:15px;line-height:1.6}}
+.vd-note{{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:28px}}
+.vd-soon{{list-style:none;margin:0;padding:0;display:grid;gap:12px}}
+.vd-soon li{{font-size:18px;color:var(--fg);border:1px solid var(--line);background:#0F0F0E;padding:16px 20px}}
+.vd-sd{{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--accent);margin-right:12px}}
+@media (max-width:860px){{.vd{{grid-template-columns:1fr;gap:20px}}}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="{home}" aria-label="STR2G HYROX"><img class="mark" src="/favicon.svg?v=2" alt="" width="34" height="34"><b>STR<span class="gold">2</span>G</b></a>
+    <div class="navlinks">
+      <a class="txt" href="{c["other_url"]}">{escape(c["other"])}</a>
+      <a class="btn btn-gold" href="{home}#programs">{u["programs"]}</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero lp-hero" id="top">
+  <img class="hero-img" src="/img/lada-ria-finish-line.webp" alt="" fetchpriority="high">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">STR2G HYROX</a><span aria-hidden="true">/</span><span>{escape(" ".join(c["h1"]))}</span></nav>
+    <p class="eyebrow">{escape(c["eyebrow"])}</p>
+    <h1 class="display">{escape(c["h1"][0])} <span class="gold">{escape(c["h1"][1])}</span></h1>
+    <p class="lead">{escape(c["lead"])}</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="vd-list">{"".join(cards)}</div>
+    <p class="vd-note">{escape(c["consent"])}</p>
+  </div>
+</section>
+{soon_html}
+<footer>
+  <div class="wrap">
+    {progs}
+    <nav class="net" aria-label="STR2G"><p class="net-h">STR2G</p><ul>{net}</ul></nav>
+    {partner_html(lang)}
+    <div class="links">
+      <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
+      <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
+      <a href="{priv}">{"Ochrana osobních údajů" if lang == "cs" else "Privacy policy"}</a>
+      <a href="#" onclick="str2gConsentReset();return false;">Cookies</a>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.vd-play').forEach(function(b){{b.addEventListener('click',function(){{
+  var id=b.getAttribute('data-yt'),d=document.createElement('div');d.className='vd-frame';
+  d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  b.replaceWith(d);
+}});}});
+</script>
+</body>
+</html>
+'''
+
+
+def build(root, parts):
+    out = {}
+    for lang, path in URLS.items():
+        if not live(lang):
+            continue
+        f = root / path.strip("/") / "index.html"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(page(lang, parts), encoding="utf-8")
+        out[lang] = BASE + path
+    print(f"videos: {len(out)} pages, {len(live('cs'))} CZ + {len(live('en'))} EN videos live")
+    return out
