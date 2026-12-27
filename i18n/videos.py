@@ -18,7 +18,7 @@ UPDATED = "2026-12-27"
 # yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
 VIDEOS = [
     {"key": "programming", "prog": "raceprep", "date": "2026-12-27",
-     "cs": {"yt": "dQUjs5iLPuY", "sec": 136, "title": "Proč tě náhodné workouty na HYROX nezrychlí",
+     "cs": {"yt": "UFHq7I3bbeI", "sec": 136, "title": "Proč tě náhodné workouty na HYROX nezrychlí",
             "desc": "Podle jakých priorit stavím HYROX programming: aerobní kapacita, běh pod únavou, regenerace a síla jako podpora.",
             "text": """Náhodně těžký trénink tě unaví. Rychlejším tě ale neudělá. Jsem Láďa ze Stronger Together a ukážu ti, jak stavím HYROX programming.
 
@@ -33,7 +33,7 @@ Druhá věc. Každý trénink v mém plánu má důvod, který umím říct jedn
 Třetí věc. Těžké dny jsou opravdu těžké a lehké dny opravdu lehké. Při čtyřech až pěti trénincích týdně je zhruba dvě třetiny až tři čtvrtiny času v lehké intenzitě. Zbytek je kvalita: práh, intervaly, HYROX bloky. Nejčastější chyba, kterou vidím, je šedá zóna. Každý trénink středně těžký. Člověk je pořád unavený, a přitom se nezlepšuje.
 
 A progrese? Nejdřív přidávám frekvenci, pak objem a až nakonec intenzitu. Vždy jen jednu věc. A každý třetí nebo čtvrtý týden je lehčí, aby tělo stíhalo vstřebávat, co natrénuješ."""},
-     "en": {"yt": "6hrIl_DYXLs", "sec": 119, "title": "Why Random Workouts Won't Make You Faster at HYROX",
+     "en": {"yt": "BmkHwY-dzKU", "sec": 119, "title": "Why Random Workouts Won't Make You Faster at HYROX",
             "desc": "The priority order I use to build HYROX programming: aerobic capacity, running under fatigue, recovery and strength as support.",
             "text": """Random hard workouts make you tired. They don't make you faster. I'm Láďa from Stronger Together, and I'll show you how I build HYROX programming.
 
@@ -77,7 +77,7 @@ C = {
         eyebrow="Stronger Together · videa", h1=("HYROX", "videa"),
         lead="Krátce a k věci: jak stavím HYROX programming a proč. Každé video do 3 minut. Nový díl každé ráno v 7:00.",
         play="Přehrát video", transcript="Přepis videa", prog_btn="Program k videu", yt="Na YouTube",
-        soon_h="Připravujeme", soon_eb="Další díly", soon="vyjde", consent="Video se načte z YouTube až po kliknutí.",
+        soon_h="Připravujeme", soon_eb="Další díly", soon="vyjde", consent="Video se načte z YouTube až po kliknutí.", sub="Odebírat na YouTube",
         locale="cs_CZ", home="/cs/", other="Videos in English", other_url="/videos/",
         months=["", "1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9.", "10.", "11.", "12."]),
     "en": dict(
@@ -86,7 +86,7 @@ C = {
         eyebrow="Stronger Together · videos", h1=("HYROX", "videos"),
         lead="Short and to the point: how I build HYROX programming and why. Every video under 3 minutes. A new one every morning at 7:00 CET.",
         play="Play video", transcript="Transcript", prog_btn="Program for this video", yt="On YouTube",
-        soon_h="Coming up", soon_eb="Next episodes", soon="out", consent="The video loads from YouTube only after you click.",
+        soon_h="Coming up", soon_eb="Next episodes", soon="out", consent="The video loads from YouTube only after you click.", sub="Subscribe on YouTube",
         locale="en_US", home="/", other="Videa česky", other_url="/cs/videa/",
         months=["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]),
 }
@@ -236,6 +236,7 @@ def page(lang, parts):
 <section>
   <div class="wrap">
     <div class="vd-list">{"".join(cards)}</div>
+    <div class="cta-row" style="margin-top:40px"><a class="btn btn-gold" href="https://www.youtube.com/@22segge_coach?sub_confirmation=1" target="_blank" rel="noopener">{escape(c["sub"])}</a></div>
     <p class="vd-note">{escape(c["consent"])}</p>
   </div>
 </section>
@@ -247,6 +248,7 @@ def page(lang, parts):
     {partner_html(lang)}
     <div class="links">
       <a href="https://instagram.com/22segge_coach" target="_blank" rel="noopener">@22segge_coach</a>
+      <a href="https://www.youtube.com/@22segge_coach" target="_blank" rel="noopener">YouTube</a>
       <a href="https://instagram.com/riahrusovskaofficial" target="_blank" rel="noopener">@riahrusovskaofficial</a>
       <a href="{priv}">{"Ochrana osobních údajů" if lang == "cs" else "Privacy policy"}</a>
       <a href="#" onclick="str2gConsentReset();return false;">Cookies</a>
