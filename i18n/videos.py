@@ -77,6 +77,37 @@ Third, the talk test. That's your daily check. If you can't say a full sentence 
 That's why every session in our programs has three numbers at once: pace, zone and effort on a scale from 1 to 10. So you know exactly how hard it should feel.
 
 We retest after every block, roughly every 8 to 12 weeks, always at the end of a lighter week. Your zones move with you."""}},
+    {"key": "hrv", "prog": "basic", "date": "2026-12-28",
+     "cs": {"yt": "zCCF6wGp6js", "sec": 47, "title": "Hodinky vědí, že lehneš dřív než ty (HRV + klidový tep)",
+            "desc": "Jak podle HRV a klidového tepu poznat, že na tebe něco leze, a co ten den dělat místo intervalů.",
+            "text": """Víš, že ti hodinky můžou říct, že lehneš, dřív než to cítíš?
+
+Sleduj dvě čísla. HRV, tedy variabilitu srdeční frekvence, a klidový tep.
+
+Neporovnávej se s ostatními. Porovnávej se sám se sebou. Důležitý je tvůj normál za poslední týdny.
+
+Když ti HRV dva tři dny po sobě padá pod tvůj normál a klidový tep je o pět a víc úderů výš, tělo bojuje. Často s něčím, co se teprve chystá. Nachlazení, viróza, nebo prostě moc stresu a málo spánku.
+
+V tu chvíli nejedeš intervaly ani těžký Complete. Ubereš. Lehký pohyb, víc spánku, jídlo, pití. Den volna není prohra.
+
+Kdo to ignoruje, ten pak týden leží. Kdo ubere včas, ten často přijde jen o jeden trénink.
+
+Hodinky nejsou doktor. Ale jsou to skvělé varovné světlo. Tak se na něj dívej."""},
+     "en": {"yt": "xRqLLpxHYE0", "sec": 42, "title": "Your Watch Knows You're Getting Sick First (HRV + Resting HR)",
+            "desc": "How HRV and resting heart rate warn you before you get sick, and what to do that day instead of intervals.",
+            "text": """What if your watch could tell you you're getting sick before you feel it?
+
+Track two numbers. HRV, your heart rate variability, and your resting heart rate.
+
+Don't compare yourself to anyone else. Compare yourself to you. What matters is your normal over the last few weeks.
+
+When your HRV drops below your normal for two or three days in a row, and your resting heart rate is five or more beats higher, your body is fighting something. Often something that hasn't hit yet. A cold, a virus, or just too much stress and not enough sleep.
+
+That's not the day for intervals or a hard race sim. Pull back. Easy movement, more sleep, food, fluids. A rest day isn't losing.
+
+Ignore it, and you're out for a week. Pull back early, and you often miss just one session.
+
+Your watch isn't a doctor. But it's a great warning light. So pay attention to it."""}},
     {"key": "roxzone", "prog": "running", "date": "2026-12-29",
      "cs": {"yt": "", "sec": 122, "title": "8 minut, které ztrácíš v Roxzone a nevíš o tom",
             "desc": "Jak trénovat běh pod únavou, prvních 200 metrů po stanici a přechody v Roxzone.", "text": ""},
