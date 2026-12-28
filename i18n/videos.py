@@ -13,7 +13,7 @@ import programs
 from programs_content import PSLUGS
 
 URLS = {"en": "/videos/", "cs": "/cs/videa/"}
-UPDATED = "2026-12-27"
+UPDATED = "2026-12-28"
 
 # yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
 VIDEOS = [
@@ -49,10 +49,34 @@ Third. Hard days are really hard and easy days are really easy. With four or fiv
 
 And progression? First I add frequency, then volume, and only then intensity. One thing at a time. And every third or fourth week is lighter, so your body can absorb the work."""}},
     {"key": "zones", "prog": "running", "date": "2026-12-28",
-     "cs": {"yt": "", "sec": 132, "title": "220 minus věk? Tvoje zóny jsou nejspíš špatně",
-            "desc": "30minutový test, ze kterého spočítáš práh, prahový tep a všechny zóny, a talk test jako denní kontrola.", "text": ""},
-     "en": {"yt": "", "sec": 115, "title": "Your Heart Rate Zones Are Probably Wrong",
-            "desc": "The 30-minute test we use to find threshold pace, threshold heart rate and all your zones, plus the talk test.", "text": ""}},
+     "cs": {"yt": "A8deAcIS5Ig", "sec": 132, "title": "220 minus věk? Tvoje zóny jsou nejspíš špatně",
+            "desc": "30minutový test, ze kterého spočítáš práh, prahový tep a všechny zóny, a talk test jako denní kontrola.", "text": """Pokud máš tepové zóny spočítané jako 220 minus věk, můžeš se plest o 10 až 20 tepů. A pak trénuješ špatně, i když se poctivě snažíš. Ukážu ti, jak zóny nastavujeme ve Stronger Together.
+
+Základ je třicetiminutový test. Dělá se po lehkém dni, nikdy den po těžkém tréninku. 15 minut rozklus, pár běžeckých abeced a tři rovinky. Pak 30 minut co nejrychleji, ale rovnoměrně. Na pásu se sklonem 1 %, venku po rovině. Ideálně s hrudním pásem.
+
+Co z toho vyjde? Průměrné tempo za celých 30 minut je tvůj práh. A průměrná tepovka za posledních 20 minut je tvůj prahový tep. Z něj počítáme všechny zóny. Druhá zóna, tedy lehký běh, je pod 85 % prahového tepu. Příklad: když máš prahový tep 170, lehký běh je do 144 tepů.
+
+A závodní tempo? U atletů, které vedu jeden na jednoho, je to prahové tempo plus 10 až 20 sekund na kilometr. A hned ho ověřujeme v běhu po stanicích. Když 400 metrů po stanici neuběhneš do 5 sekund od čerstvého tempa, závodní tempo máš nastavené moc rychle.
+
+Třetí věc je talk test. To je tvoje denní kontrola. Když v lehkém běhu neřekneš celou větu, je to moc rychle. Ať hodinky ukazují cokoli. Na lehkém běhu držíš tepovku, ne tempo. A pozor na stroje: na SkiErgu a veslu je tep při stejném úsilí o 5 až 10 tepů nižší než v běhu. Tam se řídíš tempem na 500 metrů.
+
+Každé zadání v našich programech má proto tři čísla najednou: tempo, zónu a pocit úsilí na škále 1 až 10. Ať víš přesně, jak to má být těžké.
+
+Test opakujeme po každém bloku, zhruba po 8 až 12 týdnech, vždy na konci lehčího týdne. A zóny se posunou s tebou."""},
+     "en": {"yt": "xeYGKhyJ-AI", "sec": 115, "title": "Your Heart Rate Zones Are Probably Wrong",
+            "desc": "The 30-minute test we use to find threshold pace, threshold heart rate and all your zones, plus the talk test.", "text": """If your heart rate zones come from 220 minus your age, they can be off by 10 to 20 beats. Then you train wrong, even when you work hard. Here's how we set zones at Stronger Together.
+
+It starts with a 30-minute test. Do it after an easy day, never the day after a hard session. 15 minutes of easy jogging, some drills and three strides. Then 30 minutes as fast as you can, but even. On a treadmill at 1% incline, or outside on flat ground. Ideally with a chest strap.
+
+What do you get? Your average pace over the full 30 minutes is your threshold pace. Your average heart rate over the last 20 minutes is your threshold heart rate. All zones come from that. Zone 2, your easy running, is below 85% of threshold heart rate. Example: threshold heart rate 170, easy runs stay under 144.
+
+And race pace? For my one-to-one athletes it's threshold pace plus 10 to 20 seconds per kilometer. And we check it straight away in runs after stations. If 400 meters after a station isn't within 5 seconds of your fresh pace, your race pace is set too fast.
+
+Third, the talk test. That's your daily check. If you can't say a full sentence on an easy run, it's too fast, whatever your watch says. On easy runs you hold the heart rate, not the pace. And on the SkiErg and the rower your heart rate is 5 to 10 beats lower at the same effort, so there you go by your split per 500 meters.
+
+That's why every session in our programs has three numbers at once: pace, zone and effort on a scale from 1 to 10. So you know exactly how hard it should feel.
+
+We retest after every block, roughly every 8 to 12 weeks, always at the end of a lighter week. Your zones move with you."""}},
     {"key": "roxzone", "prog": "running", "date": "2026-12-29",
      "cs": {"yt": "", "sec": 122, "title": "8 minut, které ztrácíš v Roxzone a nevíš o tom",
             "desc": "Jak trénovat běh pod únavou, prvních 200 metrů po stanici a přechody v Roxzone.", "text": ""},
