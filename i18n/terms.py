@@ -23,7 +23,7 @@ TERMS = {
 
 <h2>2. Co prodáváme</h2>
 <ul>
-<li><b>Programy</b> (Basic, Competitor, Pro Athlete, 12týdenní a 8týdenní přípravy, Running, Taper): digitální obsah, tréninkový plán v aplikaci Strong Coach (app.str2g.com).</li>
+<li><b>Programy</b> (Basic, STR2G Athlete, 12týdenní a 8týdenní přípravy, Running, Taper): digitální obsah, tréninkový plán v aplikaci Strong Coach (app.str2g.com).</li>
 <li><b>Koučink 1:1</b>: služba, individuální plán a průběžné úpravy od trenéra v aplikaci Strong Coach.</li>
 </ul>
 <p>Popis, délka a cena každého programu jsou uvedeny u programu na webu.</p>
@@ -79,7 +79,7 @@ TERMS = {
 
 <h2>2. What we sell</h2>
 <ul>
-<li><b>Programs</b> (Basic, Competitor, Pro Athlete, 12-week and 8-week race builds, Running, Taper): digital content, a training plan in the Strong Coach app (app.str2g.com).</li>
+<li><b>Programs</b> (Basic, STR2G Athlete, 12-week and 8-week race builds, Running, Taper): digital content, a training plan in the Strong Coach app (app.str2g.com).</li>
 <li><b>1:1 coaching</b>: a service, an individual plan with ongoing adjustments from a coach in the Strong Coach app.</li>
 </ul>
 <p>The description, length and price of each program are shown with the program on the website.</p>

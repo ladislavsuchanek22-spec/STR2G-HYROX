@@ -162,7 +162,7 @@ def page(lang, parts):
         name = cz if lang == "cs" else en
         desc = {"en": den, "cs": dcz}.get(lang) or {"pl": PL_DESC, "de": DE_DESC}[lang][key]
         items.append(f'<li><span class="st-no">{i:02d}</span><div><b>{escape(name)}</b> <span class="st-d">{escape(dist)}</span><br>{escape(desc)}{link}</div></li>')
-    cards = "".join(card(lang, p, T[lang]["picks"].get(p, "Program")) for p in ["basic", "advanced", "competitor"])
+    cards = "".join(card(lang, p, T[lang]["picks"].get(p, "Program")) for p in ["basic", "advanced", "pro"])
     net = "".join(f'<li><a href="{h}" target="_blank" rel="noopener"><b>{escape(t)}</b></a></li>' for h, t in NET[lang])
     progs = programs.footer_programs(lang)
     sg = (Path(__file__).resolve().parent / "stationguide.html").read_text(encoding="utf-8").rstrip("\n")

@@ -19,7 +19,6 @@ SPACE_SLUG = "str2g-hyrox"
 
 APP_IDS = {
     "basic":      "c18b7800-f596-441d-841e-1e81d444d00c",
-    "competitor": "4bb39d07-5f72-4c58-b074-b6c2f3d25730",
     "pro":        "cb99bf54-d8b4-433e-a08b-d0fe2a138ee5",
     "raceprep":   "9cb1e2aa-9a7e-4f05-93b8-4b948b461891",
     "advanced":   "bf5b8a49-3c35-4fb5-ba06-837f9f40a650",

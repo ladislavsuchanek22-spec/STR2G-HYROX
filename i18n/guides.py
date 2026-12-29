@@ -68,7 +68,7 @@ NEW = {
 <li><b>Quick transitions:</b> 6 rounds of 250 m SkiErg + 400 m run, no rest.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "singles"],
+        picks=["basic", "pro", "singles"],
         faq=[
             ("How long is the SkiErg in HYROX?", "1000 m in every division. It is the first station, straight after the first 1 km run."),
             ("What damper setting should I use on the HYROX SkiErg?", "The damper is preset to 6 and you are allowed to change it. Most athletes do best between 5 and 7. A higher setting makes the stroke heavier, not faster."),
@@ -113,7 +113,7 @@ NEW = {
 <li><b>Heavy legs:</b> 3 rounds of 25 m push + 20 walking lunges + 600 m run.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "singles"],
+        picks=["basic", "pro", "singles"],
         faq=[
             ("How heavy is the HYROX sled push?", "Including the sled: 102 kg for Women Open, 152 kg for Men Open and Women Pro, 202 kg for Men Pro. Four lengths of 12.5 m, 50 m in total."),
             ("How do I push the sled faster in HYROX?", "Get low with a flat back, use short quick steps, keep the sled moving through each length and take planned rests only at the turns."),
@@ -158,7 +158,7 @@ NEW = {
 <li><b>After the sled:</b> 3 rounds of 25 m sled pull + 400 m run + 30 m burpee broad jumps + 400 m run.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "singles"],
+        picks=["basic", "pro", "singles"],
         faq=[
             ("How far are the burpee broad jumps in HYROX?", "80 m in every division. It is station four, after the sled push and sled pull."),
             ("What are the rules for HYROX burpee broad jumps?", "Chest to the floor on every rep, hands no further than one foot length in front of your toes, and a two-footed take-off and landing with no steps forward between reps."),
@@ -202,7 +202,7 @@ NEW = {
 <li><b>Row and farmers:</b> 4 rounds of 500 m row + 100 m farmers carry + 400 m easy run.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "raceprep"],
+        picks=["basic", "pro", "raceprep"],
         faq=[
             ("How long is the row in HYROX?", "1000 m on a Concept2 rower in every division. It is station five, exactly halfway through the race."),
             ("What damper should I use for the HYROX row?", "Most athletes do best between 4 and 6. Train on the setting you will race on. A higher damper makes each stroke heavier, not faster."),
@@ -246,7 +246,7 @@ NEW = {
 <li><b>Grip under fatigue:</b> 3 rounds of 12.5 m sled pull + 100 m carry + 400 m run.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "singles"],
+        picks=["basic", "pro", "singles"],
         faq=[
             ("How heavy is the HYROX farmers carry?", "Two kettlebells of 16 kg for Women Open, 24 kg for Men Open and Women Pro, 32 kg for Men Pro. The distance is 200 m."),
             ("Can I put the kettlebells down during the farmers carry?", "Yes, as often as you need, and you continue from where you put them down. Plan short breaks rather than waiting until your grip fails."),
@@ -290,7 +290,7 @@ NEW = {
 <li><b>Lunges and wall balls:</b> 3 rounds of 50 m lunges + 400 m run + 25 wall balls.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "raceprep"],
+        picks=["basic", "pro", "raceprep"],
         faq=[
             ("How heavy is the HYROX sandbag?", "10 kg for Women Open, 20 kg for Men Open and Women Pro, 30 kg for Men Pro. The distance is 100 m."),
             ("Does the knee have to touch the floor in HYROX lunges?", "Yes. The back knee touches the floor on every lunge and you stand up fully between reps."),
@@ -367,7 +367,7 @@ GUIDES = {
 </ol>"""),
             ("How often to train it", """<p class="lp-p">One or two compromised running sessions a week is enough for most athletes, next to easy running and strength. More is not better here. These sessions are hard and need recovery. If running is your weak point, our <a href="/programs/running-for-hyrox/">Running for HYROX</a> program builds it over 12 weeks.</p>"""),
         ],
-        picks=["running", "competitor", "basic"],
+        picks=["running", "pro", "basic"],
         faq=[
             ("What is compromised running in HYROX?", "Running right after a station, on tired legs and with a high heart rate. In HYROX every kilometre after the first is compromised."),
             ("How do I get better at running after sleds?", "Train it directly: short sled pushes or pulls followed by 1 km at race pace. Add strength work for legs twice a week and keep an easy running base."),
@@ -403,9 +403,9 @@ GUIDES = {
 <li><b>Under fatigue:</b> 1 km run + 25 m sled push + 25 m sled pull, 3 rounds.</li>
 <li><b>Strength:</b> rows, deadlifts and farmers carries twice a week for back and grip.</li>
 </ol>
-<p class="lp-p">All eight stations are built into our <a href="/programs/hyrox-basic/">HYROX Basic</a> and <a href="/programs/hyrox-competitor/">HYROX Competitor</a> programs.</p>"""),
+<p class="lp-p">All eight stations are built into our <a href="/programs/hyrox-basic/">HYROX Basic</a> and <a href="/programs/hyrox-pro-athlete/">STR2G Athlete</a> programs.</p>"""),
         ],
-        picks=["basic", "competitor", "singles"],
+        picks=["basic", "pro", "singles"],
         faq=[
             ("How heavy is the HYROX sled pull?", "Total sled weight is 78 kg for Women Open, 103 kg for Men Open and Women Pro, and 153 kg for Men Pro. Distance is 50 m in every division."),
             ("How do I improve my HYROX sled pull?", "Pull with your legs, not your arms: sit back, drive through your heels and use short, quick hand-over-hand pulls. Train it at race weight after runs and build back and grip strength."),
@@ -523,7 +523,7 @@ GUIDES = {
 <li><b>Strength:</b> front squats and thrusters twice a week.</li>
 </ol>"""),
         ],
-        picks=["basic", "competitor", "singles"],
+        picks=["basic", "pro", "singles"],
         faq=[
             ("How many wall balls are in HYROX?", "100 reps in every division. It is the last station."),
             ("What is the wall ball weight in HYROX?", "4 kg for Women Open, 6 kg for Women Pro and Men Open, 9 kg for Men Pro. Women throw to 2.70 m, men to 3.00 m."),

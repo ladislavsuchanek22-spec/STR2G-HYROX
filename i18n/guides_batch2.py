@@ -136,7 +136,7 @@ NEW2 = {
 </ul>
 <p class="lp-p">Rules and weights can change between seasons. Check the current <a href="https://hyrox.com/rulebook/" target="_blank" rel="noopener">HYROX rulebook</a> before race day.</p>"""),
         ],
-        picks=["basic", "raceprep", "competitor"],
+        picks=["basic", "raceprep", "pro"],
         faq=[
             ("What is the order of HYROX stations?", "SkiErg 1000 m, sled push 50 m, sled pull 50 m, burpee broad jumps 80 m, rowing 1000 m, farmers carry 200 m, sandbag lunges 100 m and 100 wall balls, each after a 1 km run."),
             ("How heavy is the HYROX sled push?", "Including the sled: 102 kg for Women Open, 152 kg for Men Open and Women Pro, 202 kg for Men Pro."),
@@ -315,7 +315,7 @@ NEW2 = {
 </ul>
 <p class="lp-p">All weights by division are in <a href="/guides/hyrox-stations-and-weights/">HYROX stations and weights</a>.</p>"""),
         ],
-        picks=["pro", "competitor", "raceprep"],
+        picks=["pro", "singles", "raceprep"],
         faq=[
             ("What is the difference between HYROX Pro and Open?", "Only the weights. Pro uses heavier sleds, kettlebells, sandbag and wall ball. The running, distances and reps are the same."),
             ("Do Women Pro and Men Open use the same weights?", "Yes. Women Pro races the Men Open weights: sled push 152 kg, sled pull 103 kg, 2 × 24 kg farmers carry, 20 kg sandbag and 6 kg wall ball."),

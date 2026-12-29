@@ -206,7 +206,7 @@ REFUND = {
 <h2>Jednorázové programy</h2>
 <p>Programy placené jednorázově (8týdenní Singles a Doubles, Taper, Running for HYROX, Race Prep, Advanced) nevracíme, jakmile je program zakoupený a zpřístupněný.</p>
 <h2>Měsíční předplatné</h2>
-<p>Měsíční předplatné (HYROX Basic, HYROX Competitor, HYROX Pro Athlete, individuální program 1:1) můžeš kdykoliv zrušit v aplikaci Strong Coach. Předplatné pak skončí na konci zaplaceného období a další platby se zastaví. Už zaplacené období nevracíme, ani jeho část, i když předplatné ukončíš v jeho průběhu.</p>
+<p>Měsíční předplatné (HYROX Basic, STR2G Athlete, individuální program 1:1) můžeš kdykoliv zrušit v aplikaci Strong Coach. Předplatné pak skončí na konci zaplaceného období a další platby se zastaví. Už zaplacené období nevracíme, ani jeho část, i když předplatné ukončíš v jeho průběhu.</p>
 <h2>Digitální obsah a odstoupení od smlouvy</h2>
 <p>Nákupem souhlasíš s tím, že ti program zpřístupníme hned, a bereš na vědomí, že tím ztrácíš právo odstoupit od smlouvy do 14 dnů.</p>
 <p>Celé podmínky nákupu, včetně odstoupení od smlouvy a reklamací, najdeš v <a href="/cs/obchodni-podminky/">obchodních podmínkách</a>.</p>
@@ -224,7 +224,7 @@ REFUND = {
 <h2>One-time programs</h2>
 <p>Programs paid once (8-Week Singles and Doubles, Taper, Running for HYROX, Race Prep, Advanced) are non-refundable once purchased and unlocked.</p>
 <h2>Monthly subscriptions</h2>
-<p>You can cancel a monthly subscription (HYROX Basic, HYROX Competitor, HYROX Pro Athlete, Individual Program 1:1) at any time in the Strong Coach app. It then ends at the end of the paid period and future payments stop. Periods already paid are not refunded, in full or in part, even if you cancel mid-period.</p>
+<p>You can cancel a monthly subscription (HYROX Basic, STR2G Athlete, Individual Program 1:1) at any time in the Strong Coach app. It then ends at the end of the paid period and future payments stop. Periods already paid are not refunded, in full or in part, even if you cancel mid-period.</p>
 <h2>Digital content and withdrawal</h2>
 <p>By purchasing, you agree that we give you access immediately and acknowledge that you lose your 14-day right of withdrawal.</p>
 <p>The full terms of purchase, including withdrawal and complaints, are in our <a href="/terms/">terms and conditions</a>.</p>

@@ -61,6 +61,61 @@
 
 # /programs/ a /cs/programy/ jsou od 4. 11. vlastní stránky (rozcestník, i18n/hub.py)
 
+# HYROX Competitor se od 29. 12. 2026 neprodává: staré stránky vedou na STR2G Athlete
+[[redirects]]
+  from = "/programs/hyrox-competitor/*"
+  to = "/programs/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cs/programy/hyrox-competitor/*"
+  to = "/cs/programy/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sk/programy/hyrox-competitor/*"
+  to = "/sk/programy/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/de/programme/hyrox-competitor/*"
+  to = "/de/programme/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pl/programy/hyrox-competitor/*"
+  to = "/pl/programy/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fr/programmes/hyrox-competitor/*"
+  to = "/fr/programmes/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/programas/hyrox-competitor/*"
+  to = "/es/programas/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/it/programmi/hyrox-competitor/*"
+  to = "/it/programmi/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nl/programmas/hyrox-competitor/*"
+  to = "/nl/programmas/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
 # Bezpečnostní hlavičky pro celý web
 [[headers]]
   for = "/*"
