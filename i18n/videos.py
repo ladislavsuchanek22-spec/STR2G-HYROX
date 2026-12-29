@@ -13,7 +13,7 @@ import programs
 from programs_content import PSLUGS
 
 URLS = {"en": "/videos/", "cs": "/cs/videa/"}
-UPDATED = "2026-12-28"
+UPDATED = "2026-12-29"
 
 # yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
 VIDEOS = [
@@ -109,10 +109,34 @@ Ignore it, and you're out for a week. Pull back early, and you often miss just o
 
 Your watch isn't a doctor. But it's a great warning light. So pay attention to it."""}},
     {"key": "roxzone", "prog": "running", "date": "2026-12-29",
-     "cs": {"yt": "", "sec": 122, "title": "8 minut, které ztrácíš v Roxzone a nevíš o tom",
-            "desc": "Jak trénovat běh pod únavou, prvních 200 metrů po stanici a přechody v Roxzone.", "text": ""},
-     "en": {"yt": "", "sec": 105, "title": "The 8 Minutes You're Losing in the Roxzone",
-            "desc": "How to train compromised running, the first 200 meters after a station and your Roxzone transitions.", "text": ""}},
+     "cs": {"yt": "sWnvJlv2KxY", "sec": 122, "title": "8 minut, které ztrácíš v Roxzone a nevíš o tom",
+            "desc": "Jak trénovat běh pod únavou, prvních 200 metrů po stanici a přechody v Roxzone.", "text": """V Roxzone se dá ztratit 8 minut, aniž by sis toho všiml. 30 sekund na každém přechodu. A přechodů je v závodě 16. Pojďme se podívat, jak to natrénovat.
+
+HYROX není 8 kilometrů běhu a 8 stanic zvlášť. Je to běh na unavených nohách. A tomu říkáme compromised running. Stanice, a hned po ní 400 až 1 000 metrů v závodním tempu. A sledujeme jedno číslo: o kolik zpomalíš.
+
+Cíl je jednoduchý. 400 metrů po stanici do 5 sekund od tvého čerstvého tempa na 400 metrů. Když jsi pomalejší, máš dvě možnosti. Buď je tvé závodní tempo nastavené moc rychle. Nebo ti chybí silová vytrvalost na stanicích. Obě věci se dají natrénovat.
+
+Prvních 200 metrů po stanici je nejdůležitější část běhu. Nejdřív dech, pak tempo. 20 až 45 sekund zklidni, dokud nedokážeš říct krátkou větu. Pak zpět do tempa. Krátký krok, vyšší kadence, ramena dolů. Kdo vyběhne ze stanice naplno, zaplatí to na další stanici.
+
+A teď Roxzone. Tam lidé chodí. Kousek se nadechnou, rozhlédnou se, napijí se. A z pár sekund je na konci závodu několik minut. Proto trénujeme přechody stejně jako stanice. Příklad: 8× 200 metrů běhu, pak 25 metrů klusem ke stanici, 10 wall balls a 25 metrů klusem ven. A první opakování musíš začít do 3 sekund od příchodu. Kluseš, nechodíš.
+
+Když pak rozebírám závod, dívám se hlavně na rozdíl 3. a 7. běhu a na čas v Roxzone. To mi řekne víc než celkový čas. Jestli běhy 1 až 7 leží do 10 až 15 sekund na kilometr, pacing funguje.
+
+Běh pod únavou je základ programu Running for HYROX. Je to běžecký plán postavený přímo pro HYROX, ne pro silnici. Odkaz máš pod videem."""},
+     "en": {"yt": "g2pKazUBtZE", "sec": 105, "title": "The 8 Minutes You're Losing in the Roxzone",
+            "desc": "How to train compromised running, the first 200 meters after a station and your Roxzone transitions.", "text": """You can lose 8 minutes in the Roxzone without noticing. 30 seconds on every transition. And there are 16 of them. Let's look at how to train it.
+
+HYROX isn't 8 kilometers of running and 8 stations. It's running on tired legs. We call it compromised running. A station, then straight into 400 to 1,000 meters at race pace. And we watch one number: how much you slow down.
+
+The target is simple. 400 meters after a station within 5 seconds of your fresh 400 meter pace. If you're slower, one of two things is true. Your race pace is set too fast, or you lack strength endurance on the stations. Both can be trained.
+
+The first 200 meters after a station matter most. Breath first, then pace. Settle for 20 to 45 seconds, until you can say a short sentence. Then back to race pace. Short steps, higher cadence, shoulders down. If you sprint out of a station, you pay for it at the next one.
+
+Now the Roxzone. That's where people walk. A breath, a look around, a sip. And a few seconds turn into minutes by the end of the race. So we train transitions like stations. For example: 8× 200 meters of running, then 25 meters jogging into the station, 10 wall balls, and 25 meters jogging out. You start the first rep within 3 seconds of arriving. You jog, you don't walk.
+
+When I review a race, I look at the gap between run 3 and run 7 and at Roxzone time. That tells me more than the finish time. If runs 1 to 7 sit within 10 to 15 seconds per kilometer, your pacing works.
+
+Running under fatigue is the core of Running for HYROX, a running plan built for HYROX, not for the road. Link below."""}},
     {"key": "simulations", "prog": "raceprep", "date": "2026-12-30",
      "cs": {"yt": "", "sec": 114, "title": "Přestaň dělat HYROX simulace každý týden",
             "desc": "Co dělat místo toho: bloky v závodním pořadí, overload a maximálně jedna poloviční simulace před závodem.", "text": ""},
