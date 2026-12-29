@@ -389,6 +389,7 @@ section + section{border-top:1px solid var(--line)}
 .group-label p{margin:0;font-family:var(--mono);font-size:12px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .grid.two{grid-template-columns:repeat(2,1fr)}
+#coaching{margin:0 0 16px}.fmt-note{color:var(--muted);font-size:14px;margin:14px 0 0}
 @media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.grid,.grid.two{grid-template-columns:1fr}}
 .card{background:var(--panel);border:1px solid var(--line);padding:26px 24px 24px;display:flex;flex-direction:column;gap:16px;min-width:0;transition:border-color .2s,transform .2s,box-shadow .2s;scroll-margin-top:110px}
@@ -705,16 +706,28 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     <form name="program-finder" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="text" name="name"><input type="email" name="email"><input type="text" name="result"><input type="text" name="answers"><input type="text" name="lang"><input type="text" name="bot-field"></form>
 
     <div class="group-label"><h3>Programmes mensuels</h3><p>Abonnement · géré dans Strong Coach</p></div>
-    <div class="grid two">
-      <article class="card" id="basic">
-        <div class="kind">Bases</div>
-        <h4>HYROX Basic</h4>
-        <div class="price"><b>750 CZK</b><span>/ mois</span><em class="fx">≈ 31 €</em></div>
-        <div class="meta"><div><strong>5</strong>jours / semaine</div><div><strong>60</strong>min / jour</div><div><strong>1</strong>séance / jour</div></div>
-        <p class="for">Pour ceux qui veulent commencer l'HYROX sérieusement.</p>
-        <p>Course, force et mouvements HYROX dans un seul plan. Tu construis ta base, tu affines ta technique et tu installes une routine que tu peux tenir.</p>
-        <div class="actions"><a class="btn btn-gold" href="/storefront/?program=c18b7800-f596-441d-841e-1e81d444d00c" data-program="HYROX Basic" data-value="750">Commencer</a><a class="btn btn-ghost" href="/fr/programmes/hyrox-basic/">Détails</a></div>
-      </article>
+    <div class="one" id="coaching">
+      <figure><img src="../img/lada-coaching.webp" alt="Láďa coache un athlète en salle" loading="lazy"></figure>
+      <div class="body">
+        <p class="eyebrow" style="margin:0">Premium · coaching 1:1</p>
+        <h3>HYROX Individual Program <span class="gold">1:1</span></h3>
+        <p>Un plan écrit rien que pour toi. Selon ta forme, ton objectif de course, le temps dont tu disposes vraiment, l'endroit où tu t'entraînes et ce qui te freine. Ajusté selon tes résultats et tes retours.</p>
+        <div class="price"><b>3 500 CZK</b><span>/ mois · ≈ 6 jours par semaine</span><em class="fx">≈ 145 €</em></div>
+        <ul>
+          <li>Plan personnel, pas un modèle</li>
+          <li>Ajustements réguliers</li>
+          <li>Travail ciblé sur tes points faibles</li>
+          <li>Allure et stratégie de course</li>
+          <li>Travail des transitions</li>
+          <li>Contact direct avec ton coach</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-gold" href="/storefront/?program=f855a4e1-d333-40e2-b35f-fe3c7387f271" data-program="HYROX Individual Program 1:1" data-value="3500">Démarrer le 1:1</a>
+          <a class="btn btn-ghost" href="/fr/coach-hyrox-en-ligne/">Détails</a>
+        </div>
+      </div>
+    </div>
+    <div class="grid two" id="monthly-grid">
       <article class="card" id="pro">
         <div class="kind">Niveau élite</div>
         <h4>STR2G Athlete</h4>
@@ -723,6 +736,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
         <p class="for">Pour ceux qui prennent l'HYROX au sérieux et veulent ce qu'on fait de mieux.</p>
         <p>Course et travail fonctionnel dans une structure claire, vidéos techniques et conseils sur l'allure, la récupération et le repos. La performance progresse sans surentraînement.</p>
         <div class="actions"><a class="btn btn-gold" href="/storefront/?program=cb99bf54-d8b4-433e-a08b-d0fe2a138ee5" data-program="STR2G Athlete" data-value="990">Commencer</a><a class="btn btn-ghost" href="/fr/programmes/hyrox-pro-athlete/">Détails</a></div>
+      </article>
+      <article class="card" id="basic">
+        <div class="kind">Bases</div>
+        <h4>HYROX Basic</h4>
+        <div class="price"><b>750 CZK</b><span>/ mois</span><em class="fx">≈ 31 €</em></div>
+        <div class="meta"><div><strong>5</strong>jours / semaine</div><div><strong>60</strong>min / jour</div><div><strong>1</strong>séance / jour</div></div>
+        <p class="for">Pour ceux qui veulent commencer l'HYROX sérieusement.</p>
+        <p>Course, force et mouvements HYROX dans un seul plan. Tu construis ta base, tu affines ta technique et tu installes une routine que tu peux tenir.</p>
+        <div class="actions"><a class="btn btn-gold" href="/storefront/?program=c18b7800-f596-441d-841e-1e81d444d00c" data-program="HYROX Basic" data-value="750">Commencer</a><a class="btn btn-ghost" href="/fr/programmes/hyrox-basic/">Détails</a></div>
       </article>
     </div>
 
@@ -788,27 +810,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
       </article>
     </div>
 
-    <div class="one" id="coaching">
-      <figure><img src="../img/lada-coaching.webp" alt="Láďa coache un athlète en salle" loading="lazy"></figure>
-      <div class="body">
-        <p class="eyebrow" style="margin:0">Premium · coaching 1:1</p>
-        <h3>HYROX Individual Program <span class="gold">1:1</span></h3>
-        <p>Un plan écrit rien que pour toi. Selon ta forme, ton objectif de course, le temps dont tu disposes vraiment, l'endroit où tu t'entraînes et ce qui te freine. Ajusté selon tes résultats et tes retours.</p>
-        <div class="price"><b>3 500 CZK</b><span>/ mois · ≈ 6 jours par semaine</span><em class="fx">≈ 145 €</em></div>
-        <ul>
-          <li>Plan personnel, pas un modèle</li>
-          <li>Ajustements réguliers</li>
-          <li>Travail ciblé sur tes points faibles</li>
-          <li>Allure et stratégie de course</li>
-          <li>Travail des transitions</li>
-          <li>Contact direct avec ton coach</li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-gold" href="/storefront/?program=f855a4e1-d333-40e2-b35f-fe3c7387f271" data-program="HYROX Individual Program 1:1" data-value="3500">Démarrer le 1:1</a>
-          <a class="btn btn-ghost" href="/fr/coach-hyrox-en-ligne/">Détails</a>
-        </div>
-      </div>
-    </div>
+    <!--STR2G_FORMATS-->
+    <div class="group-label" id="formats"><h3>ATHX, XENOM et CrossFit</h3><p>Programmes de 12 semaines · paiement unique</p></div>
+    <div class="grid"><article class="card"><div class="kind">12 semaines · 5 jours par semaine · env. 60 min</div><h4>12-Week ATHX Basic</h4><div class="price"><b>1 600 CZK</b><span>paiement unique</span><em class="fx">≈ 66 €</em></div><p class="card-sub">Ton premier ATHX ou le passage depuis une salle classique. Force, cardio et MetCon à côté du boulot.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=b9619de5-3d04-4ca2-ad90-04d44b376f97" data-program="12-Week ATHX Basic" data-value="1600">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=b9619de5-3d04-4ca2-ad90-04d44b376f97">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 6 jours par semaine · env. 75 min</div><h4>12-Week ATHX Advanced</h4><div class="price"><b>1 900 CZK</b><span>paiement unique</span><em class="fx">≈ 79 €</em></div><p class="card-sub">Tu as la base. Charges plus lourdes, endurance plus longue, MetCons plus rapides sous fatigue.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=5e3d599c-15e2-4967-a95c-15aae1744136" data-program="12-Week ATHX Advanced" data-value="1900">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=5e3d599c-15e2-4967-a95c-15aae1744136">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 6 jours par semaine · env. 90 min</div><h4>12-Week ATHX Competitor</h4><div class="price"><b>2 300 CZK</b><span>paiement unique</span><em class="fx">≈ 95 €</em></div><p class="card-sub">Pour les athlètes qui visent le podium. Cycle de force, allure de course, simulations.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=d07ab15a-6271-4f11-b155-ad6e7fb4a885" data-program="12-Week ATHX Competitor" data-value="2300">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=d07ab15a-6271-4f11-b155-ad6e7fb4a885">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 4 jours par semaine · env. 60 min</div><h4>12-Week XENOM Basic</h4><div class="price"><b>1 600 CZK</b><span>paiement unique</span><em class="fx">≈ 66 €</em></div><p class="card-sub">Technique de l&#x27;arraché et de l&#x27;épaulé, progressions de gym et moteur. La base pour les dix épreuves.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=e0779437-eda2-4f2e-a296-4587b3d55287" data-program="12-Week XENOM Basic" data-value="1600">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=e0779437-eda2-4f2e-a296-4587b3d55287">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 5 jours par semaine · env. 75 min</div><h4>12-Week XENOM Advanced</h4><div class="price"><b>1 900 CZK</b><span>paiement unique</span><em class="fx">≈ 79 €</em></div><p class="card-sub">Tu as une base CrossFit. Barre plus lourde, plus de gym, un moteur pour les deux jours.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=5d7ef0fe-d8a7-43a5-ba7c-abe9d989e50a" data-program="12-Week XENOM Advanced" data-value="1900">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=5d7ef0fe-d8a7-43a5-ba7c-abe9d989e50a">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 6 jours par semaine · env. 90 min</div><h4>12-Week XENOM Competitor</h4><div class="price"><b>2 300 CZK</b><span>paiement unique</span><em class="fx">≈ 95 €</em></div><p class="card-sub">Les dix épreuves, simulations des jours de compétition et récupération entre les deux.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=3205954d-3907-4812-905f-6365ca980291" data-program="12-Week XENOM Competitor" data-value="2300">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=3205954d-3907-4812-905f-6365ca980291">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 4 jours par semaine · env. 60 min</div><h4>12-Week CrossFit Basic</h4><div class="price"><b>1 600 CZK</b><span>paiement unique</span><em class="fx">≈ 66 €</em></div><p class="card-sub">Tu débutes ou tu reprends. Force, technique et cardio. Pas de WODs au hasard.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=8a2ffbb6-eae4-4e71-9d51-8d941dc43246" data-program="12-Week CrossFit Basic" data-value="1600">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=8a2ffbb6-eae4-4e71-9d51-8d941dc43246">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 5 jours par semaine · env. 75 min</div><h4>12-Week CrossFit Advanced</h4><div class="price"><b>1 900 CZK</b><span>paiement unique</span><em class="fx">≈ 79 €</em></div><p class="card-sub">Tu t&#x27;entraînes régulièrement et tu veux faire les WODs en RX. Skills, charges, moteur.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=07957532-1f29-4ddb-9e1a-5f648d226a1d" data-program="12-Week CrossFit Advanced" data-value="1900">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=07957532-1f29-4ddb-9e1a-5f648d226a1d">Détails</a></div></article><article class="card"><div class="kind">12 semaines · 6 jours par semaine · env. 90 min</div><h4>12-Week CrossFit Competitor</h4><div class="price"><b>2 300 CZK</b><span>paiement unique</span><em class="fx">≈ 95 €</em></div><p class="card-sub">Volume et intensité de compétition. Haltéro sous fatigue et journées multi-workouts.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=b4a93724-8e70-4da6-bd8b-511b4ad0c557" data-program="12-Week CrossFit Competitor" data-value="2300">Acheter</a><a class="btn btn-ghost" href="/storefront/?program=b4a93724-8e70-4da6-bd8b-511b4ad0c557">Détails</a></div></article></div>
+    <p class="fmt-note">STR2G n&#x27;est pas partenaire officiel d&#x27;ATHX, XENOM ou CrossFit. Nous utilisons les noms des compétitions uniquement pour décrire ce à quoi les programmes préparent.</p>
+    <!--/STR2G_FORMATS-->
   </div>
 </section>
 

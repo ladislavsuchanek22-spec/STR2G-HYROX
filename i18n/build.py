@@ -52,6 +52,10 @@ for _pid in app_store.APP_IDS:
     _html = re.sub(r'(href="%s" data-program="[^"]*") data-value="\d+"' % re.escape(app_store.buy_url(_pid)), lambda m: f'{m.group(1)} data-value="{_czk}"', _html)
     _html = re.sub(r'(id="%s">.*?<div class="price"><b>)CZK [\d,]+(</b>.*?data-czk=")\d+(")' % _pid,
                    lambda m: f'{m.group(1)}CZK {_fmt(_czk)}{m.group(2)}{_czk}{m.group(3)}', _html, count=1, flags=re.S)
+# ATHX / XENOM / CrossFit na hlavní stránce: karty z i18n/clanky.py v každém jazyce
+import clanky as _clanky
+_FMT = re.compile(r"<!--STR2G_FORMATS-->.*?<!--/STR2G_FORMATS-->", re.S)
+_html = _FMT.sub(lambda m: _clanky.home_block("en"), _html, count=1)
 _idx.write_text(_html, encoding="utf-8")
 
 src = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -118,7 +122,9 @@ for lang, locale in LANGS.items():
     if lang not in PROG_LANGS:
         page_src = re.sub(r"[ \t]*<!--ADV-->.*?<!--/ADV-->\n?", "", page_src, flags=re.S)
         page_src = page_src.replace('<div class="grid two" id="race-grid">', '<div class="grid" id="race-grid">', 1)
+    page_src = _FMT.sub("<!--STR2G_FORMATS-->", page_src, count=1)
     out = translate_text(page_src, t, missing)
+    out = out.replace("<!--STR2G_FORMATS-->", _clanky.home_block(lang), 1)
     def _fx(m, lang=lang):
         approx = price(lang, int(m.group(1)))[1]
         return f'<em class="fx">{approx}</em>' if approx else ""

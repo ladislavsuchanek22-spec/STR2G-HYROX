@@ -15,7 +15,7 @@ PSLUGS = {
     "running":    {"en": "/programs/running-for-hyrox/",       "cs": "/cs/programy/beh-pro-hyrox/"},
     "taper":      {"en": "/programs/hyrox-taper/",             "cs": "/cs/programy/hyrox-taper/"},
 }
-PROG_ORDER = ["basic", "pro", "raceprep", "advanced", "singles", "doubles", "running", "taper"]
+PROG_ORDER = ["pro", "basic", "raceprep", "advanced", "singles", "doubles", "running", "taper"]
 
 # days/week, min/day, sessions/day, weeks (None = měsíční), fotka v hero, související programy
 PDATA = {

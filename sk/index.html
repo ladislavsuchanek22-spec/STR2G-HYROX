@@ -389,6 +389,7 @@ section + section{border-top:1px solid var(--line)}
 .group-label p{margin:0;font-family:var(--mono);font-size:12px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .grid.two{grid-template-columns:repeat(2,1fr)}
+#coaching{margin:0 0 16px}.fmt-note{color:var(--muted);font-size:14px;margin:14px 0 0}
 @media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.grid,.grid.two{grid-template-columns:1fr}}
 .card{background:var(--panel);border:1px solid var(--line);padding:26px 24px 24px;display:flex;flex-direction:column;gap:16px;min-width:0;transition:border-color .2s,transform .2s,box-shadow .2s;scroll-margin-top:110px}
@@ -705,16 +706,28 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     <form name="program-finder" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="text" name="name"><input type="email" name="email"><input type="text" name="result"><input type="text" name="answers"><input type="text" name="lang"><input type="text" name="bot-field"></form>
 
     <div class="group-label"><h3>Mesačné programy</h3><p>Predplatné · spravuješ v Strong Coach</p></div>
-    <div class="grid two">
-      <article class="card" id="basic">
-        <div class="kind">Základ</div>
-        <h4>HYROX Basic</h4>
-        <div class="price"><b>750 Kč</b><span>/ mesiac</span><em class="fx">≈ 31 €</em></div>
-        <div class="meta"><div><strong>5</strong>dní / týždeň</div><div><strong>60</strong>min / deň</div><div><strong>1</strong>fáza / deň</div></div>
-        <p class="for">Pre tých, čo chcú začať trénovať HYROX poriadne.</p>
-        <p>Beh, sila a HYROX pohyby v jednom pláne. Postavíš základ, vyladíš techniku a vytvoríš si rutinu, ktorú udržíš.</p>
-        <div class="actions"><a class="btn btn-gold" href="/storefront/?program=c18b7800-f596-441d-841e-1e81d444d00c" data-program="HYROX Basic" data-value="750">Začať</a><a class="btn btn-ghost" href="/sk/programy/hyrox-basic/">Detail</a></div>
-      </article>
+    <div class="one" id="coaching">
+      <figure><img src="../img/lada-coaching.webp" alt="Láďa trénuje klienta v klube" loading="lazy"></figure>
+      <div class="body">
+        <p class="eyebrow" style="margin:0">Premium · 1:1 koučing</p>
+        <h3>HYROX Individual Program <span class="gold">1:1</span></h3>
+        <p>Plán písaný len pre teba. Podľa tvojej kondície, pretekového cieľa, času, ktorý reálne máš, kde trénuješ a čo ťa brzdí. Upravujeme ho podľa tvojich výsledkov a spätnej väzby.</p>
+        <div class="price"><b>3 500 Kč</b><span>/ mesiac · cca 6 dní v týždni</span><em class="fx">≈ 145 €</em></div>
+        <ul>
+          <li>Osobný plán, žiadna šablóna</li>
+          <li>Pravidelné úpravy</li>
+          <li>Cielená práca na slabinách</li>
+          <li>Tempo a stratégia na preteky</li>
+          <li>Práca na prechodoch</li>
+          <li>Priamy kontakt s trénerom</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-gold" href="/storefront/?program=f855a4e1-d333-40e2-b35f-fe3c7387f271" data-program="HYROX Individual Program 1:1" data-value="3500">Chcem 1:1</a>
+          <a class="btn btn-ghost" href="/sk/online-hyrox-trener/">Detail</a>
+        </div>
+      </div>
+    </div>
+    <div class="grid two" id="monthly-grid">
       <article class="card" id="pro">
         <div class="kind">Najvyššia úroveň</div>
         <h4>STR2G Athlete</h4>
@@ -723,6 +736,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
         <p class="for">Pre tých, čo berú HYROX vážne a chcú to najlepšie, čo robíme.</p>
         <p>Beh a funkčný tréning v jasnej štruktúre, technické videá a vedenie k tempu, regenerácii a odpočinku. Výkon rastie bez pretrénovania.</p>
         <div class="actions"><a class="btn btn-gold" href="/storefront/?program=cb99bf54-d8b4-433e-a08b-d0fe2a138ee5" data-program="STR2G Athlete" data-value="990">Začať</a><a class="btn btn-ghost" href="/sk/programy/hyrox-pro-athlete/">Detail</a></div>
+      </article>
+      <article class="card" id="basic">
+        <div class="kind">Základ</div>
+        <h4>HYROX Basic</h4>
+        <div class="price"><b>750 Kč</b><span>/ mesiac</span><em class="fx">≈ 31 €</em></div>
+        <div class="meta"><div><strong>5</strong>dní / týždeň</div><div><strong>60</strong>min / deň</div><div><strong>1</strong>fáza / deň</div></div>
+        <p class="for">Pre tých, čo chcú začať trénovať HYROX poriadne.</p>
+        <p>Beh, sila a HYROX pohyby v jednom pláne. Postavíš základ, vyladíš techniku a vytvoríš si rutinu, ktorú udržíš.</p>
+        <div class="actions"><a class="btn btn-gold" href="/storefront/?program=c18b7800-f596-441d-841e-1e81d444d00c" data-program="HYROX Basic" data-value="750">Začať</a><a class="btn btn-ghost" href="/sk/programy/hyrox-basic/">Detail</a></div>
       </article>
     </div>
 
@@ -788,27 +810,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
       </article>
     </div>
 
-    <div class="one" id="coaching">
-      <figure><img src="../img/lada-coaching.webp" alt="Láďa trénuje klienta v klube" loading="lazy"></figure>
-      <div class="body">
-        <p class="eyebrow" style="margin:0">Premium · 1:1 koučing</p>
-        <h3>HYROX Individual Program <span class="gold">1:1</span></h3>
-        <p>Plán písaný len pre teba. Podľa tvojej kondície, pretekového cieľa, času, ktorý reálne máš, kde trénuješ a čo ťa brzdí. Upravujeme ho podľa tvojich výsledkov a spätnej väzby.</p>
-        <div class="price"><b>3 500 Kč</b><span>/ mesiac · cca 6 dní v týždni</span><em class="fx">≈ 145 €</em></div>
-        <ul>
-          <li>Osobný plán, žiadna šablóna</li>
-          <li>Pravidelné úpravy</li>
-          <li>Cielená práca na slabinách</li>
-          <li>Tempo a stratégia na preteky</li>
-          <li>Práca na prechodoch</li>
-          <li>Priamy kontakt s trénerom</li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-gold" href="/storefront/?program=f855a4e1-d333-40e2-b35f-fe3c7387f271" data-program="HYROX Individual Program 1:1" data-value="3500">Chcem 1:1</a>
-          <a class="btn btn-ghost" href="/sk/online-hyrox-trener/">Detail</a>
-        </div>
-      </div>
-    </div>
+    <!--STR2G_FORMATS-->
+    <div class="group-label" id="formats"><h3>ATHX, XENOM a CrossFit</h3><p>12-týždňové programy · jednorazovo</p></div>
+    <div class="grid"><article class="card"><div class="kind">12 týždňov · 5 dní v týždni · cca 60 min</div><h4>12-Week ATHX Basic</h4><div class="price"><b>1 600 Kč</b><span>jednorazovo</span><em class="fx">≈ 66 €</em></div><p class="card-sub">Prvý ATHX alebo prechod z bežného fitka. Sila, kondícia a MetCon popri práci.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=b9619de5-3d04-4ca2-ad90-04d44b376f97" data-program="12-Week ATHX Basic" data-value="1600">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=b9619de5-3d04-4ca2-ad90-04d44b376f97">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 6 dní v týždni · cca 75 min</div><h4>12-Week ATHX Advanced</h4><div class="price"><b>1 900 Kč</b><span>jednorazovo</span><em class="fx">≈ 79 €</em></div><p class="card-sub">Máš základ. Ťažšie váhy, dlhšia vytrvalosť, rýchlejšie MetCony pod únavou.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=5e3d599c-15e2-4967-a95c-15aae1744136" data-program="12-Week ATHX Advanced" data-value="1900">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=5e3d599c-15e2-4967-a95c-15aae1744136">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 6 dní v týždni · cca 90 min</div><h4>12-Week ATHX Competitor</h4><div class="price"><b>2 300 Kč</b><span>jednorazovo</span><em class="fx">≈ 95 €</em></div><p class="card-sub">Pre pretekárov, ktorí chcú bojovať o umiestnenie. Silový cyklus, tempo, simulácie.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=d07ab15a-6271-4f11-b155-ad6e7fb4a885" data-program="12-Week ATHX Competitor" data-value="2300">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=d07ab15a-6271-4f11-b155-ad6e7fb4a885">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 4 dni v týždni · cca 60 min</div><h4>12-Week XENOM Basic</h4><div class="price"><b>1 600 Kč</b><span>jednorazovo</span><em class="fx">≈ 66 €</em></div><p class="card-sub">Technika trhu a prehodenia, gymnastické progresie a motor. Základy pre všetkých desať disciplín.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=e0779437-eda2-4f2e-a296-4587b3d55287" data-program="12-Week XENOM Basic" data-value="1600">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=e0779437-eda2-4f2e-a296-4587b3d55287">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 5 dní v týždni · cca 75 min</div><h4>12-Week XENOM Advanced</h4><div class="price"><b>1 900 Kč</b><span>jednorazovo</span><em class="fx">≈ 79 €</em></div><p class="card-sub">Crossfitový základ máš. Ťažšia činka, viac gymnastiky, motor na oba dni.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=5d7ef0fe-d8a7-43a5-ba7c-abe9d989e50a" data-program="12-Week XENOM Advanced" data-value="1900">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=5d7ef0fe-d8a7-43a5-ba7c-abe9d989e50a">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 6 dní v týždni · cca 90 min</div><h4>12-Week XENOM Competitor</h4><div class="price"><b>2 300 Kč</b><span>jednorazovo</span><em class="fx">≈ 95 €</em></div><p class="card-sub">Všetkých desať eventov, simulácie pretekových dní a regenerácia medzi nimi.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=3205954d-3907-4812-905f-6365ca980291" data-program="12-Week XENOM Competitor" data-value="2300">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=3205954d-3907-4812-905f-6365ca980291">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 4 dni v týždni · cca 60 min</div><h4>12-Week CrossFit Basic</h4><div class="price"><b>1 600 Kč</b><span>jednorazovo</span><em class="fx">≈ 66 €</em></div><p class="card-sub">Začínaš alebo sa vraciaš. Sila, technika a kondícia. Žiadne náhodné WODy.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=8a2ffbb6-eae4-4e71-9d51-8d941dc43246" data-program="12-Week CrossFit Basic" data-value="1600">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=8a2ffbb6-eae4-4e71-9d51-8d941dc43246">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 5 dní v týždni · cca 75 min</div><h4>12-Week CrossFit Advanced</h4><div class="price"><b>1 900 Kč</b><span>jednorazovo</span><em class="fx">≈ 79 €</em></div><p class="card-sub">Trénuješ pravidelne a chceš robiť tréningy na RX. Skilly, váhy, motor.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=07957532-1f29-4ddb-9e1a-5f648d226a1d" data-program="12-Week CrossFit Advanced" data-value="1900">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=07957532-1f29-4ddb-9e1a-5f648d226a1d">Detail</a></div></article><article class="card"><div class="kind">12 týždňov · 6 dní v týždni · cca 90 min</div><h4>12-Week CrossFit Competitor</h4><div class="price"><b>2 300 Kč</b><span>jednorazovo</span><em class="fx">≈ 95 €</em></div><p class="card-sub">Objem a intenzita na súťaž. Vzpieranie pod únavou a súťažné dni.</p><div class="actions"><a class="btn btn-gold" href="/storefront/?program=b4a93724-8e70-4da6-bd8b-511b4ad0c557" data-program="12-Week CrossFit Competitor" data-value="2300">Kúpiť</a><a class="btn btn-ghost" href="/storefront/?program=b4a93724-8e70-4da6-bd8b-511b4ad0c557">Detail</a></div></article></div>
+    <p class="fmt-note">STR2G nie je oficiálnym partnerom ATHX, XENOM ani CrossFit. Názvy pretekov používame len na opis toho, na čo programy pripravujú.</p>
+    <!--/STR2G_FORMATS-->
   </div>
 </section>
 

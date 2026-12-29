@@ -91,6 +91,16 @@ def card(lang, pid):
             f'<a class="btn btn-ghost" href="{store(uid)}">{escape(u["details"])}</a></div></article>')
 
 
+
+def home_block(lang):
+    """Sekce ATHX / XENOM / CrossFit na hlavní stránku (značka STR2G_FORMATS v index.html)."""
+    u = L[lang].UI
+    k, h = u["hub_progs"]
+    return (f'<!--STR2G_FORMATS-->\n    <div class="group-label" id="formats"><h3>{escape(h)}</h3><p>{escape(k)} · {escape(u["one_time"])}</p></div>\n'
+            f'    <div class="grid">{"".join(card(lang, p) for p in ALL_PICKS)}</div>\n'
+            f'    <p class="fmt-note">{escape(u["disc"])}</p>\n    <!--/STR2G_FORMATS-->')
+
+
 def hyrox_box(lang):
     m, u = L[lang], L[lang].UI
     items = "".join(f'<li><a href="{store(uid)}"><b>{escape(n)}</b></a> – {escape(s)}</li>' for uid, (n, s) in zip(HYROX_IDS, m.HY))

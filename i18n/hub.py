@@ -134,7 +134,7 @@ def _url(lang, pid):
 def schema(lang, url, h, faq):
     home = BASE + HOME[lang]
     items = []
-    for i, pid in enumerate(PROG_ORDER + ["coaching"], 1):
+    for i, pid in enumerate(["coaching"] + PROG_ORDER, 1):
         sid, czk, monthly, pname = PROGRAMS[pid]
         items.append({"@type": "ListItem", "position": i, "url": BASE + _url(lang, pid), "name": _name(lang, pid)})
     graph = [
@@ -171,10 +171,10 @@ def page(lang, parts):
         rows += (f'<tr><td><a href="{_url(lang, pid)}">{escape(p["name"])}</a><small>{escape(p["kind"])}</small></td>'
                  f'<td>{escape(_len(lang, pid))}</td><td>{d["days"]}</td><td>{d["mins"]}{" · " + str(d["sess"]) + "×" if d["sess"] > 1 else ""}</td>'
                  f'<td>{escape(p["level"])}</td><td>{_price_cell(lang, pid)}</td></tr>')
-    rows += (f'<tr><td><a href="{_url(lang, "coaching")}">{escape(u["coaching_name"])}</a><small>{escape(u["coaching_kind"])}</small></td>'
-             f'<td>{escape(h["monthly_len"])}</td><td>–</td><td>–</td><td>–</td><td>{_price_cell(lang, "coaching")}</td></tr>')
+    rows = (f'<tr><td><a href="{_url(lang, "coaching")}">{escape(u["coaching_name"])}</a><small>{escape(u["coaching_kind"])}</small></td>'
+             f'<td>{escape(h["monthly_len"])}</td><td>–</td><td>–</td><td>–</td><td>{_price_cell(lang, "coaching")}</td></tr>') + rows
     cols = "".join(f"<th>{escape(c)}</th>" for c in h["cols"])
-    cards = "".join(P.related_card(lang, pid) for pid in PROG_ORDER + ["coaching"])
+    cards = "".join(P.related_card(lang, pid) for pid in ["coaching"] + PROG_ORDER)
     same = "".join(f"<li>{escape(x)}</li>" for x in h["same"])
     app = "".join(f"<li>{escape(x)}</li>" for x in u["app"])
     faq_items = "".join(f"<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>" for q, a in faq)

@@ -151,56 +151,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/online-hyrox-coach/"/>
   </url>
   <url>
-    <loc>https://str2g.com/programs/hyrox-basic/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
-  </url>
-  <url>
-    <loc>https://str2g.com/cs/programy/hyrox-basic/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
-  </url>
-  <url>
-    <loc>https://str2g.com/sk/programy/hyrox-basic/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
-  </url>
-  <url>
-    <loc>https://str2g.com/de/programme/hyrox-basic/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
-  </url>
-  <url>
-    <loc>https://str2g.com/pl/programy/hyrox-basic/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
-  </url>
-  <url>
     <loc>https://str2g.com/programs/hyrox-pro-athlete/</loc>
     <lastmod>2026-10-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-pro-athlete/"/>
@@ -249,6 +199,56 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-pro-athlete/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-pro-athlete/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-pro-athlete/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/programs/hyrox-basic/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/cs/programy/hyrox-basic/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/sk/programy/hyrox-basic/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/de/programme/hyrox-basic/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
+  </url>
+  <url>
+    <loc>https://str2g.com/pl/programy/hyrox-basic/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://str2g.com/programs/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://str2g.com/cs/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://str2g.com/sk/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://str2g.com/de/programme/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://str2g.com/pl/programy/hyrox-basic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://str2g.com/programs/hyrox-basic/"/>
   </url>
   <url>
     <loc>https://str2g.com/programs/12-week-hyrox-race-prep/</loc>
