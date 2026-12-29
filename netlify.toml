@@ -116,6 +116,20 @@
   status = 301
   force = true
 
+# Staré členství STR2G Athletes (10 € / 250 Kč) se od 29. 12. 2026 neprodává (Láďa).
+# Jen prodejní stránka: /athletes/members/ a /api/athletes/* musí dál fungovat pro stávající členy.
+[[redirects]]
+  from = "/athletes"
+  to = "/programs/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/athletes/index.html"
+  to = "/programs/hyrox-pro-athlete/"
+  status = 301
+  force = true
+
 # Bezpečnostní hlavičky pro celý web
 [[headers]]
   for = "/*"
