@@ -158,6 +158,26 @@ def footer_programs(lang, current=None):
     return f'<nav class="prog-nav guides" aria-label="{escape(PT[lang]["ui"]["programs"])}">{links}</nav>'
 
 
+VIDEO_H = {"en": "Program or 1:1?", "cs": "Program, nebo 1:1?", "sk": "Program, alebo 1:1?", "de": "Programm oder 1:1?",
+           "pl": "Program czy 1:1?", "fr": "Programme ou 1:1 ?", "es": "¿Programa o 1:1?", "it": "Programma o 1:1?", "nl": "Programma of 1:1?"}
+
+
+def video_section(lang, pid, name):
+    """Video na strance STR2G Athlete. Ukaze se, az je soubor v /video/ (cs a sk cesky, ostatni anglicky)."""
+    v = "cz" if lang in ("cs", "sk") else "en"
+    f = f"str2g-athlete-{v}"
+    if pid != "pro" or not (Path(__file__).resolve().parent.parent / "video" / f"{f}.mp4").exists():
+        return ""
+    return f'''
+<section id="video">
+  <div class="wrap">
+    <div class="shead"><p class="eyebrow">{escape(name)}</p><h2 class="display"><span>{escape(VIDEO_H[lang])}</span></h2></div>
+    <video controls playsinline preload="none" poster="/video/{f}.jpg" width="720" height="1280" style="display:block;width:100%;max-width:380px;height:auto;aspect-ratio:9/16;border:1px solid var(--line);border-radius:14px;background:#000"><source src="/video/{f}.mp4" type="video/mp4"></video>
+  </div>
+</section>
+'''
+
+
 def page(lang, pid, parts):
     tracking, style, fonts, verify, icons = parts
     u = PT[lang]["ui"]
@@ -165,7 +185,7 @@ def page(lang, pid, parts):
     d = PDATA[pid]
     url = BASE + url_of(pid, lang)
     home = HOME[lang]
-    faq = p["faq"] + u.get("extra_faq", []) + [aeo_eu.FW_FAQ[lang]]
+    faq = p["faq"] + p.get("lang_faq", u.get("extra_faq", [])) + [aeo_eu.FW_FAQ[lang]]
     alts = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{url_of(pid, l)}">' for l in PROG_LANGS) + \
         f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{url_of(pid, "en")}">'
     langnav = "".join(
@@ -251,7 +271,7 @@ def page(lang, pid, parts):
     week_h = p.get("week_h", u["week_h"])
     week_note = p.get("week_note", u["week_note"])
 
-    body = f'''
+    body = video_section(lang, pid, p["name"]) + f'''
 <section id="fit">
   <div class="wrap">
     <div class="shead"><p class="eyebrow">{escape(p["name"])}</p><h2 class="display"><span class="num">01</span><span>{two(u["fit_h"])}</span></h2></div>
