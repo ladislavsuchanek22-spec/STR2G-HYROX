@@ -36,7 +36,7 @@ SHORT = {
 }
 HY = [("STR2G HYROX Basic", "Zacznij porządnie, nie przypadkowo. Program miesięczny."),
       ("12-tygodniowy HYROX Advanced", "Kompletne przygotowanie do pierwszych zawodów."),
-      ("STR2G HYROX Competitor", "Startujesz. Teraz szybciej.")]
+      ("STR2G Athlete Program", "Startujesz. Teraz szybciej.")]
 
 A = {}
 

@@ -26,19 +26,19 @@ ORDER = ["prehled", "athx", "athx-vs-hyrox", "xenom", "xenom-z-hyroxu", "crossfi
 
 # program -> (uuid v appce, název, dny v týdnu, minut, záložní cena Kč)
 P = {
-    "athx-basic": ("5d18c46c-45c7-48ce-b1fd-a2cbda99ce7b", "12-Week ATHX Basic", 4, 60, 1600),
-    "athx-advanced": ("d9200883-53b9-4d92-bc62-49d9adba4251", "12-Week ATHX Advanced", 5, 75, 1900),
-    "athx-competitor": ("17052466-30c2-4652-a881-5605e9320002", "12-Week ATHX Competitor", 6, 90, 2300),
-    "xenom-basic": ("c92fb286-e2f7-49a4-8dce-05bb2aaf358a", "12-Week XENOM Basic", 4, 60, 1600),
-    "xenom-advanced": ("25ff8363-5f75-4c20-aa5b-eff57fa5ed69", "12-Week XENOM Advanced", 5, 75, 1900),
-    "xenom-competitor": ("800b6d44-446f-4ef7-a333-203fad58aecb", "12-Week XENOM Competitor", 6, 90, 2300),
-    "cf-basic": ("8ce5e2bc-84a9-4a55-9e90-b6941d34f472", "12-Week CrossFit Basic", 4, 60, 1600),
-    "cf-advanced": ("3d3204ad-8b6a-45d0-a254-f1c360bedc4b", "12-Week CrossFit Advanced", 5, 75, 1900),
-    "cf-competitor": ("aa1c42dc-2eea-4d0e-8119-0a2cd88ecbe8", "12-Week CrossFit Competitor", 6, 90, 2300),
+    "athx-basic": ("b9619de5-3d04-4ca2-ad90-04d44b376f97", "12-Week ATHX Basic", 5, 60, 1600),
+    "athx-advanced": ("5e3d599c-15e2-4967-a95c-15aae1744136", "12-Week ATHX Advanced", 6, 75, 1900),
+    "athx-competitor": ("d07ab15a-6271-4f11-b155-ad6e7fb4a885", "12-Week ATHX Competitor", 6, 90, 2300),
+    "xenom-basic": ("e0779437-eda2-4f2e-a296-4587b3d55287", "12-Week XENOM Basic", 4, 60, 1600),
+    "xenom-advanced": ("5d7ef0fe-d8a7-43a5-ba7c-abe9d989e50a", "12-Week XENOM Advanced", 5, 75, 1900),
+    "xenom-competitor": ("3205954d-3907-4812-905f-6365ca980291", "12-Week XENOM Competitor", 6, 90, 2300),
+    "cf-basic": ("8a2ffbb6-eae4-4e71-9d51-8d941dc43246", "12-Week CrossFit Basic", 4, 60, 1600),
+    "cf-advanced": ("07957532-1f29-4ddb-9e1a-5f648d226a1d", "12-Week CrossFit Advanced", 5, 75, 1900),
+    "cf-competitor": ("b4a93724-8e70-4da6-bd8b-511b4ad0c557", "12-Week CrossFit Competitor", 6, 90, 2300),
 }
 ALL_PICKS = list(P)
 # HYROX programy (hlavní nabídka) pro box na konci článků – názvy a popisy v jazykovém souboru (HY)
-HYROX_IDS = ["c18b7800-f596-441d-841e-1e81d444d00c", "bf5b8a49-3c35-4fb5-ba06-837f9f40a650", "4bb39d07-5f72-4c58-b074-b6c2f3d25730"]
+HYROX_IDS = ["c18b7800-f596-441d-841e-1e81d444d00c", "bf5b8a49-3c35-4fb5-ba06-837f9f40a650", "cb99bf54-d8b4-433e-a08b-d0fe2a138ee5"]
 
 RULES = {
     "athx": '<a href="https://athxgames.com/" target="_blank" rel="noopener">athxgames.com</a>',
