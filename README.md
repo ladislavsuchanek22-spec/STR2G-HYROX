@@ -2,14 +2,14 @@
 
 Sales website for the STR2G online HYROX programs by Láďa and Ria Suchánek.
 
-One static page (`index.html`), no build step. Every Start / Buy button links straight to checkout in the Strivee app.
+One static page (`index.html`), no build step. Every Start / Buy button links to str2g.com/storefront (Strong Coach app).
 
 ## Programs on the site
 
 | Program | Price | Type |
 |---|---|---|
 | HYROX Basic | CZK 750 / month | Monthly |
-| HYROX Pro Athlete | CZK 1,350 / month | Monthly |
+| STR2G Athlete | CZK 990 / month | Monthly |
 | 12-Week HYROX Race Prep | CZK 2,100 | Race build |
 | 12-Week HYROX Advanced | CZK 1,900 | Race build (first race, all levels) |
 | 8-Week HYROX Singles | CZK 1,500 | Race build |
@@ -18,7 +18,7 @@ One static page (`index.html`), no build step. Every Start / Buy button links st
 | 2-Week HYROX Taper 2.0 | CZK 550 | Specialist block |
 | HYROX Individual Program 1:1 | CZK 3,500 / month | 1:1 coaching |
 
-Source of prices and links: https://train.strivee.app/p/str2g-hyrox
+Source of prices and links: Strong Coach app (i18n/app_store.py)
 
 ## Publishing
 
