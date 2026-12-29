@@ -65,7 +65,7 @@ T["en"] = dict(
           pay_note="You pay securely by card on str2g.com in Czech koruna (CZK). Your bank converts it, so the £ / € amounts are approximate.",
           faq_h=("Common", "questions."), cta=("Race day", "won't wait."),
           cta_lead="Pick a plan, open Strong Coach on your phone and tomorrow morning you'll know exactly what's on.",
-          cta_btn="See all programmes", all_programs="All 10 programmes",
+          cta_btn="See all programmes", all_programs="All programmes",
           plan_link="HYROX training plan", coach_link="Online HYROX coach"),
   names={"basic": "HYROX Basic", "advanced": "12-Week HYROX Advanced", "raceprep": "12-Week HYROX Race Prep", "singles": "8-Week HYROX Singles",
          "running": "Running for HYROX 2.0", "taper": "2-Week HYROX Taper 2.0", "coaching": "HYROX 1:1 Coaching"},
@@ -149,7 +149,7 @@ T["cs"] = dict(
           pay_note="Platíš bezpečně kartou přímo na str2g.com.",
           faq_h=("Časté", "otázky."), cta=("Závod", "nepočká."),
           cta_lead="Vyber plán, otevři Strong Coach v mobilu a zítra ráno přesně víš, co tě čeká.",
-          cta_btn="Všechny programy", all_programs="Všech 10 programů",
+          cta_btn="Všechny programy", all_programs="Všechny programy",
           plan_link="HYROX tréninkový plán", coach_link="Online HYROX trenér"),
   names={"basic": "HYROX Basic", "advanced": "12týdenní HYROX Advanced", "raceprep": "12týdenní HYROX Race Prep", "singles": "8týdenní HYROX Singles",
          "running": "Running for HYROX 2.0", "taper": "2týdenní HYROX Taper 2.0", "coaching": "HYROX 1:1 koučink"},
@@ -830,7 +830,7 @@ T["nl"] = dict(
 )
 
 
-# Program 12-Week Advanced a "Všech 10 programů" pro jazyky s vlastními stránkami programů
+# Program 12-Week Advanced a "Všechny programy" pro jazyky s vlastními stránkami programů
 def _apply_program_langs():
     from programs_content import PLAN_EXTRA
     for _l, _p in PLAN_EXTRA.items():

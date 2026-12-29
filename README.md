@@ -9,7 +9,6 @@ One static page (`index.html`), no build step. Every Start / Buy button links st
 | Program | Price | Type |
 |---|---|---|
 | HYROX Basic | CZK 750 / month | Monthly |
-| HYROX Competitor | CZK 960 / month | Monthly |
 | HYROX Pro Athlete | CZK 1,350 / month | Monthly |
 | 12-Week HYROX Race Prep | CZK 2,100 | Race build |
 | 12-Week HYROX Advanced | CZK 1,900 | Race build (first race, all levels) |

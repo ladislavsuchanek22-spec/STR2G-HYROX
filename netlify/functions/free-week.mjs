@@ -16,7 +16,7 @@ const TOKEN_HOURS = 24;
 // id karty na webu -> soubor PDF (stejná id jako v i18n/freeweek.html)
 const PROGRAMS = {
   basic: "hyrox-basic.pdf",
-  competitor: "hyrox-competitor.pdf",
+  competitor: "str2g-athlete.pdf",
   pro: "str2g-athlete.pdf",
   advanced: "12-week-hyrox-advanced.pdf",
   raceprep: "12-week-hyrox-race-prep.pdf",

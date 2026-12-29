@@ -14,7 +14,7 @@ SLUGS = {
 PLAN = dict(
     name_advanced="12-týždňový HYROX Advanced",
     pick_advanced="Prvé preteky máš zhruba o 12 týždňov",
-    all_programs="Všetkých 10 programov",
+    all_programs="Všetky programy",
 )
 
 HOME_STRINGS = {

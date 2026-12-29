@@ -13,7 +13,7 @@ SLUGS = {
 
 PLAN = dict(name_advanced="HYROX Advanced 12 settimane",
             pick_advanced="La tua prima gara è tra circa 12 settimane",
-            all_programs="Tutti i 10 programmi")
+            all_programs="Tutti i programmi")
 
 HOME_STRINGS = {
     "It's my first race": "È la mia prima gara",
