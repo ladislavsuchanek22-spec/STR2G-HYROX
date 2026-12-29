@@ -1,7 +1,7 @@
 // /api/free-week – ukázkový týden zdarma: nejvýš 2 různé programy na jeden e-mail.
 //   POST { email, program }  -> { ok: true, url, isNew }  nebo  { ok: false, limit: true, have: [id, …] }
 //   GET  ?t=<token>          -> PDF (odkaz platí 24 hodin)
-//   GET  ?ad=raceprep|run2w  -> PDF rovnou, pro děkovací obrazovku formuláře v Meta reklamě
+//   GET  ?ad=raceprep|pro|run2w -> PDF rovnou, pro děkovací obrazovku formuláře v Meta reklamě
 // PDF nejsou veřejné soubory: leží v netlify/free-week/ (web je vrací jako 404) a vydává je jen tahle funkce.
 // E-mail se neukládá čitelně, jen jeho otisk (SHA-256) a seznam programů, které si k němu člověk vzal.
 import { getStore } from "@netlify/blobs";
@@ -17,7 +17,7 @@ const TOKEN_HOURS = 24;
 const PROGRAMS = {
   basic: "hyrox-basic.pdf",
   competitor: "hyrox-competitor.pdf",
-  pro: "hyrox-pro-athlete.pdf",
+  pro: "str2g-athlete.pdf",
   advanced: "12-week-hyrox-advanced.pdf",
   raceprep: "12-week-hyrox-race-prep.pdf",
   singles: "8-week-hyrox-singles.pdf",
@@ -27,7 +27,7 @@ const PROGRAMS = {
 };
 
 // Programy, které jdou stáhnout přímo odkazem z formuláře v Meta reklamě (?ad=<id>)
-const AD_PROGRAMS = ["raceprep", "run2w"];
+const AD_PROGRAMS = ["raceprep", "pro", "run2w"];
 
 // PDF jen pro odkaz z reklamy, na webu mezi ukázkovými týdny nejsou
 const AD_ONLY = {
@@ -78,7 +78,7 @@ const pdfResponse = (pdf, file) =>
   new Response(pdf, {
     headers: {
       "content-type": "application/pdf",
-      "content-disposition": `attachment; filename="STR2G-${file}"`,
+      "content-disposition": `attachment; filename="STR2G-${file.replace(/^str2g-/i, "")}"`,
       "cache-control": "private, no-store",
       "x-robots-tag": "noindex, nofollow",
     },
