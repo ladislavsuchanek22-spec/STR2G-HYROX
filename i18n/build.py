@@ -211,6 +211,11 @@ import videos
 _vd = videos.build(ROOT, _tr_parts)
 for l in _vd:
     entries.append(_entry(_vd[l], _vd, videos.UPDATED))
+# ---- Road to Warsaw / Berlin: landing page a krátký dotazník (i18n/roadto.py)
+import roadto
+_rt = roadto.build(ROOT, TRACK)
+for l in _rt:
+    entries.append(_entry(_rt[l], _rt, roadto.UPDATED))
 entries.append(f"  <url>\n    <loc>{BASE}/storefront/</loc>\n    <lastmod>{LASTMOD}</lastmod>\n  </url>")
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(entries) + "\n</urlset>\n", encoding="utf-8")
 print(f"sitemap.xml: {len(entries)} URLs")

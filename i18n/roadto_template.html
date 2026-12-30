@@ -1,0 +1,55 @@
+<nav class="nav" aria-label="STR2G"><div class="wrap">
+<a class="logo" href="{{HOME}}" aria-label="STR2G"><b>STR<span class="gold">2</span>G</b><small>STR2G Athlete</small></a>
+<a class="btn btn-gold" href="#cena">{{join}}</a></div></nav>
+<header class="hero road" id="top">
+<img class="hero-img" src="/img/str2g-barcelona-run.webp" alt="Láďa Suchánek, HYROX" width="2000" height="1600" fetchpriority="high">
+<div class="wrap">
+<h1 class="display">Road to<br><span class="gold" data-r="city">{{CITY}}</span></h1>
+<p class="lead">{{lead}}</p>
+<div class="cta-row"><a class="btn btn-gold" href="#cena">{{cta1}}</a><a class="btn btn-ghost" href="#plan">{{cta2}}</a></div>
+<div class="facts"><div class="fact"><b data-r="weeks">{{WEEKS}}</b><span>{{f1}}</span></div><div class="fact"><b>{{f2b}}</b><span>{{f2}}</span></div><div class="fact"><b>75 min</b><span>{{f3}}</span></div><div class="fact"><b>{{price}}</b><span>{{f4}}</span></div></div>
+</div></header>
+
+<section id="plan"><div class="wrap"><div class="shead"><h2 class="display">{{h_plan}}</h2><p>{{p_plan}}</p></div>
+<div class="races" role="group" aria-label="HYROX">
+<button type="button" id="race-warsaw" data-race="warsaw" aria-pressed="true"><b>Warsaw</b><span>{{wd}}<br>{{wp}}</span></button>
+<button type="button" id="race-berlin" data-race="berlin" aria-pressed="false"><b>Berlin</b><span>{{bd}}<br>{{bp}}</span></button></div>
+<div class="bar" id="bar" aria-hidden="true"></div><p class="barl"><span>{{start}}</span><span data-r="date"></span></p>
+<ol class="phases" id="phases"></ol></div></section>
+
+<section><div class="wrap two">
+<p class="big-quote">{{q1}} <span class="gold">{{q2}}</span></p>
+<div class="prose"><p>{{s1}}</p>
+<p>{{s2}}</p>
+<p>{{s3}} <a class="gold" href="{{u11}}">{{coach11}}</a>.</p></div></div></section>
+
+<section><div class="wrap"><div class="shead"><h2 class="display">{{h_start}}</h2></div>
+<ol class="steps" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+<li style="padding-left:0"><h3>{{a1}}</h3><p>{{a1p}}</p></li>
+<li><h3>{{a2}}</h3><p>{{a2p}}</p></li>
+<li><h3>{{a3}}</h3><p>{{a3p}}</p></li>
+<li><h3>{{a4}}</h3><p>{{a4p}}</p></li></ol></div></section>
+
+<figure class="band" style="margin:0"><img src="/img/str2g-barcelona-doubles.webp" alt="HYROX Doubles" width="1600" height="2000" loading="lazy" style="object-position:50% 38%"></figure>
+
+<section id="cena"><div class="wrap"><div class="shead"><h2 class="display">{{price}} <span class="gold">{{pm}}</span></h2><p data-r="pay"></p></div>
+<div class="price-box"><div><h3 class="display" style="font-size:44px;margin-bottom:22px">Road to <span data-r="city">{{CITY}}</span></h3>
+<a class="btn btn-gold" id="buy" style="width:100%" data-pay href="/storefront/?program={{BUY}}" data-program="STR2G Athlete – Road to {{CITY}}" data-value="990">{{buy}}</a>
+<p class="note">{{n1}}</p>
+<p class="note">{{n2}}</p></div>
+<div><ul class="incl"><li>{{i1}}</li><li>{{i2}}</li><li>{{i3}}</li><li>{{i4}}</li><li>{{i5}}</li><li>{{i6}}</li></ul></div></div></div></section>
+
+<section><div class="wrap"><div class="coach"><div class="photo"><img src="/img/lada-barcelona-hero.webp" alt="Láďa Suchánek" width="2000" height="1333" loading="lazy" style="object-position:55% 30%"></div><div>
+<h3>Láďa Suchánek</h3><p style="color:var(--muted);margin:0 0 16px">HYROX Performance Coach, CrossFit L1, OPEX CCP, Precision Nutrition L1</p>
+<div class="prose"><p>{{c1}}</p><p>{{c2}}</p></div></div></div></div></section>
+
+<section id="faq"><div class="wrap"><div class="shead"><h2 class="display">{{h_faq}}</h2></div>
+<details><summary>{{g1}}</summary><p>{{g1a}}</p></details>
+<details><summary>{{g2}}</summary><p>{{g2a}} <a class="gold" href="{{ub}}">HYROX Basic</a>.</p></details>
+<details><summary>{{g3}}</summary><p>{{g3a}}</p></details>
+<details><summary>{{g4}}</summary><p>{{g4a}}</p></details>
+<details><summary>{{g5}}</summary><p>{{g5a}}</p></details></div></section>
+
+<section class="final"><div class="wrap"><h2 class="display">{{z1}}<br><span class="gold">{{z2}}</span></h2><div class="cta-row"><a class="btn btn-gold" href="#cena">{{buy}}</a></div></div></section>
+<footer><div class="wrap"><span>© 2026 STR2G · Stronger Together. {{foot}}</span><span><a href="https://www.instagram.com/22segge_coach/">@22segge_coach</a> · <a href="{{up}}">{{priv}}</a></span></div><div class="wrap" style="margin-top:14px"><span class="langs">{{LANGS}}</span></div></footer>
+<div class="sticky-cta"><span data-r="short">Road to {{CITY}}</span><a class="btn btn-gold" href="#cena">{{join}}</a></div>
