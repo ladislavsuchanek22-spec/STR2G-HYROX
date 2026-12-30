@@ -291,6 +291,21 @@ def ten_note(lang, key):
     return f'\n    <p class="lp-note">{escape(a)} <a href="{href}">{escape(link)}</a>{escape(b)}</p>'
 
 
+def fb_group_box(lang):
+    """Pozvánka do Facebook skupiny, jen v češtině (skupina je pro CZ/SK)."""
+    if lang != "cs":
+        return ""
+    return f'''
+<section>
+  <div class="wrap">
+    {shead("Facebook skupina zdarma", "Nejsi na to sám")}
+    <p>Hledáš parťáka do Doubles, lístek na závod nebo radu k tréninku? Přidej se k lidem z Česka a Slovenska, co jedou HYROX.</p>
+    <div class="cta-row"><a class="btn btn-gold" href="https://www.facebook.com/groups/hyroxczsk/" target="_blank" rel="noopener">Přidat se do skupiny</a></div>
+  </div>
+</section>
+'''
+
+
 def article(lang, key, parts):
     m, u = L[lang], L[lang].UI
     g = m.A[key]
@@ -333,7 +348,7 @@ def article(lang, key, parts):
 
 {faq_html(lang, g["faq"])}
 {hyrox_box(lang)}
-
+{fb_group_box(lang)}
 <section>
   <div class="wrap">
     {shead(u["read_more"][0], escape(u["read_more"][1]))}
