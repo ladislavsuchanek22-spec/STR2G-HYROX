@@ -30,7 +30,7 @@ s1=("Tréninky mají všichni stejné. Rychlost, ve které je poběžíš, je tv
 s2=("Trénink si můžeš ubrat. Jsi unavený nebo ti chybí vybavení? Jedeš variantu SCALE a pokračuješ dál.",
 "You can scale it down. Tired, or missing some kit? Take the SCALE option and keep going.",
 "Du kannst runterskalieren. Müde oder fehlt dir ein Gerät? Nimm die SCALE-Variante und mach weiter.",
-"Trening możesz sobie odjąć. Zmęczenie albo brak sprzętu? Robisz wersję SCALE i jedziesz dalej."),
+"Trening możesz złagodzić. Zmęczenie albo brak sprzętu? Robisz wersję SCALE i jedziesz dalej."),
 s3=("Není to individuální plán a nehraju si na to. Kdo chce přípravu postavenou jen na sobě, má","This isn't an individual plan and I won't pretend it is. If you want training built only around you, there's",
 "Das ist kein individueller Plan, und ich tue auch nicht so. Wer eine Vorbereitung nur für sich will, nimmt das","To nie jest plan indywidualny i nie będę udawać, że jest. Jeśli chcesz przygotowania tylko pod siebie, wybierz"),
 coach11=("online coaching 1:1","1:1 online coaching","1:1 Online-Coaching","coaching online 1:1"),
