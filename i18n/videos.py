@@ -13,7 +13,7 @@ import programs
 from programs_content import PSLUGS
 
 URLS = {"en": "/videos/", "cs": "/cs/videa/"}
-UPDATED = "2026-12-29"
+UPDATED = "2026-12-30"
 
 # yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
 VIDEOS = [
@@ -138,10 +138,38 @@ When I review a race, I look at the gap between run 3 and run 7 and at Roxzone t
 
 Running under fatigue is the core of Running for HYROX, a running plan built for HYROX, not for the road. Link below."""}},
     {"key": "simulations", "prog": "raceprep", "date": "2026-12-30",
-     "cs": {"yt": "", "sec": 114, "title": "Přestaň dělat HYROX simulace každý týden",
-            "desc": "Co dělat místo toho: bloky v závodním pořadí, overload a maximálně jedna poloviční simulace před závodem.", "text": ""},
-     "en": {"yt": "", "sec": 97, "title": "Stop Doing Full HYROX Simulations Every Week",
-            "desc": "What to do instead: race-order blocks, overload and at most one half simulation before your race.", "text": ""}},
+     "cs": {"yt": "VvoxaL-awVg", "sec": 114, "title": "Přestaň dělat HYROX simulace každý týden",
+            "desc": "Co dělat místo toho: bloky v závodním pořadí, overload a maximálně jedna poloviční simulace před závodem.", "text": """Když každý týden děláš celou HYROX simulaci, trénuješ únavu. Ne závod. A vysvětlím ti proč.
+
+Simulace má dvě verze a ani jedna nefunguje jako pravidelný trénink. Když ji děláš pomalu, nedá ti nic. Je to jen dlouhý, středně těžký den. Když ji děláš naplno, stojí tě stejnou regeneraci jako závod. A tím sníš kvalitní tréninky dalšího týdne. Pak jsi pořád unavený a na závod přijdeš vyždímaný.
+
+Co děláme místo toho? Bloky v závodním pořadí. Běh, stanice, běh. Na začátku přípravy krátké, třeba 4–5× 3 minuty. Za 8 týdnů 5–6× 12 minut. Postupně se tak dostaneš k závodní zátěži, aniž by sis musel každý týden dát celý závod.
+
+A druhý nástroj je overload. Na konec prahového běhu dáme jednu věc navíc a přetížíme ji. Třeba 5–6× 12,5 metru těžších saní. Nebo wall balls po minutách. Vždy jen jednu proměnnou, maximálně dvě. Tělo tak dostane přesně ten podnět, který potřebuješ, a ne obecnou únavu.
+
+Kdy tedy simulaci ano? Maximálně jednu poloviční simulaci 3 až 5 týdnů před hlavním závodem. Vyzkoušíš si tempo, jídlo, boty a hlavu. A pořád máš dost času na regeneraci.
+
+Ještě jedno pravidlo, které hlídám. Žádný běh by neměl být o víc než 10 % delší než tvůj nejdelší běh za posledních 30 dní. A simulace s 8 kilometry běhu uvnitř je pro spoustu lidí přesně takový skok. Právě tam vznikají zranění.
+
+Kdo chce závodit dobře, nepotřebuje každý týden kopírovat závod. Potřebuje strukturu, která ho k závodu dovede čerstvého.
+
+Právě takhle je postavený 12týdenní HYROX Race Prep. Odkaz máš pod videem."""},
+     "en": {"yt": "H5ZreonEN58", "sec": 97, "title": "Stop Doing Full HYROX Simulations Every Week",
+            "desc": "What to do instead: race-order blocks, overload and at most one half simulation before your race.", "text": """If you do a full HYROX simulation every week, you're training fatigue. Not the race. Let me explain why.
+
+A simulation comes in two versions, and neither works as a regular session. Do it slowly and it gives you nothing. It's just a long, medium hard day. Do it all out and it costs you the same recovery as a race. It eats the quality sessions of the next week. You're always tired and you show up to race day empty.
+
+What do we do instead? Race order blocks. Run, station, run. Short at the start of a build, say 4–5× 3 minutes. 8 weeks later, 5–6× 12 minutes. You build up to race load without racing every week.
+
+The second tool is overload. At the end of a threshold run we add one thing and overload it. For example 5–6× 12.5 meters of heavier sled. Or wall balls on the minute. Always one variable, two at most. Your body gets exactly the stimulus you need, not general fatigue.
+
+So when does a simulation make sense? At most one half simulation 3 to 5 weeks before your main race. You test your pacing, your food, your shoes and your head. And you still have time to recover.
+
+One more rule I watch. No run should be more than 10% longer than your longest run in the last 30 days. A simulation with 8 kilometers of running inside is exactly that kind of jump for a lot of people. That's where injuries happen.
+
+If you want to race well, you don't need to copy the race every week. You need a structure that gets you to race day fresh.
+
+That's exactly how the 12-week HYROX Race Prep is built. Link below."""}},
     {"key": "taper", "prog": "taper", "date": "2026-12-31",
      "cs": {"yt": "", "sec": 129, "title": "Poslední 2 týdny před HYROX: nezahoď závod",
             "desc": "Taper, závodní týden den po dni a tři pravidla pacingu na závod.", "text": ""},
