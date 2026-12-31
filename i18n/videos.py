@@ -13,7 +13,7 @@ import programs
 from programs_content import PSLUGS
 
 URLS = {"en": "/videos/", "cs": "/cs/videa/"}
-UPDATED = "2026-12-30"
+UPDATED = "2026-12-31"
 
 # yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
 VIDEOS = [
@@ -171,10 +171,34 @@ If you want to race well, you don't need to copy the race every week. You need a
 
 That's exactly how the 12-week HYROX Race Prep is built. Link below."""}},
     {"key": "taper", "prog": "taper", "date": "2026-12-31",
-     "cs": {"yt": "", "sec": 129, "title": "Poslední 2 týdny před HYROX: nezahoď závod",
-            "desc": "Taper, závodní týden den po dni a tři pravidla pacingu na závod.", "text": ""},
-     "en": {"yt": "", "sec": 121, "title": "Last 2 Weeks Before HYROX: Don't Ruin Your Race",
-            "desc": "The taper, race week day by day and three pacing rules for race day.", "text": ""}},
+     "cs": {"yt": "97eZ7oxP4HM", "sec": 129, "title": "Poslední 2 týdny před HYROX: nezahoď závod",
+            "desc": "Taper, závodní týden den po dni a tři pravidla pacingu na závod.", "text": """Poslední 2 týdny před závodem už kondici nepřidáš. Můžeš ji ale zahodit. Ukážu ti, jak vypadá taper a závodní týden ve Stronger Together.
+
+Taper trvá 7 až 14 dní. Objem jde dolů zhruba na polovinu, ale intenzita zůstává v krátkých ostrých úsecích. To je nejdůležitější věta celého videa. Méně, ale ostře. A nic nového. Žádné nové boty, nový gel ani nový trénink, který jsi viděl na Instagramu.
+
+Proč neodpočívat úplně? Protože různé schopnosti mizí různě rychle. Koordinace a cit pro tempo zmizí za 4 až 7 dní. Svalová vytrvalost za týden až 10 dní. Aerobní kondice vydrží déle. Proto běh v závodním týdnu nevynecháváme.
+
+Jak vypadá závodní týden, když závodíš v sobotu? Pondělí volno, nebo lehká síla. Úterý hodina lehce, třeba po 5 minutách kolo, veslo, SkiErg a běh. Středa ostrost na třetinu objemu, třeba 8–10× 400 metrů s krátkou pauzou. Bez těžkých saní, výpadů a wall balls. Čtvrtek 40 minut lehce. Pátek volno, nebo krátký klus s rovinkami. A nic navíc. Žádná zahrada, žádný golf.
+
+A v závodě tři pravidla. První: první 2 běhy na pocit 5 až 6 z 10. Když se ptáš, jestli neběžíš moc rychle, běžíš moc rychle. Druhé: prvních 200 metrů po každé stanici zklidni, dokud nedokážeš říct krátkou větu. Třetí: agresi dávkuj. Na začátku a na SkiErgu kontrola, na saních naplánované pauzy, uprostřed rytmus. A na farmers carry, výpadech a wall balls pusť, co zbylo.
+
+A pozor na halu. Adrenalin ti zvedne tep o 10 až 15 tepů a GPS v hale nefunguje. Závod proto řídíš dechem a pocitem, ne hodinkami.
+
+Celé 2 týdny před závodem máš hotové v programu HYROX Taper. Den po dni, v aplikaci. Odkaz máš pod videem. A hodně štěstí na startu."""},
+     "en": {"yt": "-MGDljkkUTU", "sec": 121, "title": "Last 2 Weeks Before HYROX: Don't Ruin Your Race",
+            "desc": "The taper, race week day by day and three pacing rules for race day.", "text": """You can't add fitness in the last 2 weeks before a race. You can throw it away. Here's how taper and race week look at Stronger Together.
+
+A taper lasts 7 to 14 days. Volume drops to about half, but intensity stays, in short, sharp efforts. That's the most important sentence of this video. Less, but sharp. And nothing new. No new shoes, no new gel, no new workout you saw on Instagram.
+
+Why not rest completely? Because different qualities fade at different speeds. Coordination and feel for pace fade in 4 to 7 days. Muscular endurance in a week to 10 days. Aerobic fitness lasts longer. That's why we don't skip running in race week.
+
+What does race week look like with a Saturday race? Monday off, or light strength. Tuesday an easy hour, for example 5 minutes each on the bike, rower, SkiErg and run. Wednesday sharpness at a third of the volume, like 8–10× 400 meters with short rest. No heavy sleds, lunges or wall balls. Thursday 40 minutes easy. Friday off, or a short jog with strides. And nothing extra. No gardening, no golf.
+
+On race day, three rules. One: run the first 2 runs at an effort of 5 to 6 out of 10. If you're asking whether you're going too fast, you're going too fast. Two: settle the first 200 meters after every station, until you can say a short sentence. Three: spend your aggression late. Control at the start and on the SkiErg, planned breaks on the sleds, rhythm in the middle. Then on the farmers carry, lunges and wall balls, let it all out.
+
+And watch out in the hall. Adrenaline raises your heart rate by 10 to 15 beats and GPS doesn't work indoors. You race by breath and feel, not by your watch.
+
+The full 2 weeks before your race are ready in the HYROX Taper program. Day by day, in the app. Link below. And good luck on the start line."""}},
 ]
 
 C = {
@@ -385,3 +409,31 @@ def build(root, parts):
         out[lang] = BASE + path
     print(f"videos: {len(out)} pages, {len(live('cs'))} CZ + {len(live('en'))} EN videos live")
     return out
+
+
+# Karta s videem na strankach programu a na CZ landing page „HYROX treninkovy plan“ (jen cs a en)
+PROG_VIDEO = {"running": "roxzone", "raceprep": "simulations", "taper": "taper", "plan": "programming"}
+CARD_T = {"cs": ("Video k tématu", "Přehrát video"), "en": ("Watch the video", "Play video")}
+
+
+def prog_card(lang, pid):
+    key = PROG_VIDEO.get(pid)
+    if lang not in URLS or not key:
+        return ""
+    v = next((x for x in VIDEOS if x["key"] == key), None)
+    if not v or not v[lang]["yt"]:
+        return ""
+    x = v[lang]
+    eb, btn = CARD_T[lang]
+    href = f"{URLS[lang]}#{key}"
+    return f'''
+<section id="video">
+  <div class="wrap">
+    <a href="{href}" style="display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);background:var(--panel);padding:20px">
+      <span style="position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#000"><img src="https://i.ytimg.com/vi/{x["yt"]}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" style="width:100%;height:100%;object-fit:cover;display:block"><span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;background:var(--accent,#C9A950)"></span><span aria-hidden="true" style="position:absolute;left:50%;top:50%;margin:-12px 0 0 -6px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #050505"></span></span>
+      <span><span class="eyebrow" style="display:block">{escape(eb)} · {_mmss(x["sec"])}</span><strong style="display:block;font-size:1.35rem;line-height:1.25;margin:8px 0 10px">{escape(x["title"])}</strong><span style="display:block;color:var(--muted)">{escape(x["desc"])}</span><span style="display:inline-block;margin-top:14px;color:var(--accent,#C9A950);font-weight:700">{escape(btn)} →</span></span>
+    </a>
+  </div>
+</section>
+<style>@media(max-width:700px){{#video a{{grid-template-columns:1fr!important}}}}</style>
+'''

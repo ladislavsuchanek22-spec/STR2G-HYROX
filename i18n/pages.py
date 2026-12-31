@@ -267,7 +267,7 @@ def page(lang, kind, parts):
         rows = "".join(f"<tr><td>{a}</td><td>{escape(b)}</td><td>{escape(c)}</td></tr>" for a, b, c in d["week"])
         phases = "".join(f'<div class="phase"><small>{escape(w)}</small><h3>{escape(n)}</h3><p>{escape(t)}</p></div>' for w, n, t in d["phases"])
         cards = "".join(card(lang, p, T[lang]["picks"][p], SLUGS["coach"][lang] if p == "coaching" else None) for p in PLAN_PICKS if p != "advanced" or lang in PICK_LANGS_ADVANCED)
-        body = f'''
+        body = (__import__("videos").prog_card(lang, "plan") if lang == "cs" else "") + f'''
 <section id="approach">
   <div class="wrap">
     {shead(u["plan_link"], escape(d["s1_h"]))}

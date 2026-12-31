@@ -271,7 +271,7 @@ def page(lang, pid, parts):
     week_h = p.get("week_h", u["week_h"])
     week_note = p.get("week_note", u["week_note"])
 
-    body = video_section(lang, pid, p["name"]) + f'''
+    body = video_section(lang, pid, p["name"]) + __import__("videos").prog_card(lang, pid) + f'''
 <section id="fit">
   <div class="wrap">
     <div class="shead"><p class="eyebrow">{escape(p["name"])}</p><h2 class="display"><span class="num">01</span><span>{two(u["fit_h"])}</span></h2></div>
