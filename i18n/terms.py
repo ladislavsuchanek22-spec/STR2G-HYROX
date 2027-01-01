@@ -19,7 +19,7 @@ TERMS = {
 <p class="lead">Podmínky pro nákup online tréninkových programů a koučinku STR2G HYROX na webu str2g.com.</p>
 
 <h2>1. Kdo prodává</h2>
-<p><b>Ladislav Suchánek, IČO 73563769</b>, podnikající fyzická osoba, provozuje značku STR2G HYROX společně s Riou Suchánek Hrušovskou. Kontakt: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p><b>Ladislav Suchánek, IČO 73562769</b>, podnikající fyzická osoba, provozuje značku STR2G HYROX společně s Riou Suchánek Hrušovskou. Kontakt: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>2. Co prodáváme</h2>
 <ul>
@@ -75,7 +75,7 @@ TERMS = {
 <p class="lead">Terms for buying STR2G HYROX online training programs and coaching on str2g.com.</p>
 
 <h2>1. Seller</h2>
-<p><b>Ladislav Suchánek, company ID (IČO) 73563769</b>, a sole trader in the Czech Republic, runs the STR2G HYROX brand together with Ria Suchánek Hrušovská. Contact: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p><b>Ladislav Suchánek, company ID (IČO) 73562769</b>, a sole trader in the Czech Republic, runs the STR2G HYROX brand together with Ria Suchánek Hrušovská. Contact: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>2. What we sell</h2>
 <ul>

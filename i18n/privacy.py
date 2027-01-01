@@ -3,7 +3,7 @@ Generuje i18n/build.py. Text uprav tady a spusť python3 i18n/build.py.
 """
 from pathlib import Path
 
-UPDATED = {"en": "25 December 2026", "cs": "25. 12. 2026"}
+UPDATED = {"en": "1 January 2027", "cs": "1. 1. 2027"}
 PATHS = {"en": "/privacy/", "cs": "/cs/ochrana-osobnich-udaju/"}
 EMAIL = "info@ladislavsuchanek.cz"
 
@@ -17,7 +17,7 @@ CONTENT = {
 <p class="lead">Tady najdeš, jaké údaje o tobě na str2g.com sbíráme, proč a co s nimi děláme. Píšeme to lidsky, ale platí to v plném rozsahu.</p>
 
 <h2>Kdo tvoje údaje zpracovává</h2>
-<p>Správcem osobních údajů je <b>Ladislav Suchánek, IČO 73563769</b>. Web str2g.com provozuji pod značkou STR2G HYROX společně s Riou Suchánek Hrušovskou.</p>
+<p>Správcem osobních údajů je <b>Ladislav Suchánek, IČO 73562769</b>. Web str2g.com provozuji pod značkou STR2G HYROX společně s Riou Suchánek Hrušovskou.</p>
 <p>Se vším, co se týká osobních údajů, mi napiš na <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>Newsletter</h2>
@@ -62,6 +62,8 @@ CONTENT = {
 <li><b>Stripe</b> (Stripe Payments Europe, Ltd., Irsko): platby kartou za programy</li>
 <li><b>Supabase</b> (servery v EU): provoz aplikace Strong Coach, tvůj účet a tréninková data</li>
 <li><b>Netlify</b> (USA): hosting webu a záloha přihlášek z formuláře</li>
+<li><b>Cloudflare</b> (USA): společná databáze přihlášek z formulářů na mých webech</li>
+<li><b>Google Workspace</b> (Irsko / USA): e-mail a interní přehled kontaktů</li>
 <li><b>GitHub</b> (USA): noční záloha databáze aplikace Strong Coach, maže se po 30 dnech</li>
 <li><b>Resend</b> (USA): odesílání e-mailů z aplikace Strong Coach</li>
 <li><b>Google</b> (Irsko / USA): měření návštěvnosti a reklama, jen s tvým souhlasem</li>
@@ -94,7 +96,7 @@ CONTENT = {
 <p class="lead">This page explains what personal data we collect on str2g.com, why, and what we do with it. Written in plain language, binding all the same.</p>
 
 <h2>Who is responsible for your data</h2>
-<p>The data controller is <b>Ladislav Suchánek, company ID (IČO) 73563769</b>, Czech Republic. I run str2g.com under the STR2G HYROX brand together with Ria Suchánek Hrušovská.</p>
+<p>The data controller is <b>Ladislav Suchánek, company ID (IČO) 73562769</b>, Czech Republic. I run str2g.com under the STR2G HYROX brand together with Ria Suchánek Hrušovská.</p>
 <p>For anything related to your personal data, email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>Newsletter</h2>
@@ -139,6 +141,8 @@ CONTENT = {
 <li><b>Stripe</b> (Stripe Payments Europe, Ltd., Ireland): card payments for programs</li>
 <li><b>Supabase</b> (EU servers): running the Strong Coach app, your account and training data</li>
 <li><b>Netlify</b> (USA): website hosting and a backup of form signups</li>
+<li><b>Cloudflare</b> (USA): shared database of form signups from my websites</li>
+<li><b>Google Workspace</b> (Ireland / USA): email and our internal contact list</li>
 <li><b>GitHub</b> (USA): nightly backup of the Strong Coach app database, deleted after 30 days</li>
 <li><b>Resend</b> (USA): sending emails from the Strong Coach app</li>
 <li><b>Google</b> (Ireland / USA): analytics and advertising, only with your consent</li>
@@ -268,7 +272,7 @@ def _build_doc(root, tracking, fonts, icons, CONTENT, PATHS, UPDATED):
 <h1>{c["h1"]}</h1>
 {c["body"].strip()}
 </div></main>
-<footer><div class="wrap">© 2026 STR2G · Ladislav Suchánek · IČO 73563769 · <a href="{PATHS[other]}">{"English" if lang == "cs" else "Česky"}</a></div></footer>
+<footer><div class="wrap">© 2026 STR2G · Ladislav Suchánek · IČO 73562769 · <a href="{PATHS[other]}">{"English" if lang == "cs" else "Česky"}</a></div></footer>
 </body>
 </html>
 """
