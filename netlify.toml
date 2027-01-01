@@ -1,5 +1,7 @@
 [build]
   publish = "."
+  # Větev "cloudflare" je zkušební kopie pro Cloudflare, Netlify ji nestaví
+  ignore = "[ \"$BRANCH\" = \"cloudflare\" ]"
   # Při každém nasazení si web stáhne programy a ceny z appky Strong Coach a přegeneruje stránky
   # (i18n/app_store.py). Když API appky neodpoví, použije se uložený stav i18n/app_programs.json.
   command = "python3 i18n/build.py"

@@ -1,2 +1,7 @@
 __pycache__/
 node_modules
+
+dist/
+.wrangler/
+node_modules
+.dev.vars
