@@ -674,7 +674,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
   - Otevře se po 25 s, po projetí 55 % stránky, nebo když myš na počítači odjede k zavírání záložky (nejdřív po 8 s).
   - Nikdy neskočí přes cookie lištu: počká, až ji člověk vyřeší.
   - Po zavření se 14 dní neukáže. Po přihlášení už nikdy.
-  - Kontakty se ukládají do Netlify Forms (formulář "newsletter"). Když vyplníš MAILERLITE_URL, posílají se i do MailerLite.
+  - Kontakty jdou do společné databáze na Cloudflare, záloha je Netlify Forms (formulář "newsletter"). Když vyplníš MAILERLITE_URL, posílají se i do MailerLite.
   - Test: přidej ?nl=1 na konec adresy a okno se otevře hned.
   - Texty pro všechny jazyky jsou v TXT níže. Tenhle soubor se kopíruje do všech stránek přes i18n/build.py.
 -->
@@ -825,6 +825,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
 
   function enc(o) { return Object.keys(o).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(o[k]); }).join('&'); }
 
+  // Přihláška jde rovnou na Cloudflare (Worker formulare-webu). Když neodpoví, pošle se postaru přes Netlify.
+  window.str2gOdeslat = window.str2gOdeslat || function (body) {
+    var h = { 'Content-Type': 'application/x-www-form-urlencoded' }, c = window.AbortController ? new AbortController() : null;
+    var id = window.crypto && crypto.randomUUID ? crypto.randomUUID() : '', tm = c && setTimeout(function () { c.abort(); }, 6000);
+    return fetch('https://formulare-webu.noisy-water-4a96.workers.dev/odeslat', { method: 'POST', headers: h, keepalive: true, signal: c ? c.signal : undefined,
+      body: body + '&stranka_url=' + encodeURIComponent(location.href) + '&odeslani_id=' + id })
+      .then(function (r) { clearTimeout(tm); if (!r.ok) throw new Error(r.status); return r; })
+      .catch(function () { clearTimeout(tm); return fetch('/', { method: 'POST', headers: h, body: body }); });
+  };
   function submit(e) {
     e.preventDefault();
     var f = e.target, btn = f.querySelector('.nl-go'), err = f.querySelector('.nl-err');
@@ -835,7 +844,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (f['bot-field'].value) return;
     btn.disabled = true;
     var data = { 'form-name': 'newsletter', name: name, email: email, lang: lang, page: location.pathname };
-    var jobs = [fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: enc(data) })
+    var jobs = [window.str2gOdeslat(enc(data))
       .then(function (r) { if (!r.ok) throw new Error(r.status); })];
     if (CFG.MAILERLITE_URL) {
       jobs.push(fetch(CFG.MAILERLITE_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -1061,6 +1070,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
   }
   function onKey(e) { if (e.key === 'Escape') close(); }
 
+  // Přihláška jde rovnou na Cloudflare (Worker formulare-webu). Když neodpoví, pošle se postaru přes Netlify.
+  window.str2gOdeslat = window.str2gOdeslat || function (body) {
+    var h = { 'Content-Type': 'application/x-www-form-urlencoded' }, c = window.AbortController ? new AbortController() : null;
+    var id = window.crypto && crypto.randomUUID ? crypto.randomUUID() : '', tm = c && setTimeout(function () { c.abort(); }, 6000);
+    return fetch('https://formulare-webu.noisy-water-4a96.workers.dev/odeslat', { method: 'POST', headers: h, keepalive: true, signal: c ? c.signal : undefined,
+      body: body + '&stranka_url=' + encodeURIComponent(location.href) + '&odeslani_id=' + id })
+      .then(function (r) { clearTimeout(tm); if (!r.ok) throw new Error(r.status); return r; })
+      .catch(function () { clearTimeout(tm); return fetch('/', { method: 'POST', headers: h, body: body }); });
+  };
   function submit(e) {
     e.preventDefault();
     var f = e.target, btn = f.querySelector('.fw-go'), err = f.querySelector('.fw-err');
@@ -1086,7 +1104,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 20px}
         if (res.isNew) {
           var data = { 'form-name': 'free-week', name: name, email: email, program: prog[0], lang: lang,
             consent: 'yes', newsletter: nl ? 'yes' : 'no', consent_text: t.c2 + ' | ' + t.c1, time: new Date().toISOString() };
-          jobs.push(fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: enc(data) }).catch(function () {}));
+          jobs.push(window.str2gOdeslat(enc(data)).catch(function () {}));
           if (nl && CFG.MAILERLITE_URL) {
             jobs.push(fetch(CFG.MAILERLITE_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
               body: enc({ 'fields[email]': email, 'fields[name]': name, 'ml-submit': '1', 'anticsrf': 'true' }) }).catch(function () {}));
