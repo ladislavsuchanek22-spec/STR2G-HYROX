@@ -13,7 +13,7 @@ import programs
 from programs_content import PSLUGS
 
 URLS = {"en": "/videos/", "cs": "/cs/videa/"}
-UPDATED = "2026-12-31"
+UPDATED = "2027-01-02"
 
 # yt = YouTube ID, sec = délka v sekundách, date = den zveřejnění, prog = program pod videem
 VIDEOS = [
@@ -199,6 +199,47 @@ On race day, three rules. One: run the first 2 runs at an effort of 5 to 6 out o
 And watch out in the hall. Adrenaline raises your heart rate by 10 to 15 beats and GPS doesn't work indoors. You race by breath and feel, not by your watch.
 
 The full 2 weeks before your race are ready in the HYROX Taper program. Day by day, in the app. Link below. And good luck on the start line."""}},
+    {"key": "stations", "prog": "raceprep", "date": "2027-01-02",
+     "cs": {"yt": "K-NhVC-RpC8", "sec": 98, "title": '8 HYROX stanic: kde ztrácíš nejvíc času',
+            "desc": 'Jak projít všech 8 stanic tak, aby ti zbyly nohy na běh: tempo, pauzy a série ke každé stanici.', "text": """Na stanicích se HYROX nevyhrává. Ale prohrát se tam dá hodně. Jsem Láďa ze Stronger Together a ukážu ti, jak projít 8 stanic tak, aby ti zbyly nohy na běh.
+
+Pravidlo číslo 1. Každou stanici končíš tak, abys hned mohl běžet. Ne vyčerpaný na zemi.
+
+SkiErg, 1000 metrů. Je první, takže ho skoro všichni přepálí. Táhni z boků, při každém tahu vydechni a drž tempo, které bys dal dvakrát po sobě.
+
+Sled push a sled pull, 50 metrů. Krátké rychlé kroky, boky nízko. Když musíš zastavit, tak na otočce, ne uprostřed délky. U pullu táhni nohama a lano skládej do vymezeného prostoru.
+
+Burpee broad jumps, 80 metrů. Jeden rytmus bez pauz. Kratší skoky v plynulém tempu jsou rychlejší než dlouhé skoky s odpočinkem.
+
+Veslo, 1000 metrů. Nohy, trup, ruce. Damper 5 až 7 a klidný rytmus.
+
+Farmers carry, 200 metrů. Pauzy si naplánuj předem. Každé položení stojí 3 až 5 sekund.
+
+Sandbag lunges, 100 metrů. Zadní koleno musí při každém kroku k zemi. Pomalejší rytmus bez zastavení je rychlejší než sprinty s pauzami.
+
+A wall balls, 100 opakování. Série si rozhodni před závodem, třeba 25, 25, 20, 15, 15. Pauzy krátké a pořád stejné.
+
+Detail ke každé stanici máš zdarma v našem průvodci stanicemi. Odkaz je pod videem."""},
+     "en": {"yt": "cRLNBvue5OM", "sec": 87, "title": '8 HYROX Stations: Where You Lose the Most Time',
+            "desc": 'How to get through all 8 stations with legs left for the run: pacing, breaks and sets for each station.', "text": """You don't win HYROX on the stations. But you can lose a lot there. I'm Láďa from Stronger Together, and here's how to get through all 8 stations with legs left for the run.
+
+Rule number 1. Finish every station so you can run straight away. Not lying on the floor.
+
+SkiErg, 1000 meters. It's first, so almost everyone goes out too hard. Pull from the hips, breathe out on every stroke and hold a pace you could repeat twice.
+
+Sled push and sled pull, 50 meters. Short, fast steps, hips low. If you have to stop, stop at the turn, never in the middle of a length. On the pull, use your legs and keep the rope in its box.
+
+Burpee broad jumps, 80 meters. One rhythm, no breaks. Shorter jumps at a steady pace beat long jumps with rests.
+
+Rowing, 1000 meters. Legs, body, arms. Damper 5 to 7 and a calm rhythm.
+
+Farmers carry, 200 meters. Plan your breaks before the race. Every put-down costs you 3 to 5 seconds.
+
+Sandbag lunges, 100 meters. Your back knee has to touch the floor on every rep. A slower rhythm without stopping beats sprints with rests.
+
+And wall balls, 100 reps. Decide your sets before the race, for example 25, 25, 20, 15, 15. Short rests, always the same.
+
+The full breakdown of every station is in our free station guide. Link below."""}},
 ]
 
 C = {
